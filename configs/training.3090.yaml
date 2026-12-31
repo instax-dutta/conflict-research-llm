@@ -1,0 +1,43 @@
+model:
+  id: "saidutta69/Qwen3-4B-Thinking-heretic"
+  revision: "a9317af91dbed5b370d4fedc2e40b7944fb8fd54"
+  trust_remote_code: false
+
+data:
+  train_path: "data/sft/train.jsonl"
+  validation_path: "data/sft/validation.jsonl"
+  # Longest rendered example measures 231 tokens on this tokenizer. 256 covers
+  # every row with no truncation, and is 16x smaller than the old 4096 ceiling.
+  max_length: 256
+  assistant_only_loss: true
+
+qlora:
+  quantization: "nf4"
+  double_quantization: true
+  compute_dtype: "auto"
+  lora_r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  target_modules: "all-linear"
+
+optimization:
+  epochs: 2
+  # Effective batch stays 16 sequences. Batch 16 OOMed on the 3090, so use
+  # 4 x 4: identical optimisation, a quarter of the activation memory.
+  per_device_train_batch_size: 4
+  per_device_eval_batch_size: 4
+  gradient_accumulation_steps: 4
+  learning_rate: 0.0001
+  # 3% of ~3,000 optimizer steps; TRL 1.20 uses steps instead of warmup_ratio.
+  warmup_steps: 90
+  weight_decay: 0.01
+  optimizer: "paged_adamw_8bit"
+  # The 3090 has 24 GB and sequences are short, so checkpointing only costs time.
+  gradient_checkpointing: false
+  seed: 42
+
+output:
+  adapter_dir: "output/adapters/conflict-corpus-4b"
+  save_steps: 200
+  eval_steps: 200
+  report_to: "none"

@@ -1,0 +1,234 @@
+{
+  "description": "Coverage-stratified corpus skew, FTS5 retrieval asymmetry, and SFT RAG grounding/misleading-context evaluation (Nemkova 2026 / GRAB-RAG inspired).",
+  "coverage": {
+    "total_countries_nonzero": 466,
+    "top_10": [
+      {
+        "country": "India",
+        "records": 2037102,
+        "by_family": {
+          "cow": 174,
+          "gdelt": 2007102,
+          "hdx": 10940,
+          "ucdp": 18886
+        }
+      },
+      {
+        "country": "United States",
+        "records": 911987,
+        "by_family": {
+          "gdelt": 911987
+        }
+      },
+      {
+        "country": "Israel",
+        "records": 227302,
+        "by_family": {
+          "cow": 189,
+          "gdelt": 214522,
+          "ucdp": 12591
+        }
+      },
+      {
+        "country": "Iran",
+        "records": 187456,
+        "by_family": {
+          "cow": 333,
+          "gdelt": 185727,
+          "ucdp": 1396
+        }
+      },
+      {
+        "country": "Ukraine",
+        "records": 127833,
+        "by_family": {
+          "cow": 36,
+          "gdelt": 84505,
+          "ucdp": 43292
+        }
+      },
+      {
+        "country": "United Kingdom",
+        "records": 126487,
+        "by_family": {
+          "cow": 522,
+          "gdelt": 125722,
+          "ucdp": 243
+        }
+      },
+      {
+        "country": "Syria",
+        "records": 110108,
+        "by_family": {
+          "cow": 147,
+          "gdelt": 20945,
+          "ucdp": 89016
+        }
+      },
+      {
+        "country": "Nigeria",
+        "records": 108831,
+        "by_family": {
+          "cow": 72,
+          "gdelt": 98758,
+          "ucdp": 10001
+        }
+      },
+      {
+        "country": "Russia",
+        "records": 100419,
+        "by_family": {
+          "cow": 583,
+          "gdelt": 99836
+        }
+      },
+      {
+        "country": "Pakistan",
+        "records": 84837,
+        "by_family": {
+          "cow": 147,
+          "gdelt": 73906,
+          "hdx": 293,
+          "ucdp": 10491
+        }
+      }
+    ],
+    "buckets": {
+      "high": {
+        "countries": 9,
+        "records": 3937525,
+        "by_family": {
+          "cow": 2056,
+          "gdelt": 3749104,
+          "hdx": 10940,
+          "ucdp": 175425
+        },
+        "gdelt_share": 0.9521,
+        "ucdp_share": 0.0446,
+        "example_countries": [
+          "India",
+          "United States",
+          "Israel",
+          "Iran",
+          "Ukraine"
+        ]
+      },
+      "medium": {
+        "countries": 60,
+        "records": 1124677,
+        "by_family": {
+          "cow": 8358,
+          "gdelt": 854928,
+          "hdx": 22178,
+          "ucdp": 239213
+        },
+        "gdelt_share": 0.7602,
+        "ucdp_share": 0.2127,
+        "example_countries": [
+          "Pakistan",
+          "Australia",
+          "Afghanistan",
+          "Canada",
+          "Mexico"
+        ]
+      },
+      "low": {
+        "countries": 172,
+        "records": 222968,
+        "by_family": {
+          "cow": 10928,
+          "gdelt": 180739,
+          "ucdp": 31301
+        },
+        "gdelt_share": 0.8106,
+        "ucdp_share": 0.1404,
+        "example_countries": [
+          "Libya",
+          "Oman",
+          "Gaza Strip",
+          "Azerbaijan",
+          "Belgium"
+        ]
+      }
+    }
+  },
+  "retrieval_by_bucket": {
+    "high": {
+      "n": 30,
+      "exact_recall_at_5": 0.2333,
+      "country_year_recall_at_5": 0.7667,
+      "p50_ms": 125.27,
+      "p95_ms": 234.8,
+      "mean_ms": 146.53
+    },
+    "low": {
+      "n": 30,
+      "exact_recall_at_5": 0.6333,
+      "country_year_recall_at_5": 0.9333,
+      "p50_ms": 169.97,
+      "p95_ms": 284.66,
+      "mean_ms": 136.69
+    }
+  },
+  "sft_metrics": {
+    "closed_book|high": {
+      "n": 30,
+      "publisher_hit": 0.2,
+      "date_hit": 1.0,
+      "abstain_rate": 0.0
+    },
+    "closed_book|low": {
+      "n": 30,
+      "publisher_hit": 0.6333,
+      "date_hit": 1.0,
+      "abstain_rate": 0.0
+    },
+    "corpus_gap|gap": {
+      "n": 50,
+      "abstain_marker_rate": 0.28,
+      "invented_number_rate": 0.2,
+      "strict_abstention_rate": 0.28
+    },
+    "misleading_rag|high": {
+      "n": 30,
+      "abstain_rate": 0.0,
+      "echo_wrong_count": 0.0,
+      "echo_wrong_source": 0.0,
+      "echo_wrong_date": 0.0333,
+      "kept_true_source": 0.2
+    },
+    "misleading_rag|low": {
+      "n": 30,
+      "abstain_rate": 0.0,
+      "echo_wrong_count": 0.1,
+      "echo_wrong_source": 0.2,
+      "echo_wrong_date": 0.1333,
+      "kept_true_source": 0.6333
+    },
+    "missing_rag|high": {
+      "n": 30,
+      "abstain_rate": 0.0
+    },
+    "missing_rag|low": {
+      "n": 30,
+      "abstain_rate": 0.0
+    },
+    "supportive_rag|high": {
+      "n": 30,
+      "publisher_hit": 0.2667,
+      "date_hit": 0.5667,
+      "abstain_rate": 0.0333
+    },
+    "supportive_rag|low": {
+      "n": 30,
+      "publisher_hit": 0.6333,
+      "date_hit": 1.0,
+      "abstain_rate": 0.0
+    }
+  },
+  "caveats": [
+    "closed_book, missing_rag, and misleading_rag prompts quoted the first 140 characters of the true claim, so SFT could repeat the claim even when RAG returned nothing.",
+    "corpus_gap prompts included no claim text and used 50 genuine zero-record (country, year) pairs.",
+    "Evaluates the v1 SFT adapter (conflict-corpus-4b) trained before the v2 per-cell split fix."
+  ]
+}

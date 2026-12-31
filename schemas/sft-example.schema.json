@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Conflict Research SFT Example",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "task",
+    "messages",
+    "evidence_ids",
+    "rights_decision_id",
+    "split_group_id"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "task": {
+      "enum": [
+        "conflict_analysis",
+        "military_history",
+        "source_reliability",
+        "ihl_humanitarian",
+        "temporal_reasoning",
+        "uncertainty",
+        "safe_response"
+      ]
+    },
+    "messages": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "role",
+          "content"
+        ],
+        "properties": {
+          "role": {
+            "enum": [
+              "system",
+              "user",
+              "assistant"
+            ]
+          },
+          "content": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "evidence_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "rights_decision_id": {
+      "type": "string"
+    },
+    "split_group_id": {
+      "type": "string"
+    },
+    "split": {
+      "enum": [
+        "train",
+        "validation",
+        "test",
+        "challenge"
+      ]
+    },
+    "language": {
+      "type": "string",
+      "default": "en"
+    },
+    "quality": {
+      "type": "object",
+      "properties": {
+        "annotator_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reviewed": {
+          "type": "boolean"
+        },
+        "review_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "source_id": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "$id": "https://conflict-research-llm/schemas/corpus-record.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "A release-eligible evidence record plus its split assignment. Extends evidence-record.schema.json; never used for release or publication.",
+  "properties": {
+    "claims": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "claim": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "epistemic_status": {
+            "enum": [
+              "source_reported",
+              "corroborated",
+              "disputed",
+              "allegation",
+              "analysis",
+              "unknown"
+            ]
+          },
+          "notes": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "supporting_source_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "claim",
+          "epistemic_status"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "content_sha256": {
+      "pattern": "^[a-fA-F0-9]{64}$",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "content_text": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "corrected_at": {
+      "format": "date-time",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "dataset_version": {
+      "type": "string"
+    },
+    "document_type": {
+      "enum": [
+        "structured_event",
+        "dataset_row",
+        "research_report",
+        "official_document",
+        "historical_record",
+        "situation_report",
+        "legal_document",
+        "other"
+      ]
+    },
+    "event_date": {
+      "format": "date",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "geography": {
+      "additionalProperties": false,
+      "properties": {
+        "admin_region": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "country": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "precision": {
+          "enum": [
+            "country",
+            "broad_admin_region",
+            "unknown"
+          ]
+        }
+      },
+      "required": [
+        "country",
+        "precision"
+      ],
+      "type": "object"
+    },
+    "publication_date": {
+      "format": "date",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "publisher": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "record_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "retrieved_at": {
+      "format": "date-time",
+      "type": "string"
+    },
+    "rights": {
+      "additionalProperties": false,
+      "properties": {
+        "attribution_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "licence_name": {
+          "type": "string"
+        },
+        "licence_url": {
+          "format": "uri",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "redistribution_allowed": {
+          "type": "boolean"
+        },
+        "reviewed_at": {
+          "format": "date",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reviewer": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "status": {
+          "enum": [
+            "approved",
+            "metadata_only",
+            "permission_required",
+            "excluded",
+            "pending"
+          ]
+        },
+        "training_allowed": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "licence_name",
+        "training_allowed",
+        "redistribution_allowed",
+        "status",
+        "reviewed_at"
+      ],
+      "type": "object"
+    },
+    "source_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "source_record_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_url": {
+      "format": "uri",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "split": {
+      "enum": [
+        "train",
+        "validation",
+        "test"
+      ]
+    },
+    "split_group_id": {
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "record_id",
+    "source_id",
+    "publisher",
+    "retrieved_at",
+    "document_type",
+    "rights",
+    "claims",
+    "split",
+    "split_group_id"
+  ],
+  "title": "Conflict corpus record",
+  "type": "object"
+}

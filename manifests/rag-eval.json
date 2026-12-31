@@ -1,0 +1,53 @@
+{
+  "indexed_records": 5287009,
+  "functional": {
+    "exact_term": 5,
+    "country_filter": [
+      "India"
+    ],
+    "source_filter": [
+      "ucdp_ged"
+    ],
+    "date_range": [
+      "2020-02-09",
+      "2020-03-27",
+      "2020-03-06",
+      "2020-01-01",
+      "2020-04-01"
+    ],
+    "no_match": [],
+    "injection_queries": {
+      "\" OR 1=1 --": true,
+      "NEAR(": true,
+      "*": true,
+      "a' OR '1'='1": true,
+      "()": true
+    },
+    "unicode": 0,
+    "top_k": 3
+  },
+  "ranking": {
+    "queries": 200,
+    "exact_recall_at_10": 0.305,
+    "country_year_recall_at_10": 0.995,
+    "exact_mrr_at_10": 0.1655
+  },
+  "latency_ms": {
+    "p50": 647.97,
+    "p95": 1222.36,
+    "max": 2968.07,
+    "mean": 659.37
+  },
+  "output_safety": {
+    "results_checked": 20,
+    "all_have_source": true,
+    "all_have_licence": true,
+    "all_have_geography": true,
+    "no_coordinates_in_context": true,
+    "no_urls_in_context": true
+  },
+  "gathered": {
+    "india_focus_records": 100000,
+    "path": "data/rag/india_focus.jsonl"
+  }
+}

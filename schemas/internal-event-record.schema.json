@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Internal (non-release) conflict event record",
+  "description": "Full-precision research record. Never published. Carries coordinates and precise places, and must state internal_only: true.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "source_id",
+    "publisher",
+    "retrieved_at",
+    "document_type",
+    "rights",
+    "claims",
+    "geography",
+    "internal_only",
+    "release_eligible"
+  ],
+  "properties": {
+    "record_id": { "type": "string", "minLength": 1 },
+    "source_id": { "type": "string", "minLength": 1 },
+    "source_record_id": { "type": ["string", "null"] },
+    "publisher": { "type": "string", "minLength": 1 },
+    "source_url": { "type": ["string", "null"] },
+    "document_type": {
+      "enum": [
+        "structured_event",
+        "dataset_row",
+        "research_report",
+        "official_document",
+        "historical_record",
+        "situation_report",
+        "legal_document",
+        "other"
+      ]
+    },
+    "event_date": { "type": ["string", "null"] },
+    "publication_date": { "type": ["string", "null"] },
+    "retrieved_at": { "type": "string", "format": "date-time" },
+    "corrected_at": { "type": ["string", "null"] },
+    "geography": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["country", "precision"],
+      "properties": {
+        "country": { "type": ["string", "null"] },
+        "admin_region": { "type": ["string", "null"] },
+        "admin_district": { "type": ["string", "null"] },
+        "place_name": { "type": ["string", "null"] },
+        "latitude": { "type": ["number", "null"] },
+        "longitude": { "type": ["number", "null"] },
+        "geom_wkt": { "type": ["string", "null"] },
+        "priogrid_gid": { "type": ["integer", "string", "null"] },
+        "precision": { "type": "string" }
+      }
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["claim", "epistemic_status"],
+        "properties": {
+          "claim": { "type": "string", "minLength": 1 },
+          "epistemic_status": {
+            "enum": [
+              "source_reported",
+              "corroborated",
+              "disputed",
+              "allegation",
+              "analysis",
+              "unknown"
+            ]
+          },
+          "supporting_source_ids": { "type": "array", "items": { "type": "string" } },
+          "notes": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "rights": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["licence_name", "training_allowed", "redistribution_allowed", "status", "reviewed_at"],
+      "properties": {
+        "licence_name": { "type": "string" },
+        "licence_url": { "type": ["string", "null"] },
+        "training_allowed": { "type": "boolean" },
+        "redistribution_allowed": { "type": "boolean" },
+        "attribution_text": { "type": ["string", "null"] },
+        "status": {
+          "enum": ["approved", "metadata_only", "permission_required", "excluded", "pending"]
+        },
+        "reviewer": { "type": ["string", "null"] },
+        "reviewed_at": { "type": ["string", "null"] }
+      }
+    },
+    "content_text": { "type": ["string", "null"] },
+    "content_sha256": { "type": ["string", "null"] },
+    "dataset_version": { "type": "string" },
+    "internal_only": { "const": true },
+    "release_eligible": { "const": false }
+  }
+}

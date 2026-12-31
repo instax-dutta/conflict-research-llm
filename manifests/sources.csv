@@ -1,0 +1,16 @@
+source_id,publisher,homepage,acquisition_method,rights_status,enabled,notes
+ucdp,Uppsala Conflict Data Program,https://ucdp.uu.se/,manual_or_official_api,review_required,false,Preserve attribution and source version; review granularity
+gdelt,GDELT Project,https://www.gdeltproject.org/,bulk_download,review_required,false,Separate GDELT metadata from third-party linked article text
+hdx,Humanitarian Data Exchange,https://data.humdata.org/,ckan_api,per_resource,false,Approve each resource individually
+unhcr,UNHCR,https://www.unhcr.org/refugee-statistics/,official_api_or_download,per_dataset,false,Aggregate statistics only; review exceptions and privacy
+govinfo,US Government Publishing Office,https://www.govinfo.gov/,official_api_or_bulk,record_level_review,false,Check third-party materials
+cia_reading_room,CIA Reading Room,https://www.cia.gov/readingroom/,manual_reviewed_download,document_level_review,false,Inspect notices and embedded third-party content
+acled,ACLED,https://acleddata.com/,not_enabled,permission_required,false,Written permission required for intended ML training
+sipri,SIPRI,https://www.sipri.org/,not_enabled,licence_required,false,Obtain licence covering training and release
+icrc,ICRC,https://www.icrc.org/,not_enabled,publication_level_review,false,No bulk ingestion of copyrighted text without permission
+reliefweb,ReliefWeb,https://reliefweb.int/,metadata_only,third_party_rights,false,Publisher rights apply to individual reports
+un_digital_library,UN Digital Library,https://digitallibrary.un.org/,not_enabled,approval_required,false,Review automation and document terms
+cow,Correlates of War,https://correlatesofwar.org/,manual_download,attribution_review_required,false,Free for research with attribution; review each dataset terms
+data_gov_in,Government of India Open Data,https://data.gov.in/,ckan_api,per_dataset,false,India-first source priority; review per-dataset terms
+prs_legislative,PRS Legislative Research,https://prsindia.org/,manual_reviewed_download,publication_level_review,false,Indian legislative and defence policy material
+liar,PolitiFact LIAR,https://www.politifact.com/,research_download,research_use_review,false,Source-reliability benchmark; review terms before training

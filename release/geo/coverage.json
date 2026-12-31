@@ -1,0 +1,160 @@
+{
+  "countries": 466,
+  "countries_with_iso3": 263,
+  "admin_regions": 4900,
+  "unmatched_country_names": [
+    "Republic Of",
+    "Oceans",
+    "The",
+    "Indian Ocean",
+    "Yugoslavia",
+    "Austria-Hungary",
+    "Czechoslovakia",
+    "Yemen Arab Republic",
+    "Wuerttemburg",
+    "Bavaria",
+    "Baden",
+    "Saxony",
+    "India, Pakistan",
+    "Two Sicilies",
+    "Hesse Grand Ducal",
+    "Hesse Electoral",
+    "German Federal Republic",
+    "Papal States",
+    "Tuscany",
+    "German Democratic Republic",
+    "Republic of Vietnam",
+    "Yemen People's Republic",
+    "Svalbard",
+    "Hanover",
+    "St. Lucia",
+    "St. Vincent and the Grenadines",
+    "Antigua & Barbuda",
+    "Pitcairn Islands",
+    "St. Kitts and Nevis",
+    "Mecklenburg Schwerin",
+    "Korea",
+    "Paracel Islands",
+    "South Vietnam, Vietnam (North Vietnam)",
+    "Falkland Islands (Islas Malvinas)",
+    "Modena",
+    "South Vietnam",
+    "Iran, Iraq",
+    "China, Vietnam (North Vietnam)",
+    "Iran, Israel",
+    "Kenya, Somalia",
+    "Burkina Faso, Mali",
+    "Pacific Ocean",
+    "Spratly Islands",
+    "Ethiopia, Somalia",
+    "South Sudan, Sudan",
+    "Sudan, Uganda",
+    "Afghanistan, Pakistan",
+    "Colombia, Venezuela",
+    "North Korea, South Korea",
+    "South Yemen"
+  ],
+  "unmatched_count": 203,
+  "top_20": [
+    {
+      "country": "India",
+      "iso3": "IND",
+      "records": 2037102
+    },
+    {
+      "country": "United States",
+      "iso3": "USA",
+      "records": 911987
+    },
+    {
+      "country": "Israel",
+      "iso3": "ISR",
+      "records": 227302
+    },
+    {
+      "country": "Iran",
+      "iso3": "IRN",
+      "records": 187456
+    },
+    {
+      "country": "Ukraine",
+      "iso3": "UKR",
+      "records": 127833
+    },
+    {
+      "country": "United Kingdom",
+      "iso3": "GBR",
+      "records": 126487
+    },
+    {
+      "country": "Syria",
+      "iso3": "SYR",
+      "records": 110108
+    },
+    {
+      "country": "Nigeria",
+      "iso3": "NGA",
+      "records": 108831
+    },
+    {
+      "country": "Russia",
+      "iso3": "RUS",
+      "records": 100419
+    },
+    {
+      "country": "Pakistan",
+      "iso3": "PAK",
+      "records": 84837
+    },
+    {
+      "country": "Australia",
+      "iso3": "AUS",
+      "records": 67573
+    },
+    {
+      "country": "Afghanistan",
+      "iso3": "AFG",
+      "records": 65130
+    },
+    {
+      "country": "Canada",
+      "iso3": "CAN",
+      "records": 59474
+    },
+    {
+      "country": "Mexico",
+      "iso3": "MEX",
+      "records": 47825
+    },
+    {
+      "country": "Lebanon",
+      "iso3": "LBN",
+      "records": 40281
+    },
+    {
+      "country": "China",
+      "iso3": "CHN",
+      "records": 39789
+    },
+    {
+      "country": "Bangladesh",
+      "iso3": "BGD",
+      "records": 35974
+    },
+    {
+      "country": "South Africa",
+      "iso3": "ZAF",
+      "records": 33831
+    },
+    {
+      "country": "France",
+      "iso3": "FRA",
+      "records": 29057
+    },
+    {
+      "country": "Iraq",
+      "iso3": "IRQ",
+      "records": 28752
+    }
+  ]
+}

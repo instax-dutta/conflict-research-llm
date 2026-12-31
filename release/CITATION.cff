@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this dataset, cite it as below and also cite the upstream sources listed in ATTRIBUTION.md."
+title: "Global Conflict Provenance Corpus"
+version: "2.0.0"
+date-released: "2026-12-31"
+license: CC-BY-SA-4.0
+type: dataset
+authors:
+  - name: "saidutta69"
+    website: "https://huggingface.co/saidutta69"
+repository-code: "https://huggingface.co/datasets/saidutta69/global-conflict-provenance-corpus"
+abstract: >-
+  A provenance-first armed conflict and humanitarian dataset combining
+  5,287,009 event records from UCDP 26.1, GDELT 2.0, Correlates of War and
+  15 HDX datasets with 30,000 derived templated instruction pairs (v2 per-cell
+  80/10/10 splits), ISO 3166 geographic lookup indexes, and compact baseline
+  evaluation summaries. Every record carries its publisher, licence, retrieval
+  date and an epistemic status of source_reported. No coordinates, article
+  text or operational content are included.
+keywords:
+  - conflict
+  - peace research
+  - international relations
+  - humanitarian
+  - event data
+  - geography
+references:
+  - type: article
+    title: "Organized violence 1989-2025, and violent political protests"
+    authors:
+      - family-names: Davies
+        given-names: Shawn
+      - family-names: Pettersson
+        given-names: Therese
+      - family-names: Oberg
+        given-names: Magnus
+    journal: Journal of Peace Research
+    year: 2026
+    doi: 10.1093/jopres/xjag046
+  - type: website
+    title: "The GDELT Project"
+    url: "https://www.gdeltproject.org/"
+  - type: website
+    title: "The Correlates of War Project"
+    url: "https://correlatesofwar.org/"
+  - type: website
+    title: "Humanitarian Data Exchange"
+    url: "https://data.humdata.org/"

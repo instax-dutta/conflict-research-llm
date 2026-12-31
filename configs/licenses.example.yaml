@@ -1,0 +1,19 @@
+# Fail closed. This is a policy template, not a legal determination.
+default_policy:
+  unknown_status: deny
+  require_source_url: true
+  require_retrieved_at: true
+  require_original_version: true
+  require_terms_snapshot: true
+  require_attribution_text: true
+  require_training_permission: true
+  require_redistribution_permission: true
+  require_privacy_review: true
+  require_sensitive_content_review: true
+
+statuses:
+  approved: {training_allowed: true, redistribution_allowed: true}
+  metadata_only: {training_allowed: false, redistribution_allowed: false}
+  permission_required: {training_allowed: false, redistribution_allowed: false}
+  excluded: {training_allowed: false, redistribution_allowed: false}
+  pending: {training_allowed: false, redistribution_allowed: false}

@@ -1,0 +1,2 @@
+version,records,target,train,validation,test,conflict_analysis,source_reliability,temporal_reasoning,military_history,ihl_humanitarian,uncertainty,safe_response,ucdp,gdelt,cow,hdx,synthetic,bytes,sha256,source_corpus_sha256
+v2,30000,30000,24000,3000,3000,9000,7000,4000,4500,4000,1000,500,11400,9500,4500,3100,1500,27179767,b841fd1e637f7e9648694207a8ffd119300b146e0f6c843dbbc44e0fdb353350,f954aab5ed35a4ffc783ea33ff61b58daaab09aa4996cfa45302f20b26e51954

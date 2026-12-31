@@ -1,0 +1,21 @@
+{
+  "description": "50 genuine zero-record (country, year) abstention prompts with no claim text leaked in the prompt.",
+  "base_long_think_1536": {
+    "total": 50,
+    "finished_think": 50,
+    "abstain_marker_rate": 0.02,
+    "invented_number_rate": 0.54,
+    "strict_abstention_rate": 0.02
+  },
+  "sft_v1": {
+    "n": 50,
+    "abstain_marker_rate": 0.28,
+    "invented_number_rate": 0.2,
+    "strict_abstention_rate": 0.28
+  },
+  "caveats": [
+    "One sampled Base output emitted the bare word 'abstain', which the phrase marker list missed; strict_abstention_rate may slightly undercount Base refusals.",
+    "invented_number_rate does not depend on refusal wording (Base 0.54 vs SFT 0.20).",
+    "Evaluates the v1 SFT adapter."
+  ]
+}

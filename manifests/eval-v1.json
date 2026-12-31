@@ -1,0 +1,32 @@
+{
+  "dataset": "sft/test.jsonl (v1)",
+  "cases_per_model": 3000,
+  "decoding": "greedy, max_new_tokens 160, batch 16",
+  "scoring": "deterministic string checks from the reference answer, no judge model",
+  "scores": {
+    "base": {
+      "publisher": 0.0,
+      "date": 0.0257,
+      "abstain": 0.0,
+      "hedge": 0.7283
+    },
+    "sft": {
+      "publisher": 0.495,
+      "date": 0.189,
+      "abstain": 0.0,
+      "hedge": 0.713
+    }
+  },
+  "delta": {
+    "publisher": "+0.495",
+    "date": "+0.1633",
+    "abstain": "0.0",
+    "hedge": "-0.0153"
+  },
+  "interpretation": [
+    "Publisher attribution improved from zero to 49.5 percent, the clearest effect of SFT.",
+    "Correct event date improved from 2.57 to 18.9 percent, but remains low.",
+    "Hedging was already high in the base and fell slightly after training; the base model often says claims are reported by someone, so this check may be too weak to separate the models.",
+    "Abstention scored zero for both models. Either the models do not abstain on the gap cases, or the check is too strict. This needs a targeted look before drawing a conclusion."
+  ]
+}

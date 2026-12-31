@@ -1,0 +1,4901 @@
+country,admin_region,records
+India,Delhi,436066
+India,Maharashtra,213538
+India,Uttar Pradesh,129379
+India,Tamil Nadu,124377
+India,Karnataka,115008
+India,Andhra Pradesh,96244
+India,West Bengal,86447
+United States,District of Columbia,76469
+Iran,Tehran,72489
+India,Madhya Pradesh,66527
+India,Jammu and Kashmir,62948
+India,Bihar,61284
+United States,California,59137
+India,Rajasthan,56715
+India,Gujarat,54454
+United States,Texas,49880
+India,Kerala,47710
+Russia,Moskva,36919
+India,Orissa,36265
+India,Punjab,34867
+India,Haryana,31154
+India,Uttaranchal,30480
+Australia,New South Wales,29098
+United Kingdom,City of,27920
+United States,New York,27210
+United States,Illinois,26808
+Ukraine,Misto,26317
+United States,Florida,22464
+India,Assam,22023
+Ukraine,Donetsk oblast,21115
+Canada,Ontario,20800
+United States,Ohio,19607
+United States,Pennsylvania,17789
+Syria,Rif Dimashq governorate,17560
+Syria,Aleppo governorate,16346
+United States,Massachusetts,14918
+Pakistan,Punjab,14411
+Pakistan,Balochistan,14132
+Lebanon,Beyrouth,13958
+United States,Georgia,13241
+Israel,Tel Aviv,13141
+United States,Minnesota,12520
+India,Chhattisgarh,12505
+Pakistan,Islamabad,12428
+Pakistan,North-West Frontier,11531
+South Africa,Gauteng,11358
+India,Jharkhand,11148
+China,Beijing,11029
+Israel,Gaza Strip,10302
+Saudi Arabia,Ar Riya?,10151
+Australia,Victoria,10060
+Syria,Idlib governorate,9987
+India,Jammu and Kashmir state,9763
+Bangladesh,Dhaka,9708
+United States,Virginia,9596
+India,Himachal Pradesh,9423
+United States,Arizona,9243
+Syria,Daraa governorate,8439
+Canada,British Columbia,8184
+Syria,Homs governorate,8159
+Nigeria,Borno,7991
+India,Tripura,7941
+United States,Colorado,7934
+India,Nagaland,7870
+United States,Michigan,7816
+Iran,Sistan va Baluchestan,7687
+Israel,Ha?afon,7654
+Syria,Deir ez Zor governorate,7613
+United States,Washington,7362
+Pakistan,Sindh,7353
+Nigeria,Abuja Federal Capital Territory,7175
+United States,North Carolina,7085
+Iran,Hormozgan,6948
+Venezuela,Distrito Federal,6898
+United Arab Emirates,Dubayy,6645
+Syria,Hamah governorate,6636
+Iran,Fars,6609
+Ukraine,Odes'ka Oblast,6522
+United States,Iowa,6514
+Canada,Quebec,6336
+Iran,Bushehr,6331
+United States,Tennessee,6235
+Afghanistan,Kabol,6234
+Nigeria,Zamfara,6004
+Syria,Dimashq,5919
+Nigeria,Lagos,5874
+Israel,HaDarom,5778
+Iran,Khuzestan,5749
+Nigeria,Kaduna,5657
+United States,Maryland,5581
+United States,South Carolina,5581
+Ukraine,Kharkivs'ka Oblast',5431
+India,Goa,5423
+Pakistan,Federally Administered Tribal Areas,5376
+United States,New Jersey,5373
+Nigeria,Sokoto,5314
+United States,Wisconsin,5280
+United States,Kansas,5244
+United States,Oregon,5216
+Mexico,Chihuahua state,5201
+Nigeria,Oyo,5194
+Iraq,Baghdad,5186
+Ireland,Dublin,5167
+United States,Maine,5145
+United States,Louisiana,5105
+United States,Utah,5053
+Australia,Western Australia,4895
+Iran,Esfahan,4873
+Yemen,Sana',4832
+United States,Arkansas,4802
+DR Congo (Zaire),Nord Kivu province,4743
+Australia,Queensland,4684
+Afghanistan,Hilmand province,4669
+United States,Nevada,4653
+Germany,Berlin,4579
+Ukraine,Kharkiv oblast,4525
+India,Manipur,4472
+Nigeria,Borno state,4331
+United States,Indiana,4287
+India,Pondicherry,4063
+Italy,Lazio,4057
+United States,Kentucky,4048
+South Africa,KwaZulu-Natal,4046
+Mexico,Guanajuato state,4016
+Mexico,Baja California state,4004
+Lebanon,Nabatî,3968
+United States,Idaho,3932
+United States,Missouri,3922
+Japan,Tokyo,3897
+South Africa,Western Cape,3887
+Afghanistan,Kandahar province,3809
+Ukraine,Kherson oblast,3774
+Ukraine,Luhansk oblast,3749
+United Kingdom,Cambridgeshire,3749
+United States,Alabama,3665
+United States,Oklahoma,3663
+Ukraine,Zaporizhzhya oblast,3581
+Syria,Damascus governorate,3569
+Canada,Alberta,3532
+United States,Hawaii,3526
+Cuba,Ciudad de La Habana,3499
+Nigeria,Katsina,3497
+Philippines,Manila,3451
+United Kingdom,Belfast,3424
+Pakistan,Khyber Pakhtunkwa province,3415
+United Kingdom,Manchester,3409
+South Korea,Soul-t'ukpyolsi,3352
+Afghanistan,Nangarhar province,3349
+Thailand,Krung Thep Mahanakhon,3325
+Syria,Ar Raqqah governorate,3302
+Israel,HaMerkaz,3261
+Kenya,Nairobi Area,3224
+Ethiopia,Oromiya state,3209
+Ukraine,Donets'ka Oblast',3176
+Canada,Manitoba,3157
+United States,Connecticut,3119
+United States,Mississippi,3110
+South Africa,Eastern Cape,3087
+Mexico,Sinaloa state,3078
+Russia,Rostovskaya Oblast',3056
+Sri Lanka,Western,3035
+Russia,Sankt-Peterburg,3025
+Iran,Kordestan,3020
+Greece,AttikíR,2973
+Spain,Madrid,2951
+Colombia,Antioquia department,2949
+United States,New Mexico,2891
+United Kingdom,Glasgow City,2831
+Haiti,Ouest,2825
+Republic Of,Vietnam,2814
+United States,Rhode Island,2803
+Nigeria,Niger,2786
+Ukraine,Khersons'ka Oblast',2773
+Philippines,Benguet,2743
+Nigeria,Kano,2720
+Turkey,Ankara,2711
+Australia,Australian Capital Territory,2701
+Russia,Krasnodarskiy Kray,2700
+Mexico,Guerrero state,2686
+Afghanistan,Ghazni province,2667
+United Kingdom,Craigavon,2666
+Saudi Arabia,Makkah,2644
+Russia,Mordoviya,2639
+Egypt,Al Qahirah,2605
+United Kingdom,Essex,2594
+Sudan,Shamal Kurdufan,2479
+Ukraine,Avtonomna Respublika,2474
+DR Congo (Zaire),Ituri province,2466
+North Korea,P'yongyang-si,2418
+Nepal,Bagmati,2411
+Mexico,Baja California,2387
+United States,Alaska,2382
+Somalia,Banaadir region,2377
+Russia,Belgorodskaya Oblast',2370
+Ethiopia,Tigray,2352
+Nigeria,Plateau,2351
+Iraq,Nīnawá province,2334
+Sudan,Gharb Darfur,2309
+Ukraine,Sums'ka Oblast',2269
+Sri Lanka,North Eastern province,2261
+Poland,(PL67),2246
+Israel,Yerushalayim,2245
+Qatar,Ad Daw?ah,2239
+Pakistan,Balochistan province,2235
+Syria,Al Hasakah governorate,2234
+Russia,Dagestan,2206
+Australia,South Australia,2200
+Syria,?alab,2199
+Russia,Kurskaya Oblast',2184
+Yemen,Taizz,2119
+United Kingdom,East Sussex,2094
+Belgium,Bruxelles-Capitale,2090
+United States,Nebraska,2090
+Myanmar (Burma),Sagaing region,2088
+Turkey,Istanbul,2084
+Switzerland,Genè,2073
+Ukraine,Dnipropetrovs'ka Oblast',2071
+Ukraine,Zaporiz'ka Oblast',2065
+Syria,Latakia governorate,2051
+Zimbabwe,Mashonaland East,2005
+Russia (Soviet Union),Chechnya republic,1971
+Iran,Kerman,1967
+Lebanon,Béa,1966
+Indonesia,Jakarta Raya,1959
+United States,Montana,1915
+Lebanon,Liban-Sud,1905
+Italy,Lombardia,1879
+Afghanistan,Kunduz province,1868
+India,Mizoram,1864
+United Kingdom,Gloucestershire,1846
+Lebanon,Mont-Liban,1823
+Ethiopia,Amhara state,1811
+Russia,Volgogradskaya Oblast',1796
+United States,West Virginia,1793
+Afghanistan,Kabul province,1784
+South Africa,Limpopo,1779
+Saudi Arabia,Ash Sharqiyah,1778
+Bangladesh,Rangpur,1757
+Mexico,Michoacán state,1703
+Sri Lanka,Northern province,1675
+Ukraine,Luhans'ka Oblast',1667
+India,Chhattisgarh state,1663
+Afghanistan,Uruzgan province,1663
+Libya,Tarabulus,1650
+Mexico,Tabasco,1636
+Taiwan,T'ai-pei,1618
+Afghanistan,Hirat province,1607
+Spain,Comunidad Autonoma de Cataluna,1600
+The,Bahamas,1597
+India,Assam state,1590
+Afghanistan,Zabul province,1569
+Israel,H_efa,1559
+Iran,Az¯arbayjan-e Sharqi,1545
+Nigeria,Rivers,1539
+Uganda,Kampala,1539
+India,Andaman and Nicobar Islands,1537
+Mexico,Jalisco,1534
+Afghanistan,Faryab province,1522
+Iraq,Liwa' Irbil,1520
+Israel,West Bank,1515
+Australia,Tasmania,1515
+Sudan,Al Khartum,1508
+Iraq,Baghdād province,1504
+Egypt,Al Iskandariyah,1499
+Nigeria,Kebbi,1471
+United States,Vermont,1438
+Malaysia,Kuala Lumpur,1436
+Germany,Bayern,1432
+China,Guangdong,1414
+Nigeria,Yobe,1410
+Norway,Oslo,1408
+India,Meghalaya,1403
+Nigeria,Ondo,1399
+Mali,Bamako,1387
+Netherlands,Noord-Holland,1386
+Azerbaijan,Baki*,1386
+China,Shanghai,1385
+Nigeria,Kogi,1381
+Canada,Saskatchewan,1378
+Iran,(IR30),1376
+Colombia,Norte de Santander department,1372
+Sudan,Shamal Darfur,1371
+Somalia,Banaadir,1370
+DR Congo (Zaire),Sud Kivu province,1364
+Ukraine,Chernihivs'ka Oblast',1359
+United States,South Dakota,1342
+Nigeria,Benue,1333
+Pakistan,Azad Kashmir,1330
+Afghanistan,Farah province,1319
+Nigeria,Kwara,1316
+United Kingdom,Hampshire,1312
+Nigeria,Delta,1308
+Chile,Regióetropolitana,1302
+Myanmar (Burma),Shan state,1283
+India,Arunachal Pradesh,1278
+Mozambique,Cabo Delgado province,1275
+Australia,Northern Territory,1271
+United Arab Emirates,Abu Z¸aby,1268
+Yemen,Ma'rib,1259
+Iraq,Al Anbār province,1254
+Nigeria,Edo,1250
+Ukraine,L'vivs'ka Oblast',1241
+Venezuela,Carabobo,1238
+Nigeria,Ogun,1232
+Ghana,Greater Accra,1230
+Afghanistan,Kunar province,1223
+Rwanda,Kibuye prefecture,1223
+United States,Wyoming,1212
+Nigeria,Enugu,1210
+Kenya,Rift Valley,1207
+Afghanistan,Nangarhar,1202
+Lebanon,Nabatiye province,1200
+Indonesia,Aceh province,1198
+United Kingdom,Westminster,1190
+Colombia,Cauca department,1188
+France,Aquitaine,1186
+United Kingdom,Barnet,1180
+Iran,Gilan,1177
+Afghanistan,Baghlan province,1174
+Austria,Wien,1162
+Mexico,Distrito Federal,1149
+United States,New Hampshire,1144
+Brazil,Ceará state,1143
+Saudi Arabia,Al Madinah,1139
+Turkey,Şırnak province,1137
+Mali,Mopti region,1117
+Russia,Kirovskaya Oblast',1117
+Portugal,Lisboa,1114
+Sudan,An Nil al Azraq,1105
+Kenya,Eastern,1103
+South Africa,Natal province,1097
+Afghanistan,Logar province,1093
+Somalia,Bay,1093
+Afghanistan,Paktika province,1085
+Afghanistan,Balkh province,1077
+Saudi Arabia,Jizan,1077
+Bangladesh,Khulna,1075
+India,Dadra and Nagar Haveli,1074
+Colombia,NariñO,1066
+Cameroon,Far North region,1065
+Brazil,Amazonas state,1064
+Somalia,Lower Shabelle region,1058
+Yemen,La?ij,1057
+Brazil,Bahia state,1055
+United States,Delaware,1038
+Afghanistan,Wardak province,1037
+Bangladesh,Chittagong,1037
+Ukraine,Sumy oblast,1034
+Jordan,(JO11),1034
+Russia,Tatarstan,1030
+Afghanistan,Paktya province,1027
+Hungary,Budapest,1024
+Russia,Bryanskaya Oblast',1017
+Syria,Quneitra governorate,1016
+China,Xizang,1016
+Nigeria,Bauchi,1012
+United Kingdom,Kent,1001
+Yemen (North Yemen),Taiz governorate,996
+Thailand,Narathiwat province,995
+Thailand,Pattani province,989
+Colombia,Bolívar department,985
+Ethiopia,Tigray state,974
+Armenia,Yerevan*,972
+Nigeria,Anambra,971
+United Kingdom,Highland,970
+Ukraine,Dnipropetrovsk oblast,960
+Nigeria,Cross River,958
+Russia,Samarskaya Oblast',948
+Iran,Kermanshah,947
+Ethiopia,Amara,946
+Sudan,North Darfur state,942
+Spain,AndalucíSP,939
+Syria,Ar Raqqah,939
+Brazil,Rio Grande do Norte state,937
+United Kingdom,Norfolk,933
+Afghanistan,Khost province,930
+Cambodia,(CB11),929
+Kenya,Nyanza,922
+Cameroon,North-West region,919
+United Kingdom,Southwark,912
+Afghanistan,Badghis province,907
+Russia (Soviet Union),Kursk oblast,906
+Mexico,Zacatecas state,904
+Turkey,Hakkari province,897
+Russia (Soviet Union),Dagestan republic,895
+Peru,Lima,892
+Afghanistan,Takhar province,891
+Mali,Kidal,884
+United Kingdom,North Yorkshire,882
+Afghanistan,Helmand,882
+Afghanistan,Paktika,882
+Mexico,Jalisco state,879
+Denmark,Køavn*,874
+Argentina,Distrito Federal,871
+United Kingdom,Somerset,867
+Kenya,Coast,865
+Philippines,Davao City,850
+United Kingdom,Oxfordshire,848
+Iran,Ilam,842
+Russia,Kaliningradskaya Oblast',841
+Colombia,Valle del Cauca department,837
+Mexico,Nuevo León state,837
+Sri Lanka,Northern,836
+Iran,Ardabil,832
+Myanmar (Burma),Kayin state,824
+Indonesia,Jawa Timur,821
+Russia,Astrakhanskaya Oblast',821
+New Zealand,Auckland,820
+Syria,Al Qunaytirah,819
+Yemen (North Yemen),Şa‘dah governorate,818
+Canada,New Brunswick,816
+Lebanon,South Lebanon province,815
+Colombia,Atlántico department,800
+Yemen,Al ?udaydah,800
+China,Fujian,797
+Somalia,Lower Juba region,792
+Iraq,Şalāḩ ad Dīn province,790
+Brazil,Acre state,788
+South Africa,Free State,788
+Ethiopia,Somali state,786
+Colombia,Santander department,778
+Ireland,Donegal,773
+Rwanda,Sud,770
+Brazil,Estado do Rio,768
+Bahrain,Al Manamah,767
+United Kingdom,Suffolk,764
+Colombia,Cundinamarca,762
+Thailand,Yala province,760
+Philippines,Maguindanao,760
+Afghanistan,Laghman province,759
+Colombia,Magdalena department,757
+South Sudan,Wilayat Junqoley,757
+Nigeria,Osun,756
+Yemen (North Yemen),Marib governorate,751
+Niger,Niamey,751
+Nepal,Rapti zone,749
+Nigeria,Plateau state,748
+United States,North Dakota,746
+Albania,Tirane,745
+Myanmar (Burma),Magway region,742
+South Africa,North-West,736
+Indonesia,Aceh,734
+India,Lakshadweep,729
+Kenya,Central,729
+Turkey,Diyarbakır province,725
+Mexico,Sonora state,719
+Cuba,Matanzas,719
+India,Jharkhand state,718
+Afghanistan,Jawzjan province,716
+Iraq,Diyālá province,716
+Syria,As Suwayda',713
+Myanmar (Burma),Rakhine state,712
+Colombia,Arauca department,706
+China,Jiangsu,705
+Afghanistan,Badakhshan province,704
+Yemen (North Yemen),Hudaydah governorate,703
+Iraq,Al Anbar,700
+India,Manipur state,699
+Colombia,Meta department,696
+Colombia,Huila department,695
+Romania,Bucuresti,694
+Canada,Nova Scotia,692
+South Africa,Transvaal province,691
+Brazil,Maranhão state,682
+China,Jiangxi,682
+Russia,Chechnya and Ingushetiya,680
+Burundi,Bujumbura Rural province,673
+Sudan,Janub Kurdufan,668
+Iraq,Dahūk province,667
+Syria,Idlib,665
+Iran,Lorestan,664
+South Africa,KwaZulu homeland,663
+United Kingdom,Nottingham,662
+Yemen (North Yemen),Abyan governorate,661
+Burkina Faso,Sahel region,661
+Ireland,Cork,657
+Mexico,Méco,656
+Myanmar (Burma),Mandalay region,653
+Colombia,Tolima department,650
+Nigeria,Ekiti,650
+Morocco,Rabat-Saléemmour-ZaëMO,646
+Ukraine,Kyyivs'ka Oblast',644
+Turkey,Tunceli province,641
+Nigeria,Ebonyi,640
+Nepal,Bheri zone,637
+Ecuador,Manabí province,630
+Sweden,Stockholm,630
+Yemen,?a?ramawt,630
+Germany,Hamburg,630
+Iran,Khorasan-e Ra?avi,630
+Algeria,Alger,629
+United Kingdom,Warwickshire,628
+Mexico,Chiapas,626
+Japan,Okinawa,622
+Afghanistan,Kapisa province,618
+Iran,Kohgiluyeh va Buyer A?mad,618
+Nigeria,Benue state,614
+Nigeria,Imo,610
+Switzerland,ZüSZ,610
+Japan,Hiroshima,608
+United Kingdom,Surrey,606
+United Kingdom,Devon,606
+Philippines,Negros Occidental,606
+Qatar,Al Khawr,598
+Russia,Tul'skaya Oblast',596
+Brazil,Piauí state,595
+Liberia,Montserrado,595
+Sierra Leone,Eastern province,594
+Nepal,Bagmati zone,594
+China,Zhejiang,588
+Guyana,Demerara-Mahaica,586
+Somalia,Bay region,585
+Russia,Nizhegorodskaya Oblast',584
+Russia,Stavropol'skiy Kray,583
+Ireland,Dublin City,582
+South Sudan,Wilayat Bahr al Jabal,578
+United Kingdom,Sefton,576
+United Kingdom,Leicestershire,575
+Algeria,Boumerdes province,573
+Egypt,North Sinai governorate,570
+United Arab Emirates,Al Fujayrah,568
+Afghanistan,Sari Pul province,566
+Ukraine,Zhytomyrs'ka Oblast',564
+Colombia,Cesar department,561
+Colombia,Caquetá department,558
+Pakistan,Northern Areas,552
+India,Andhra Pradesh state,551
+United Kingdom,Northumberland,551
+Niger,Tahoua,548
+Russia,Tverskaya Oblast',547
+Haiti,Ouest department,544
+Germany,Nordrhein-Westfalen,544
+Myanmar (Burma),Kachin state,543
+Canada,Newfoundland,543
+Russia,Primorskiy Kray,543
+Myanmar,Sagain,543
+United Kingdom,Hertfordshire,541
+Russia,Novosibirskaya Oblast',541
+Mexico,Sinaloa,538
+Japan,Hokkaido,537
+Turkey,Mardin province,534
+France,Provence-Alpes-Côd'Azur,533
+Oman,Musandam,533
+Russia (Soviet Union),Belgorod oblast,529
+Mexico,Tamaulipas state,528
+Lebanon,Mohafazat Baalbek-Hermel,526
+Somalia,Hiran region,525
+Thailand,Chon Buri,523
+Mexico,Veracruz state,521
+Turkey,Bingöl province,514
+Brazil,Roraima state,514
+Syria,Al Ladhiqiyah,509
+Colombia,Caldas department,507
+Sudan,Kassala,507
+Nigeria,Adamawa,505
+Iran,Semnan,502
+Egypt,Shamal Sina',499
+Serbia (Yugoslavia),Kosovo province,498
+Afghanistan,Khowst,496
+Nepal,Janakpur zone,495
+Russia,Irkutskaya Oblast',494
+Iraq,Kirkūk province,492
+Fiji,Central,492
+Turkey,Siirt province,490
+Russia,Severnaya Osetiya-Alaniya,486
+Philippines,Tacloban,484
+Iran,Ostan-e Alborz,483
+Russia,Saratovskaya Oblast',483
+Afghanistan,Ghor province,482
+United Kingdom,Wandsworth,482
+United Kingdom,Rotherham,481
+Myanmar,Yangon,479
+Colombia,Nariño department,478
+Mali,Segou region,474
+Russia,Bashkortostan,474
+Myanmar (Burma),Bago region,472
+United Kingdom,Nottinghamshire,472
+United Kingdom,Orkney Islands,472
+Japan,Osaka,470
+Mali,Mopti,468
+Bulgaria,Sofiya-Grad,467
+Cameroon,South-West region,465
+Mali,Tombouctou region,465
+Russia,Moskovskaya Oblast',462
+Namibia,Khomas,461
+Sudan,Khartoum state,460
+Uganda,Gulu district,459
+Kenya,North-Eastern,459
+Russia,Orenburgskaya Oblast',458
+Ecuador,Guayas province,451
+France,RhôAlpes,449
+Czech Republic,Hlavníesto,446
+Somalia,Middle Shabelle region,443
+Pakistan,Sindh province,443
+Ireland,Kerry,442
+Afghanistan,Badakhshan,441
+Afghanistan,Parwan province,438
+Niger,Tillabéri region,437
+Brazil,Amapá state,436
+Gambia,Banjul,436
+DR Congo (Zaire),Orientale province,435
+China,Sichuan,434
+Iran,Az¯arbayjan-e Gharbi,434
+Russia,Omskaya Oblast',434
+Algeria,Algiers province,432
+Brazil,Pernambuco state,432
+Russia,Amurskaya Oblast',430
+Afghanistan,Nimroz province,428
+Iran,Yazd,427
+Turkey,Izmir,427
+Mali,Gao region,425
+Lithuania,Vilniaus Apskritis,425
+Colombia,Risaralda department,424
+Mexico,Puebla state,424
+China,Gansu,423
+Germany,Baden-Wüberg,423
+Burundi,Bujumbura Mairie province,421
+Philippines,Cotabato,419
+United Kingdom,Brighton and Hove,418
+Nepal,Lumbini zone,416
+India,Punjab state,415
+Venezuela,Vargas,415
+India,Tripura state,414
+Yemen (North Yemen),Bayda governorate,412
+France,Nord-Pas-de-Calais,412
+Somalia,Gedo region,411
+Thailand,Phuket,411
+Malawi,Lilongwe,411
+United Kingdom,Wiltshire,411
+Ecuador,Pichincha,409
+Morocco,Tanger-Téuan,409
+Philippines,Sulu province,405
+China,Jilin,403
+Syria,?ims,403
+Sierra Leone,Northern province,402
+Mozambique,Cabo Delgado,401
+United Kingdom,South Lanarkshire,399
+Brazil,Rio de Janeiro state,397
+Sudan,South Darfur state,397
+Russia (Soviet Union),Ingushetia republic,397
+India,Chandigarh,397
+Germany,Sachsen,396
+Mali,Kidal region,395
+China,Anhui,395
+Indonesia,Jawa Barat,394
+India,Bihar state,393
+United Kingdom,Durham,393
+Nigeria,Gombe,393
+United Kingdom,Hillingdon,392
+Rwanda,(RW09),392
+Nigeria,Jigawa,392
+Spain,Valenciana,391
+Nepal,Narayani zone,389
+Switzerland,Bern,387
+Malaysia,Johor,387
+Nepal,Gandaki zone,386
+Iran,Mazandaran,385
+Belgium,Waals Gewest,383
+Thailand,Chiang Rai,382
+Iran,Zanjan,382
+United Kingdom,Pembrokeshire,382
+Nigeria,Akwa Ibom,382
+United Kingdom,Cumbria,379
+Iran,Markazi,378
+Ukraine,Ternopil's'ka Oblast',378
+Myanmar (Burma),Chin state,377
+Philippines,Maguindanao province,377
+Iran,Khorasan-e Janubi,377
+France,Auvergne,375
+Nigeria,Yobe state,374
+Yemen,Abyan,374
+Italy,Sicilia,374
+Ireland,Louth,373
+Ethiopia,Oromiya,373
+Greece,Perifereia Attikis,373
+Angola,Cabinda province,371
+Uganda,Wakiso,371
+Nepal,Kosi zone,369
+Cambodia,Preah Vihé,369
+Russia,Magadanskaya Oblast',369
+Estonia,Harjumaa,366
+Bangladesh,Sylhet,366
+Ireland,Laois,365
+Saint Vincent And The Grenadines,Saint George,363
+Iraq,Arbīl province,362
+Pakistan,Azad Jammu & Kashmir,362
+Russia,Kabardino-Balkariya,362
+Myanmar (Burma),Kayah state,360
+Brazil,Rondônia state,359
+Algeria,Tizi Ouzou province,358
+China,Tianjin,358
+Sierra Leone,Southern province,357
+Afghanistan,Kandahar,355
+Kenya,Western,354
+South Africa,Mpumalanga,354
+Colombia,Chocó department,352
+Nepal,Seti zone,352
+Zambia,Lusaka,351
+Jamaica,Saint Catherine,349
+Philippines,Basilan province,347
+South Korea,Kyonggi-do,344
+Saudi Arabia,Tabuk,344
+Brazil,SãPaulo,341
+India,Maharashtra state,340
+Nepal,Sagarmatha zone,340
+Burkina Faso,Centre Nord region,340
+Syria,Tartus,340
+Ukraine,Cherkas'ka Oblast',340
+Serbia (Yugoslavia),Republic of Croatia,339
+Japan,Shizuoka,338
+Germany,Niedersachsen,338
+Nigeria,Adamawa state,337
+United Kingdom,Staffordshire,337
+Colombia,Putumayo department,336
+Burkina Faso,Est region,336
+Democratic Republic Of The Congo,Kinshasa,336
+Mexico,Michoacáde Ocampo,336
+China,Liaoning,335
+China,Hubei,334
+Syria,As Suwayda governorate,333
+United Kingdom,Medway,333
+United Kingdom,Buckinghamshire,332
+Kyrgyzstan,Bishkek,332
+Sudan,South Kordofan state,331
+Ukraine,Chernihiv oblast,331
+Ireland,Offaly,330
+Russia,Leningradskaya Oblast',330
+Greece,Perifereia Peloponnisou,329
+India,West Bengal state,328
+Ireland,Westmeath,328
+Syria,Al ?asakah,328
+Thailand,Nonthaburi,328
+Colombia,Cundinamarca department,327
+Yemen (North Yemen),Shabwah governorate,327
+Sri Lanka,Eastern,327
+Myanmar (Burma),Tanintharyi region,326
+Mexico,Sonora,326
+Bangladesh,Rajshahi,325
+South Sudan,Wilayat A`ali an Nil,323
+Netherlands,Zuid-Holland,322
+Turkey,Van province,321
+United Kingdom,Cornwall,321
+Syria,Dayr az Zawr,321
+United Kingdom,North Lanarkshire,320
+Russia,Ryazanskaya Oblast',320
+Sri Lanka,Central,319
+United Kingdom,Fife,319
+Democratic Republic Of The Congo,Sud-Kivu,317
+United Kingdom,Swindon,317
+Iraq,At Ta'mim,317
+Ukraine,Kyiv oblast,316
+Uganda,Bundibugyo,315
+Afghanistan,Samangan province,314
+Poland,Swietokrzyskie,314
+United Kingdom,Leicester,313
+Mexico,Nuevo LeóX,313
+Mali,Ménaka region,311
+Iraq,As Sulaymaniyah,311
+Ghana,Ashanti,310
+Belize,Cayo,310
+Russia,Permskiy Kray,310
+China,Hainan,309
+Sudan,Central Darfur state,308
+Ukraine,Mykolayiv oblast,307
+Iran,Chahar Ma?all va Bakhtiari,303
+China,Shaanxi,302
+United Kingdom,Lambeth,302
+Colombia,Sucre department,300
+Nigeria,Taraba,300
+Russia,Tambovskaya Oblast',300
+Yemen (North Yemen),al-Jawf governorate,299
+Indonesia,Timor Timur province,299
+Ireland,Mayo,299
+Finland,Eteläuomen Läi,299
+Myanmar (Burma),Mon state,297
+Nepal,Mechi zone,297
+Sri Lanka,Southern,297
+Russia,Sverdlovskaya Oblast',296
+Greece,Perifereia Notiou Aigaiou,296
+Afghanistan,Parvan,296
+Sudan,West Kordofan state,294
+Japan,Kyoto,294
+Syria,Dara,294
+Haiti,Artibonite,294
+Greece,Perifereia Kritis,293
+Nigeria,Abia,293
+Colombia,Córdoba department,292
+Ireland,Meath,292
+Philippines,Pangasinan,291
+United Kingdom,Newport,290
+Malaysia,Selangor,290
+United Kingdom,Redbridge,290
+Philippines,Zamboanga,290
+Iran,Hamadan,289
+Ireland,County South Dublin,286
+Egypt,As Suways,286
+Niger,Diffa region,285
+Belgium,Region Flamande,285
+Mexico,Coahuila state,283
+Ecuador,Guayas,283
+Mali,Gao,283
+Burundi,Bubanza province,281
+Japan,Kanagawa,281
+Ukraine,Ivano-Frankivs'ka Oblast',281
+United Kingdom,Peterborough,280
+United Kingdom,Aberdeenshire,280
+Nigeria,Bayelsa,279
+United Kingdom,Lincolnshire,279
+Lebanon,Beirut province,277
+Angola,Bie province,277
+South Korea,Cholla-namdo,277
+Libya,Tripoli district,276
+United Kingdom,Rochdale,276
+France,Haute-Normandie,275
+India,Nagaland state,274
+Somalia,Galgudud region,274
+Afghanistan,Nimruz,274
+Uganda,Kiboga,274
+Bangladesh,Chittagong division,273
+India,Odisha state,273
+Somalia,Bari region,272
+Bolivia,La Paz,272
+Greenland,Vestgrød,272
+United Kingdom,Perth and Kinross,270
+Ireland,Wicklow,270
+Serbia (Yugoslavia),Republic of Bosnia Herzegovina,269
+United Kingdom,Brent,269
+Burundi,Gitega province,266
+Colombia,La Guajira department,266
+Sudan,North Kordofan state,266
+Myanmar,Mandalay,266
+Bosnia-Herzegovina,Republika Srpska,266
+Afghanistan,Nuristan province,265
+Germany,Brandenburg,264
+Yemen (North Yemen),Amānat al ‘Āşimah governorate,263
+Indonesia,Sumatera Utara,261
+United Kingdom,Lancashire,261
+Nigeria,Kaduna state,260
+Algeria,Blida province,260
+Lebanon,Baalbek-Hermel province,260
+China,Henan,260
+Malaysia,Sabah,258
+Somalia,Jubbada Hoose,258
+Russia,Murmanskaya Oblast',257
+Yemen (North Yemen),Ḩaḑramawt governorate,256
+Panama,PanamáM,256
+Jordan,Al Aqabah,256
+Canada,Northwest Territories,255
+France,Basse-Normandie,255
+Nepal,Karnali zone,254
+Turkey,Bitlis province,253
+Brazil,Bahia,253
+United Kingdom,West Sussex,253
+Oman,Al Batinah,253
+Burkina Faso,Boucle du Mouhoun region,252
+Yemen,Al Bay?a',252
+Russia,Kalmykiya,250
+Mexico,Chihuahua,250
+Cameroon,Nord-Ouest,249
+Indonesia,Jawa Tengah,249
+Kenya,Rift Valley province,247
+Italy,Umbria,247
+Afghanistan,Daykondi,247
+Turkey,Batman province,246
+Sudan,Southern Darfur state,246
+Sudan,Northern Darfur state,246
+United Kingdom,Northamptonshire,246
+Iran,Qazvin,246
+United Kingdom,Inverclyde,245
+Russia,Khabarovskiy Kray,245
+Morocco,Grand Casablanca,245
+Eritrea,Ma'akel,245
+Syria,Rif Dimashq,244
+United Kingdom,Worcestershire,244
+France,Bretagne,244
+Senegal,Dakar,243
+France,Languedoc-Roussillon,242
+United Kingdom,Redcar and Cleveland,241
+United Kingdom,The,241
+Nigeria,Taraba state,240
+United Kingdom,Croydon,240
+Philippines,Cotabato province,239
+Uganda,Kitgum district,239
+Burkina Faso,Nord region,239
+United Kingdom,Dorset,239
+United Kingdom,Walsall,238
+Central African Republic,Ouaka province,237
+Brazil,Distrito Federal,236
+France,Champagne-Ardenne,236
+Colombia,Antioquia,235
+Afghanistan,Herat,235
+Brazil,Paraíba state,234
+Russia,Smolenskaya Oblast',233
+United Kingdom,Lisburn,233
+Jamaica,Clarendon,232
+Mexico,Guerrero,232
+Indonesia,Papua,232
+Ukraine,Rivnens'ka Oblast',231
+Poland,Lubelskie,231
+Algeria,Bouira province,230
+Netherlands,Gelderland,230
+Fiji,Western,230
+Yemen (North Yemen),Ḩajjah governorate,228
+South Sudan,Central Equatoria state,228
+Afghanistan,Konar,228
+Yemen (North Yemen),Laḩij governorate,227
+Libya,Benghazi district,226
+Pakistan,Punjab province,225
+Iraq,Karbala',225
+Ukraine,Volyns'ka Oblast',224
+Yemen,?ajjah,224
+Mexico,Colima state,223
+Yemen (North Yemen),Dali governorate,223
+Turkey,Sanliurfa,223
+United Kingdom,Tower Hamlets,223
+Russia (Soviet Union),Kabardino-Balkaria republic,222
+United Kingdom,Islington,222
+Niger,Tillabé,221
+Burundi,Cibitoke province,220
+Nepal,Mahakali zone,220
+France,Picardie,220
+United Kingdom,Omagh,220
+Niger,Maradi,220
+Cyprus,Limassol,219
+Uzbekistan,Toshkent Shahri,219
+Iraq,DiyaláZ,219
+Mexico,Durango state,218
+China,Yunnan,218
+Afghanistan,Ghazni,217
+Yemen,Adan,217
+Cuba,Cienfuegos,217
+Brazil,Mato Grosso state,216
+Jamaica,Saint Andrew,216
+Jamaica,Saint James,215
+Greece,Perifereia Voreiou Aigaiou,215
+Central African Republic,Bangui province,214
+Uganda,Pader district,214
+Mexico,Puebla,214
+Ireland,Monaghan,213
+China,Qinghai,213
+Germany,Hessen,213
+Nigeria,Lagos state,211
+New Zealand,Otago,211
+Iran,Sistan and Baluchestan province,210
+Senegal,Ziguinchor region,210
+Armenia,Syunik',210
+Colombia,Bogotá district,209
+Yemen (North Yemen),Aden governorate,209
+Thailand,Narathiwat,209
+Ghana,Upper East,209
+Somalia,Bakool region,208
+Russia,Komi,208
+Sudan,An Nil al Abya?,208
+Philippines,Leyte,208
+South Sudan,Unity state,207
+China,Guizhou,207
+Philippines,Lanao del Sur province,206
+Ukraine,Zakarpats'ka Oblast',206
+Russia,Lipetskaya Oblast',206
+Argentina,Santa Fe province,205
+Turkey,Antalya,205
+Tanzania,Dar es Salaam,204
+Bosnia-Herzegovina,Federation of Bosnia and Herzegovina,204
+United Kingdom,Argyll and Bute,204
+Greece,Perifereia Thessalias,204
+Spain,Castilla y LeóP,204
+Eritrea,Debubawi K'eyih Bahri,204
+Sudan,Blue Nile state,203
+South Sudan,Jonglei state,203
+Libya,Surt district,203
+Ukraine,Poltavs'ka Oblast',203
+India,Orissa state,202
+Japan,Hyogo,202
+South Korea,Kwangju-gwangyoksi,202
+Venezuela,Zulia,201
+Germany,Rheinland-Pfalz,201
+Myanmar,Ayeyarwady,200
+South Africa,Western Cape province,199
+Somalia,Mudug region,199
+South Korea,Kyongsang-bukto,199
+Colombia,Departamento de Norte de Santander,198
+Afghanistan,Balkh,198
+Germany,Schleswig-Holstein,197
+Myanmar,Rakhine State,197
+Japan,Aichi,196
+Netherlands,Noord-Brabant,196
+South Sudan,Wilayat Warab,196
+Cambodia,Banté Mé Cheay,195
+Russia,Krasnoyarskiy Kray,195
+Ireland,North Tipperary,195
+United Kingdom,Armagh,195
+Venezuela,Anzoágui,195
+Rwanda,Butare prefecture,194
+Ireland,Galway,194
+Russia,Vologodskaya Oblast',194
+South Korea,Pusan-gwangyoksi,194
+United Kingdom,East Lothian,194
+United Kingdom,Salford,193
+Latvia,Riga,193
+Mali,Koulikoro region,192
+Nigeria,Rivers state,192
+United Arab Emirates,Ash Shariqah,192
+Burkina Faso,Kadiogo,192
+Philippines,North Cotabato,192
+Turkey,Yalova,190
+Iraq,An Najaf,190
+United Kingdom,Wirral,189
+United Kingdom,South Ayrshire,189
+Trinidad And Tobago,Saint George,189
+United Kingdom,Ballymena,189
+Mexico,Ciudad de México,188
+Colombia,Guaviare department,188
+United Kingdom,Northern Ireland,188
+Colombia,Magdalena,188
+Oman,Al WustáU,188
+Afghanistan,Nurestan,188
+Mexico,Tabasco state,187
+Mexico,Baja California Sur state,187
+Philippines,South Cotabato,187
+Sudan,Southern Kordofan state,186
+Ukraine,Mykolayivs'ka Oblast',186
+Thailand,Chiang Mai,186
+Yemen,Amanat al `Asimah,186
+Greece,Perifereia Kentrikis Makedonias,186
+Zimbabwe,Masvingo,186
+North Korea,Kangwon-do,186
+Greece,Perifereia Stereas Elladas,185
+Russia,Voronezhskaya Oblast',185
+Lesotho,Maseru,185
+Canada,Nunavut,185
+South Korea,Inch'on-gwangyoksi,184
+Ireland,Carlow,184
+Zimbabwe,Harare,184
+Bangladesh,Khulna division,183
+Ireland,Roscommon,183
+Iran,Khorasan-e Shemali,183
+United Kingdom,Richmond upon Thames,182
+Sri Lanka,Sabaragamuwa,182
+Afghanistan,Oruzgan,182
+Mozambique,Maputo,181
+Somalia,Middle Juba region,180
+Burkina Faso,Centre Est region,180
+United Kingdom,Lewisham,180
+Ireland,Wexford,180
+South Sudan,Wilayat al Buhayrat,180
+Malaysia,Melaka,179
+Russia,Yaroslavskaya Oblast',178
+Ukraine,Vinnyts'ka Oblast',177
+Iraq,Dhi Qar,177
+Oman,Z¸ufar,177
+Venezuela,Miranda state,176
+France,Midi-Pyrées,176
+Sudan,Western Darfur state,175
+Rwanda,Ruhengeri prefecture,174
+United Kingdom,Derbyshire,173
+Iraq,Sala? ad Din,172
+Turkey,Erzurum,172
+Colombia,Boyacá department,171
+Burundi,Muramvya province,171
+Central African Republic,Ouham province,171
+South Africa,Northern Cape,171
+United Kingdom,Stirling,171
+Burkina Faso,Region du Nord,171
+Kenya,Mandera county,170
+Myanmar,Shan State,170
+Nigeria,Imo state,169
+Sudan,Gezira state,169
+Trinidad And Tobago,Caroni,169
+Japan,Fukuoka,169
+Philippines,Camarines Sur,169
+Mexico,México state,168
+Mexico,Quintana Roo state,168
+Algeria,Jijel province,168
+United Kingdom,Kensington and Chelsea,168
+United Kingdom,Dumfries and Galloway,168
+Mexico,Morelos state,167
+Ukraine,Odessa oblast,167
+Burundi,Makamba province,167
+Burundi,Bururi province,167
+El Salvador,San Salvador,167
+United Kingdom,West Lothian,167
+Sri Lanka,North Western,167
+Philippines,Negros Occidental province,166
+Yemen (North Yemen),Şan‘ā’ governorate,165
+DR Congo (Zaire),Nord Kivu region,165
+DR Congo (Zaire),Katanga province,165
+Yemen,Al Mahrah,165
+South Sudan,Wilayat Gharb al Istiwa'iyah,165
+Oman,Masqat,165
+Afghanistan,Zabol,165
+Iran,Qom,164
+Algeria,Ain Defla province,163
+Peru,Lima department,163
+Mexico,Oaxaca,163
+Italy,Emilia-Romagna,163
+Philippines,Marawi,163
+Cuba,Santiago de Cuba,163
+Mexico,Chiapas state,162
+Israel,Southern district,162
+Rwanda,Kigali-Rural prefecture,162
+Colombia,Santander,162
+China,Hunan,162
+Sweden,Vastra Gotalands Lan,162
+Iran,West Azarbaijan province,161
+Thailand,Sisaket,161
+Cameroon,Centre,161
+China,Guangxi,161
+Nigeria,Zamfara state,160
+Iran,Tehran province,160
+Italy,Veneto,160
+Somalia,Hiiraan,160
+Jamaica,Trelawny,160
+DR Congo (Zaire),Kasaï-Central province,158
+Sudan,Al Jazirah,158
+Bangladesh,Barisal,158
+Egypt,Al Minya governorate,157
+Mexico,Coahuila de Zaragoza,157
+France,Centre,157
+Cuba,Provincia de Las Tunas,157
+Sudan,West Darfur state,156
+Angola,Huambo province,156
+Greece,Perifereia Dytikis Elladas,156
+United Kingdom,Fermanagh,156
+Democratic Republic Of The Congo,Orientale,156
+United Kingdom,Liverpool,156
+Ethiopia,(ET10),156
+Angola,Malanje province,155
+Russia,Kaluzhskaya Oblast',155
+Chad,(CD04),155
+Rwanda,Gisenyi prefecture,154
+Grenada,Saint George,154
+Thailand,Songkhla,154
+Papua New Guinea,National Capital,154
+Belarus,Homyel'skaya Voblasts',154
+Burundi,Ruyigi province,153
+Thailand,Sa Kaeo,153
+Rwanda,Nord,153
+Germany,Sachsen-Anhalt,153
+United Kingdom,Neath Port Talbot,153
+Colombia,Valle del Cauca,153
+Rwanda,Gitarama prefecture,152
+Indonesia,Papua province,152
+Indonesia,Bali,152
+Spain,Galicia,152
+Ireland,Limerick,152
+Cyprus,Larnaca,152
+Iraq,Al Basrah,152
+Colombia,Casanare department,151
+Peru,Ayacucho department,151
+Nepal,Dhawalagiri zone,151
+Mexico,Veracruz-Llave,151
+Philippines,Lanao del Sur,151
+United Kingdom,Birmingham,151
+United Kingdom,Angus,151
+Ireland,Kildare,149
+Sudan,Nahr an Nil,149
+Indonesia,Sulawesi Tenggara,149
+Canada,Prince Edward Island,148
+Philippines,Basilan,148
+Nigeria,Delta state,147
+Afghanistan,Daykundi province,147
+Nigeria,Nasarawa state,146
+Somalia,Shabeellaha Hoose,146
+France,Pays de la Loire,146
+Ireland,County Fingal,146
+Cyprus,Famagusta,146
+Guatemala,Quiché department,145
+Ireland,South Tipperary,145
+Somalia,Bari,145
+South Korea,Cheju-do,145
+Cambodia,Kâal,145
+Russia,Arkhangel'skaya Oblast',145
+Mexico,Zacatecas,145
+Albania,Vlore,145
+Georgia,Abkhazia region,144
+Myanmar (Burma),Yangon region,144
+United Kingdom,East Dunbartonshire,144
+Algeria,Medea province,143
+Myanmar (Burma),Bago division,143
+Iraq,NinawáZ,143
+Bahrain,Al Janubiyah,143
+Indonesia,Kalimantan Barat,143
+Afghanistan,Panjsher province,142
+Brazil,Alagoas state,142
+South Sudan,Wilayat al Wahda,142
+Nigeria,Sokoto state,141
+Nigeria,Anambra state,141
+Guatemala,Guatemala department,141
+Angola,Benguela province,141
+Turkey,Kahramanmaras,141
+DR Congo (Zaire),Sud Kivu region,140
+Costa Rica,Limón province,140
+United Kingdom,Newry and Mourne,140
+Brazil,Estado de Pernambuco,140
+Russia,Pskovskaya Oblast',140
+Egypt,Al Jizah,140
+Philippines,Negros Oriental,140
+Turkey,Ağrı province,139
+Jamaica,Saint Elizabeth,139
+Burkina Faso,Yaadga region,138
+Ukraine,Kyiv Special Republican city,138
+Sri Lanka,North Central province,138
+Russia,Kostromskaya Oblast',138
+Guatemala,Departamento de Zacapa,138
+Nigeria,Nassarawa,137
+Malaysia,Negeri Sembilan,137
+Philippines,Quezon City,136
+Chad,Lac region,135
+Myanmar,Kachin State,135
+Kazakhstan,Gorod Astana,135
+Mozambique,Zambéa,135
+Ethiopia,Gambela Hizboch,135
+Ethiopia,Afar state,134
+Brazil,Sergipe state,134
+Poland,Podkarpackie,134
+Ireland,Clare,134
+Bangladesh,Dhaka division,133
+Philippines,Davao del Sur province,133
+United Kingdom,Hounslow,133
+Sri Lanka,Eastern province,132
+Thailand,Chanthaburi,132
+Cameroon,Extreme-Nord,132
+United Kingdom,Greenwich,132
+Mexico,Durango,132
+United Kingdom,Gwynedd,132
+Cuba,Villa Clara,132
+United Kingdom,Doncaster,132
+Argentina,TucumáAS,132
+Central African Republic,Haute-Kotto province,131
+China,Shandong,131
+Zimbabwe,Mashonaland Central,131
+Colombia,Bolír,131
+United Kingdom,Eilean Siar,131
+Yemen,Ibb,131
+Venezuela,Zulia state,130
+Croatia,Grad,130
+Russia,Adygeya,130
+Iraq,Dahuk,130
+United Kingdom,Hartlepool,130
+Russia,Chuvashiya,130
+Bahrain,Al WustáA,130
+Libya,Misrata district,129
+Spain,Canarias,129
+Mexico,Tamaulipas,129
+Bahrain,Al Mu?arraq,129
+Nigeria,Niger state,128
+China,Heilongjiang,128
+Russia,Karachayevo-Cherkesiya,128
+South Sudan,Upper Nile state,127
+Central African Republic,Ouham-Pendé province,127
+Russia,Novgorodskaya Oblast',127
+Ukraine,Kirovohrads'ka Oblast',127
+United Kingdom,North Ayrshire,127
+Turkey,Adana,127
+Mexico,Quintana Roo,127
+Portugal,Porto,127
+United Kingdom,Borough of Bedford,127
+Namibia,Oshana,127
+Italy,Toscana,126
+France,Lorraine,126
+Ukraine,Chernivets'ka Oblast',126
+Ethiopia,Gambella state,125
+Iraq,Al Başrah province,125
+Egypt,Assiut governorate,125
+France,Îe-de-France,125
+Cambodia,Kaôong,125
+United Kingdom,Midlothian,124
+United Kingdom,Sandwell,124
+United Kingdom,Denbighshire,124
+Slovak Republic,Bratislavsky Kraj,124
+Colombia,GuainíCO,124
+Ecuador,El Oro province,123
+Lebanon,Beqaa province,123
+Burundi,Ngozi province,123
+Cambodia,Svay Rieng,123
+Malawi,Blantyre,123
+Venezuela,Miranda,123
+Poland,Kujawsko-Pomorskie,123
+South Africa,KwaZulu-Natal province,122
+Sudan,Upper Nile state,122
+Angola,Huila province,122
+Tajikistan,Region of Republican Subordination,122
+Japan,Iwate,122
+United Kingdom,Havering,122
+Lebanon,Liban-Nord,122
+Venezuela,Aragua,121
+Philippines,Cebu,121
+Sierra Leone,Western Area,121
+France,Poitou-Charentes,121
+United Kingdom,Herefordshire,121
+DR Congo (Zaire),Kasaï province,120
+Mexico,Oaxaca state,120
+Sri Lanka,Western province,120
+Libya,Sha`biyat Surt,120
+Yemen,Shabwah,120
+Mali,Sikasso region,119
+Algeria,Chlef province,119
+Algeria,Tipaza province,119
+Cambodia (Kampuchea),Battambang province,119
+Central African Republic,Haut-Mbomou province,119
+Mozambique,Nampula,119
+Kazakhstan,Almaty Qalasy,119
+Malaysia,Sarawak,119
+Kenya,Lamu county,118
+Turkey,İstanbul province,118
+Thailand,Nakhon Ratchasima,118
+Philippines,Zambales,118
+Malaysia,Kedah,118
+Myanmar (Burma),Tanintharyi division,117
+Myanmar,Chin State,117
+Japan,Saga,117
+United Kingdom,Renfrewshire,117
+Italy,Campania,117
+Philippines,Metropolitan Manila province,116
+Venezuela,Anzoátegui state,116
+Azerbaijan,Xocali,116
+United Kingdom,Powys,116
+South Sudan,Wilayat Sharq al Istiwa'iyya,116
+Trinidad And Tobago,Port-of-Spain,116
+Fiji,Northern,116
+Turkey,Usak,116
+Liberia,Montserrado county,115
+Jamaica,Saint Mary,115
+Sweden,Vastmanlands Lan,115
+Yemen,Al Jawf,115
+Angola,Cuanza Sul province,114
+Libya,Darnah district,114
+Sudan,Al Ba?r al A?mar,114
+United Kingdom,Wrexham,114
+Yemen,Al Ma?wit,114
+United Kingdom,Sheffield,114
+Rwanda,Kigali prefecture,113
+Rwanda,Cyangugu prefecture,113
+Netherlands,Utrecht,113
+Democratic Republic Of The Congo,Nord-Kivu,113
+Turkey,Manisa,113
+Turkey,Hatay,113
+Jamaica,Manchester,113
+Malaysia,Kelantan,113
+Algeria,Skikda province,112
+Sudan,Western Equatoria state,112
+Spain,Murcia,112
+Belize,Orange Walk,112
+Spain,Pais Vasco,112
+Mexico,Morelos,112
+South Korea,Kangwon-do,112
+Iraq,Bābil province,111
+Nicaragua,Managua,111
+Philippines,Zamboanga del Sur province,110
+Ghana,Northern,110
+Colombia,Departamento del Cauca,110
+Spain,Castilla-La Manacha,110
+Kenya,Garissa county,109
+Bangladesh,Rajshahi division,109
+Malaysia,Perak,109
+United Kingdom,East Riding of Yorkshire,109
+Uruguay,Montevideo,109
+Philippines,Bulacan,109
+Colombia,Cesar,109
+Liberia,Margibi,109
+Egypt,Dumyat,109
+Iran,Kordestan province,108
+Peru,Junín department,108
+Iraq,Babil,108
+Italy,Liguria,108
+South Korea,Ch'ungch'ong-namdo,108
+United Kingdom,Derry,108
+Burkina Faso,Kuilsé region,107
+Nigeria,Edo state,107
+Guinea-Bissau,Bissau,107
+Sri Lanka,North Central,107
+Sudan,Janub Darfur,107
+Malaysia,Pahang,107
+Nigeria,Kano state,106
+Zimbabwe,Bulawayo,106
+Chile,BíBíCI,106
+United Kingdom,Solihull,106
+Mexico,Baja California Sur,106
+Niger,Diffa,106
+Indonesia,Papua Tengah province,105
+Ivory Coast,Lagunes district,105
+Ethiopia,SNNP state,105
+Bhutan,Thimphu,105
+China,Shanxi,105
+Sierra Leone,Western province,104
+Afghanistan,Bamian,104
+Guinea,Capitale d'Etat-Zone Speciale de Conakry,104
+India,Uttar Pradesh state,103
+India,Meghalaya state,103
+Mali,Kayes region,103
+Mozambique,Maputo province,103
+Burundi,Kayanza province,103
+Afghanistan,Laghman,103
+United Kingdom,St. Helens,103
+United Kingdom,Stoke-on-Trent,103
+United Kingdom,Kirklees,103
+Thailand,Pattani,103
+Turkey,Muş province,102
+Sweden,Skane Lan,102
+United Kingdom,West Dunbartonshire,102
+Sweden,Orebro,102
+Congo,Brazzaville region,101
+Rwanda,Kibungo prefecture,101
+Trinidad And Tobago,Victoria,101
+Switzerland,Aargau,101
+Portugal,Viseu,101
+Central African Republic,Bangui,101
+Venezuela,Bolívar state,100
+China,Nei Mongol,100
+Somalia,Nugaal,100
+United Kingdom,Stockport,100
+Romania,Tulcea,100
+Kuwait,Al Jahra',100
+Italy,Puglia,99
+Ireland,County Dun Laoghaire-Rathdown,99
+Philippines,Quezon,99
+Indonesia,Papua Pegunungan province,98
+Turkey,Elazığ province,98
+Venezuela,Aragua state,98
+Greece,Perifereia Ipeirou,98
+United Kingdom,Camden,98
+Angola,Luanda,98
+Philippines,Batangas City,98
+Malaysia,Pulau Pinang,98
+Indonesia,Maluku province,97
+Algeria,Batna province,97
+Philippines,Bukidnon province,97
+Algeria,Relizane province,97
+Honduras,Francisco MorazáHO,97
+Mongolia,Ulaanbaatar,97
+Guyana,Essequibo Islands-West Demerara,97
+Italy,Calabria,97
+Ukraine,Khmel'nyts'ka Oblast',97
+Ireland,Limerick City,97
+Angola,Uige province,96
+Angola,Cuando Cubango province,96
+Burundi,Rutana province,96
+Brazil,ParanáR,96
+Canada,Yukon,96
+Cameroon,Littoral,96
+Ireland,Kilkenny,96
+Papua New Guinea,Bougainville province,95
+Philippines,Agusan del Sur province,95
+Zimbabwe,Mashonaland West,95
+Nigeria,Ogun state,94
+Israel,Northern district,94
+Angola,Lunda Norte province,94
+Liberia,Lofa county,94
+Philippines,Compostela Valley province,94
+Philippines,Camarines Norte,94
+United Kingdom,Waltham Forest,94
+Mexico,YucatáMX,94
+Taiwan,Jinmen Xian,94
+Thailand,Ubon Ratchathani,93
+Turkey,Iç,93
+Russia,Tyumenskaya Oblast',93
+Philippines,Surigao del Sur province,92
+Algeria,Sidi bel Abbès province,92
+Cameroon,Sud-Ouest,92
+Ghana,Central,92
+United Kingdom,Dungannon,92
+Taiwan,Penghu Xian,92
+Bulgaria,Varna,92
+Burkina Faso,Sourou region,91
+Burundi,Kirundo province,91
+Poland,Podlaskie,91
+Ireland,Waterford,91
+United Kingdom,Caerphilly,91
+Cuba,Provincia de Artemisa,91
+Nigeria,Enugu state,90
+Sudan,Bahr-al-Jabal state,90
+Uganda,Bundibugyo district,90
+Central African Republic,Nana-Grébizi province,90
+Azerbaijan,Susa*,90
+Botswana,South East,90
+Algeria,Tébessa province,89
+Guyana,Upper Demerara-Berbice,89
+Namibia,Erongo,89
+Jamaica,Portland,89
+China,Chongqing,89
+Afghanistan,Paktia,89
+United Kingdom,Newham,89
+United Kingdom,Rhondda Cynon Taff,89
+United Kingdom,Borough of Cheshire East,89
+South Korea,Taejon-gwangyoksi,89
+Argentina,Cóba,89
+Japan,Kumamoto,89
+Poland,Slaskie,89
+Venezuela,Carabobo state,88
+Yemen,Dhamar,88
+DR Congo (Zaire),Tanganyika province,87
+Rwanda,Byumba prefecture,87
+Turkey,Kars province,87
+Somalia,Mudug,87
+South Korea,Kyongsang-namdo,87
+Namibia,Omaheke,87
+United Kingdom,Down,87
+Peru,Region de La Libertad,87
+Uganda,Butambala,87
+Syria,?amah,87
+Central African Republic,Ouaka prefecture,86
+Thailand,Buriram,86
+Sudan,Sinnar,86
+Sudan,Ash Shamaliyah,86
+Turkey,Malatya,86
+Afghanistan,Badghis,86
+Burkina Faso,Goulmou region,85
+Nigeria,Katsina state,85
+Syria,Tartus governorate,85
+India,Gujarat state,85
+Iraq,As Sulaymānīyah province,85
+New Zealand,Waikato,85
+Zimbabwe,Matabeleland North,85
+Ghana,Western,85
+Guyana,East Berbice-Corentyne,85
+United Arab Emirates,Ra's al Khaymah,85
+United Kingdom,Milton Keynes,85
+Portugal,Faro,85
+Honduras,Cortés department,84
+Israel,Jerusalem district,84
+Philippines,Masbate province,84
+DR Congo (Zaire),Kasaï Oriental province,84
+Central African Republic,Basse-Kotto province,84
+Uganda,Masaka,84
+Brazil,Minas Gerais,84
+Somalia,Woqooyi Galbeed,84
+Namibia,Otjozondjupa,83
+Afghanistan,Kondoz,83
+Turkey,Balikesir,83
+Philippines,Davao del Sur,83
+Philippines,Cavite City,83
+Philippines,Bacolod,83
+Afghanistan,Sar-e Pol,83
+Jamaica,Westmoreland,83
+Cuba,Provincia de Mayabeque,83
+United Kingdom,Hackney,83
+United Kingdom,Ealing,83
+Saudi Arabia,Najran,83
+Algeria,Tlemcen province,82
+Philippines,Pampanga,82
+Indonesia,Nusa Tenggara Timur,82
+Netherlands,Zeeland,82
+Barbados,Saint Michael,82
+South Korea,Ch'ungch'ong-bukto,82
+Nigeria,Kogi state,81
+Sudan,East Darfur state,81
+Angola,Moxico province,81
+Central African Republic,Mbomou province,81
+Ireland,Sligo,81
+Niger,Zinder,81
+United Kingdom,Gateshead,81
+Tunisia,(TS26),81
+Italy,Abruzzo,81
+Indonesia,Yogyakarta,81
+Mexico,Aguascalientes,81
+Ecuador,ManabíC,81
+Indonesia,Sumatera Selatan,81
+Lebanon,Mount Lebanon province,80
+Philippines,Negros Oriental province,80
+Egypt,Cairo governorate,80
+Uganda,Lira district,80
+Philippines,Northern Samar province,80
+Japan,Saitama,80
+Poland,Warminsko-Mazurskie,80
+Japan,Yamagata,80
+United Kingdom,Falkirk,80
+United Kingdom,North Lincolnshire,80
+Moldova,Chisinau,80
+Turkey,Tunceli,80
+Burkina Faso,Liptako region,79
+Sudan,Eastern Equatoria state,79
+Armenia,Vayots' Dzor,79
+Jamaica,Saint Thomas,79
+Costa Rica,LimóS,79
+Laos,(LA11),79
+Morocco,Souss-Massa-DrâMO,79
+Netherlands,Limburg,79
+Brazil,Acre,79
+Ethiopia,Benishangul-Gumuz state,78
+Togo,Maritime region,78
+Angola,Cuanza Norte province,78
+Japan,Chiba,78
+Trinidad And Tobago,Tobago,78
+United Kingdom,Shetland Islands,78
+Russia,Chelyabinskaya Oblast',78
+Jamaica,Saint Ann,78
+Brazil,CearáR,78
+Mexico,Hidalgo,78
+Ireland,Longford,78
+Haiti,L'Artibonite department,77
+Mozambique,Nampula province,77
+Turkey,Gaziantep,77
+Uganda,Mukono,77
+Brazil,Rio Grande do Sul,77
+Cyprus,Nicosia,77
+France,Bourgogne,77
+Philippines,Sorsogon province,76
+Spain,País Vasco autonomous community,76
+Cambodia (Kampuchea),Banteay Meanchey province,76
+Philippines,Sultan Kudarat province,76
+DR Congo (Zaire),Équateur province,76
+United Kingdom,Carmarthenshire,76
+United Kingdom,North Somerset,76
+Ghana,Eastern,76
+Afghanistan,Baghlan,76
+Tajikistan,Khatlon,76
+Russia,Chukotskiy Avtonomnyy Okrug,76
+Nigeria,Osun state,75
+Turkey,Erzincan province,75
+Turkey,Hatay province,75
+Brazil,Rio Grande do Sul state,75
+Cambodia,Batdââ,75
+Cambodia,Pouthisat,75
+Philippines,Lapu-Lapu,75
+Japan,Niigata,75
+Argentina,Mendoza,75
+Iraq,Maysan,75
+Ireland,Waterford City,75
+Russia,Zabaykal'skiy Kray,75
+Philippines,Iloilo,75
+Iraq,Sulaymānīyah province,74
+Venezuela,Lara state,74
+Venezuela,Amazonas,74
+Philippines,Sulu,74
+Indonesia,Sulawesi Selatan,74
+Turkey,Van,74
+Democratic Republic Of The Congo,Éuateur,74
+Mozambique,Sofala province,73
+Nigeria,Bauchi state,73
+Thailand,Songkhla province,73
+Azerbaijan,Agdam rayon,73
+Yemen,Sadah,73
+Greece,Perifereia Ionion Nison,73
+Uganda,Kasese,73
+Italy,Piemonte,73
+Bolivia,Santa Cruz,73
+Guyana,Barima-Waini,73
+Philippines,Pasay,73
+Central African Republic,Nana-Mambéré prefecture,72
+Iran,Kermanshah province,72
+Philippines,Lanao del Norte province,72
+Sudan,Kassala state,72
+Spain,Asturias,72
+Japan,Fukushima,72
+Austria,Oberörreich,72
+United Kingdom,Oldham,72
+Rwanda,Ouest,72
+Myanmar,Magway,72
+Ecuador,Santa Elena province,71
+South Africa,Cape province,71
+Afghanistan,Bamyan province,71
+Japan,Tokushima,71
+Russia,Nenetskiy Avtonomnyy Okrug,71
+Colombia,Departamento del Huila,71
+Cuba,Guantámo,71
+Niger,Agadez region,70
+Iran,Khuzestan province,70
+Tunisia,Kassérine governorate,70
+Portugal,SantaréPO,70
+Suriname,Paramaribo,70
+Turkey,Adiyaman,70
+Burundi,Muyinga province,69
+Congo,Pool region,69
+United Kingdom,Conwy,69
+Russia,Sakhalinskaya Oblast',69
+Azerbaijan,Laç,69
+Cote D'ivoire,Lagunes,69
+Norway,Buskerud,69
+Chad,OuaddaïD,69
+Uganda,Masindi,69
+Zambia,Eastern,69
+United Kingdom,Ards,69
+Denmark,Sjæand,69
+Russia (Soviet Union),Bryansk oblast,68
+South Sudan,Warap state,68
+Angola,Bengo province,68
+Somalia,Woqooyi Galbeed region,68
+Philippines,Quezon province,68
+Austria,Niederörreich,68
+Niger,Dosso,68
+Gambia,Western,68
+United Kingdom,Shropshire,68
+Equatorial Guinea,Provincia de Bioko Norte,68
+Ethiopia,Eritrea province,67
+New Zealand,Taranaki,67
+Somalia,Galguduud,67
+Germany,Mecklenburg-Vorpommern,67
+Thailand,Lampang,67
+Turkey,Siirt,67
+Italy,Sardegna,67
+United Kingdom,Newtownabbey,67
+South Sudan,Lakes state,66
+South Sudan,West Bahr-al-Ghazal state,66
+Turkey,Kahramanmaraş province,66
+Peru,Huánuco department,66
+Tanzania,Arusha,66
+Japan,Ishikawa,66
+Philippines,Laguna,66
+South Sudan,Wilayat Shimal Bahr al Ghazal,66
+Brazil,Amazonas,66
+Mexico,San Luis Potosí state,65
+India,National Capital territory,65
+Iraq,Karbalā’ province,65
+Nigeria,Kwara state,65
+Nigeria,Oyo state,65
+Algeria,Constantine province,65
+Iraq,An Najaf province,65
+Japan,Kagoshima,65
+United Kingdom,Monmouthshire,65
+Paraguay,Villeta,65
+Haiti,Nord-Ouest,65
+Turkey,Sivas,65
+Russia,Orlovskaya Oblast',65
+North Korea,Hamgyong-namdo,65
+Colombia,Quindío department,64
+Ukraine,Autonomous Republic of Crimea,64
+Turkey,Şanlıurfa province,64
+Kenya,North Eastern province,64
+Haiti,Sud-Est,64
+Namibia,Kunene,64
+France,Limousin,64
+Philippines,Nueva Ecija,64
+Colombia,Tolima,64
+Dominican Republic,La Altagracia,64
+Ethiopia,Binshangul Gumuz,64
+Nigeria,Bayelsa state,63
+Philippines,Agusan del Norte province,63
+Burundi,Karuzi province,63
+Central African Republic,Ombella-M'Poko province,63
+Afghanistan,Jowzjan,63
+Turkey,Bursa,63
+Burkina Faso,Region du Sahel,63
+New Zealand,Bay of Plenty,63
+Turkey,Mugla,63
+Burkina Faso,Nakambé region,62
+Nigeria,Ebonyi state,62
+Yemen (North Yemen),Ibb governorate,62
+Algeria,Mascara province,62
+Sudan,Equatoria state,62
+Venezuela,FalcóE,62
+Russia,Kurganskaya Oblast',62
+Mexico,Nayarit,62
+Liberia,Nimba,62
+Bulgaria,Dobrich,62
+Afghanistan,Kapisa,62
+Indonesia,Kalimantan Tengah,62
+DR Congo (Zaire),Maniema province,61
+Philippines,Samar province,61
+South Africa,Orange Free State province,61
+Uganda,Kasese district,61
+Japan,Yamaguchi,61
+United Kingdom,Windsor and Maidenhead,61
+Peru,Cusco,61
+Egypt,Al Ba?r al A?mar,61
+Taiwan,Tainan Municipality,61
+Sri Lanka,Uva,61
+Afghanistan,Farah,61
+Burkina Faso,Sirba region,60
+Nigeria,Kebbi state,60
+Benin,Alibori department,60
+Philippines,South Cotabato province,60
+Philippines,Camarines Sur province,60
+Chad,Ouaddai region,60
+Bulgaria,Burgas,60
+Argentina,Buenos Aires,60
+Russia,Kareliya,60
+Colombia,Atláico,60
+Angola,Lunda Sul province,59
+Algeria,Tiaret province,59
+Indonesia,Banten,59
+Finland,Uusimaa Region,59
+Greece,Perifereia Dytikis Makedonias,59
+Philippines,Masbate,59
+Philippines,Kabankalan City,59
+Yemen,A? ?ali,59
+Liberia,Grand Cape Mount,59
+Azerbaijan,Naxçan**,59
+United Kingdom,Ballymoney,59
+Turkey,Afyonkarahisar,59
+Bulgaria,Turgovishte,59
+South Sudan,West Equatoria state,58
+South Africa,South West Africa (Namibia),58
+Ivory Coast,Moyen-Cavally district,58
+Costa Rica,San José province,58
+Ghana,Volta,58
+Philippines,City of Taguig,58
+United Kingdom,Cookstown,58
+Finland,Lapland,58
+Oman,Al Mintaqah ash Sharqiyah,58
+United Kingdom,Halton,58
+Somalia,Awdal,58
+Philippines,Iloilo City,58
+Armenia,Armavir,58
+United Kingdom,Dudley,58
+Central African Republic,Lim-Pendé prefecture,57
+India,Arunachal Pradesh state,57
+Sudan,Jonglei state,57
+United Kingdom,Bridgend,57
+Zimbabwe,Manicaland,57
+Colombia,Departamento de Caldas,57
+Niger,Dosso region,56
+Ghana,Upper East region,56
+Philippines,Davao del Norte province,56
+Mozambique,Niassa,56
+Japan,Wakayama,56
+Taiwan,Kao-hsiung,56
+Egypt,Al Bu?ayrah,56
+Egypt,Matru?,56
+Colombia,La Guajira,56
+Namibia,Omusati,56
+Denmark,Nordjylland,56
+Spain,Comunidad Autonoma de Aragon,56
+Mexico,Aguascalientes state,55
+Russia (Soviet Union),Stavropol krai,55
+Kenya,Nairobi province,55
+Denmark,Syddanmark,55
+Afghanistan,Panjshir,55
+Trinidad And Tobago,Saint Andrew,55
+Poland,Pomorskie,55
+Malawi,Kasungu,55
+Philippines,Isabela,55
+Azerbaijan,T?rt?r,55
+Burkina Faso,Soum region,54
+Algeria,Bejaia province,54
+Tajikistan,Khatlon region,54
+Russia (Soviet Union),Azerbaijan SSR,54
+Cuba,Camagü,54
+Poland,Lóie,54
+Taiwan,Hualian Xian,54
+Italy,Friuli-Venezia Giulia,54
+North Korea,Hamgyong-bukto,54
+Netherlands,Overijssel,54
+Philippines,Batangas,54
+Venezuela,Monagas,54
+Latvia,Rezeknes Novads,54
+Iran,Esfahan province,53
+Lebanon,North Lebanon province,53
+Azerbaijan,Terter rayon,53
+Yemen (North Yemen),‘Amrān governorate,53
+Ireland,Cavan,53
+Azerbaijan,Agdam,53
+Taiwan,Taidong Xian,53
+Lebanon,AakkâLE,53
+United Kingdom,Thurrock,53
+Mexico,San Luis PotosíX,53
+Malawi,Mzimba,53
+Cuba,Pinar del RíCU,53
+Thailand,Samut Prakan,53
+Saudi Arabia,Asir,53
+Uganda,Kitgum,53
+Central African Republic,Haut-Mbomou prefecture,52
+Mozambique,Gaza province,52
+El Salvador,San Salvador department,52
+Philippines,Davao Oriental province,52
+Guatemala,San Marcos department,52
+Yemen (North Yemen),al-Bayḑā’ governorate,52
+Yemen (North Yemen),Ta'izz governorate,52
+Azerbaijan,K?lb?c?r,52
+Venezuela,Estado Guarico,52
+Uganda,Mbarara District,52
+Philippines,Dapitan,52
+Mali,Kayes,52
+Uganda,Luwero,52
+Malta,Mosta,52
+Honduras,ColóO,52
+Thailand,Loei,52
+Russia,Udmurtiya,52
+United Kingdom,Blaenau Gwent,52
+Central African Republic,Ouham prefecture,51
+DR Congo (Zaire),Mai-Ndombe province,51
+Yemen (North Yemen),Amran governorate,51
+Kenya,Western province,51
+Algeria,Saida province,51
+Kyrgyzstan,Batken oblast,51
+Libya,Sabha district,51
+Libya,Al Wahat district,51
+Burkina Faso,Cascades region,51
+Philippines,Ilocos Norte,51
+South Korea,Cholla-bukto,51
+Sweden,Uppsala Lan,51
+United Kingdom,Strabane,51
+Brazil,ParáR,51
+Colombia,BoyacáO,51
+Kenya,Turkana county,50
+Iraq,Maysān province,50
+Liberia,Nimba county,50
+India,Madhya Pradesh state,50
+Turkey,Sivas province,50
+Rwanda,Western province,50
+Trinidad And Tobago,Saint Patrick,50
+Liberia,Bong,50
+United Kingdom,Bexley,50
+Uganda,Arua,50
+United Kingdom,Barking and Dagenham,50
+Brazil,Piauhy,50
+Afghanistan,Vardak,50
+Egypt,Kafr ash Shaykh,50
+Peru,Ucayali,50
+Ecuador,Los Ríos province,49
+Togo,Savanes region,49
+Ukraine,Zhytomyr oblast,49
+Philippines,Albay province,49
+China,Hebei,49
+Taiwan,Pingdong Xian,49
+United Kingdom,Haringey,49
+Mozambique,Gaza,49
+Yemen,Amran,49
+United Kingdom,North Tyneside,49
+Mali,Tombouctou,49
+Benin,Alibori,49
+Somalia,Sool region,48
+Central African Republic,Ouham-Pendé prefecture,48
+Myanmar,Bago,48
+Turkmenistan,Ahal,48
+Lesotho,Leribe,48
+Guatemala,Escuintla,48
+United Kingdom,Stockton-on-Tees,48
+United States,Puerto Rico,48
+Iran,Golestan,48
+Saudi Arabia,Jazan region,47
+Iraq,Wāsiţ province,47
+Turkey,Erzurum province,47
+Russia,Vladimirskaya Oblast',47
+United Kingdom,Knowsley,47
+Jordan,Al Karak,47
+Thailand,Mae Hong Son,47
+United Kingdom,West Berkshire,47
+Niger,Agadez,47
+Uganda,Mbale,47
+Iceland,(IC10),47
+Democratic Republic Of The Congo,Katanga,47
+Brazil,MaranhãBR,47
+Norway,Nordland,47
+Iraq,Dhī Qār province,46
+Russia,Ivanovskaya Oblast',46
+United Kingdom,East Renfrewshire,46
+Austria,Salzburg,46
+United Kingdom,Moray,46
+Poland,Mazowieckie,46
+South Sudan,Wilayat Gharb Bahr al Ghazal,46
+Philippines,Zamboanga del Norte,46
+Italy,Trentino-Alto Adige,46
+Armenia,Lorri,46
+Japan,Miyagi,46
+Denmark,Hovedstaden,46
+Netherlands,Drenthe,46
+United Kingdom,Wigan,46
+Malaysia,Terengganu,46
+Finland,Landskapet Birkaland,46
+Turkey,Diyarbakir,46
+Bulgaria,Sofiya,46
+France,Alsace,46
+Rwanda,Est,46
+Nigeria,Abia state,45
+Israel,Tel Aviv district,45
+Philippines,Misamis Oriental province,45
+Algeria,M'Sila province,45
+Rwanda,Gikongoro prefecture,45
+Sudan,Unity state,45
+Ivory Coast,Lagunes region,45
+France,Provence-Alpes-Côte d’Azur region,45
+United Kingdom,Merthyr Tydfil,45
+Armenia,Geghark'unik',45
+France,Franche-ComtéR,45
+Somalia,Jubbada Dhexe,45
+Philippines,Lanao del Norte,45
+Philippines,Ilocos Sur,45
+Egypt,Janub Sina',45
+Laos,Viangchan,45
+Uganda,Iganga,45
+Chile,III Region,45
+Finland,North Karelia,45
+Cuba,Granma,45
+Afghanistan,Ghowr,45
+Azerbaijan,Samux,45
+South Africa,Gauteng province,44
+Algeria,Oran province,44
+Sri Lanka,Southern province,44
+Central African Republic,Vakaga province,44
+Burkina Faso,Hauts Bassins region,44
+Zambia,Central,44
+Indonesia,Kalimantan Selatan,44
+Eritrea,Gash Barka,44
+Tunisia,Madanin,44
+Saint Lucia,Castries,44
+Zimbabwe,Midlands,44
+Netherlands,Groningen,44
+Bulgaria,Plovdiv,44
+Mozambique,Zambézia province,43
+Iran,Hormozgan province,43
+Kenya,Nairobi city county,43
+Niger,Tahoua region,43
+Russia,Sakha (Yakutiya),43
+Russia,Buryatiya,43
+Thailand,Kanchanaburi,43
+China,Ningxia,43
+Turkey,Kayseri,43
+Saint Vincent And The Grenadines,Grenadines,43
+Iraq,Qadissiya Muhafadha,43
+Chile,Valparaí,43
+Mexico,Colima,43
+Colombia,CaquetáO,43
+Belarus,Vitsyebskaya Voblasts',43
+Ukraine,Poltava oblast,42
+DR Congo (Zaire),Kinshasa province,42
+Liberia,Bong county,42
+Tajikistan,Sughd region,42
+Haiti,Centre,42
+Philippines,Cebu City,42
+United Kingdom,East Ayrshire,42
+Brazil,Rio Grande do Norte,42
+Somalia,Gedo,42
+Greece,Perifereia Anatolikis Makedonias kai Thrakis,42
+Taiwan,Taoyuan Xian,42
+Uganda,Kibale,42
+Spain,Islas Baleares,42
+Argentina,Antáida e Islas del Atláico Sur,42
+Colombia,QuindíCO,42
+Peru,Ancash,42
+Papua New Guinea,Bougainville,42
+Mexico,Hidalgo state,41
+Iran,East Azarbaijan province,41
+Israel,Central district,41
+Nigeria,Akwa Ibom state,41
+South Sudan,East Equatoria state,41
+Azerbaijan,Khankendy city municipality,41
+Kenya,Eastern province,41
+Switzerland,Ticino,41
+Indonesia,Sumatera Barat,41
+Spain,Comunidad Autonoma de Extremadura,41
+Iraq,Kut,41
+Botswana,Central,41
+Poland,Dolnoslaskie,41
+Mali,Koulikoro,41
+Philippines,Laoag,41
+Peru,Piura,41
+Philippines,Olongapo,41
+Thailand,Mukdahan,41
+Nigeria,Ondo state,40
+DR Congo (Zaire),Kongo Central province,40
+India,Karnataka state,40
+Iran,Fars province,40
+Libya,Jabal al Gharbi district,40
+Liberia,Bomi county,40
+Philippines,Isabela province,40
+Kenya,Marsabit county,40
+Russia,Tomskaya Oblast',40
+Panama,ChiriquíM,40
+Mexico,Guanajuato,40
+Poland,Wielkopolskie,40
+Afghanistan,Faryab,40
+Turkey,Çrum,40
+Cuba,Sancti Spítus,40
+Norway,Rogaland,40
+Sudan,Sennar state,39
+Algeria,Djelfa province,39
+Liberia,Grand Cape Mount county,39
+Philippines,Cagayan province,39
+Iraq,At-Ta'mim province,39
+Azerbaijan,Fizuli rayon,39
+Turkey,Tokat province,39
+Yemen (North Yemen),‘Adan governorate,39
+Nigeria,Gombe state,39
+Venezuela,Barinas,39
+France,Corse,39
+Philippines,Abra,39
+Mexico,Campeche,39
+Taiwan,Zhanghua Xian,39
+El Salvador,San Vicente,39
+Taiwan,Yilan Xian,39
+Chile,Magallanes y Antáica Chilena,39
+Norway,Hedmark,39
+Kosovo,Mitrovica,39
+Indonesia,Nusa Tenggara Barat,39
+Central African Republic,Vakaga prefecture,38
+Saudi Arabia,Najrān region,38
+Sri Lanka,Central province,38
+Venezuela,Táchira state,38
+Algeria,Tissemsilt province,38
+Indonesia,Sulawesi Utara,38
+Namibia,Okavango,38
+United Kingdom,Trafford,38
+Bulgaria,Khaskovo,38
+United Kingdom,Central Bedfordshire,38
+Myanmar,Kayin State,38
+United Kingdom,Kingston upon Thames,38
+Turkey,Edirne,38
+Algeria,Annaba,38
+Philippines,Pagadian City,38
+Nepal,Narayani,38
+Saudi Arabia,Riyadh region,37
+Benin,Atacora department,37
+Ethiopia,Addis Ababa Chartered city,37
+Philippines,Leyte province,37
+Philippines,Zamboanga del Norte province,37
+Croatia,Brod-Posavina county,37
+Uganda,Kabarole district,37
+Central African Republic,Mambéré-Kadéi province,37
+Bulgaria,Blagoevgrad,37
+Liberia,Lofa,37
+Turkey,Mardin,37
+Mauritania,Trarza,37
+Colombia,Arauca,37
+Belize,Stann Creek,37
+Philippines,Antique,37
+Uganda,Mpigi,37
+Saint Kitts And Nevis,Saint George Basseterre,37
+Tunisia,Safaqis,37
+United Kingdom,Southend-on-Sea,37
+Turkey,Bartin Ili,37
+United Kingdom,Ceredigion,37
+Argentina,Chubut,37
+United Kingdom,Plymouth,37
+Chile,Antofagasta,37
+Taiwan,T'ai-chung,37
+Thailand,Nakhon Si Thammarat,37
+Tanzania,Kagera,37
+Canada,Quebec province,36
+Algeria,Setif province,36
+DR Congo (Zaire),Kinshasa city region,36
+Kenya,Coast province,36
+Sri Lanka,North Western province,36
+Turkey,Gaziantep province,36
+Burundi,Cankuzo province,36
+Honduras,Francisco Morazán department,36
+Central African Republic,Kémo province,36
+Zimbabwe,Matabeleland South,36
+Venezuela,Sucre,36
+United Kingdom,Bromley,36
+North Korea,P'yongan-bukto,36
+United Kingdom,Coleraine,36
+Turkey,Isparta,36
+Uganda,Mityana,36
+Malawi,Mulanje,36
+Zambia,Western,36
+Uganda,Busia,36
+Croatia,Vukovarsko-Srijemska,36
+Costa Rica,Provincia de Puntarenas,36
+Morocco,Marrakech-Tensift-Al Haouz,36
+Uganda,Hoima,36
+Indonesia,Jambi,36
+Ecuador,Esmeraldas province,35
+Chad,Logone Oriental region,35
+Israel,Haifa district,35
+Angola,Cunene province,35
+Angola,Luanda province,35
+Cambodia (Kampuchea),Preah Vihear province,35
+Cambodia (Kampuchea),Oddar Meanchey province,35
+Sudan,Central Equatoria state,35
+Cambodia,Khet Siemreab-Otar Meanchey,35
+Georgia,Abkhazia**,35
+Namibia,Karas,35
+Cameroon,Nord,35
+Czech Republic,Stredoceský,35
+Indonesia,Riau,35
+Zambia,Copperbelt,35
+Armenia,Aragatsotn,35
+Uganda,Jinja,35
+United Kingdom,Portsmouth,35
+Honduras,Departamento de Cortes,35
+Uganda,Kabarole,35
+Guyana,Mahaica-Berbice,35
+Azerbaijan,Goranboy,35
+Russia (Soviet Union),Moscow gorod,34
+Sudan,White Nile state,34
+Tanzania,Dar es Salaam region,34
+Ethiopia,Wollo province,34
+Senegal,Kolda region,34
+Tajikistan,Dushanbe independent city,34
+Peru,San Martín department,34
+Uganda,Apac district,34
+Ivory Coast,Dix-Huit Montagnes region,34
+Haiti,Nord-Est,34
+Austria,Steiermark,34
+Brazil,Estado de Mato Grosso,34
+Namibia,Ohangwena,34
+Morocco,MeknèTafilalet,34
+Ireland,Leitrim,34
+Sudan,Al Qa?arif,34
+Sweden,Ostergotland,34
+Namibia,Hardap,34
+China,Xinjiang,34
+Philippines,Nueva Vizcaya,34
+Morocco,Oriental,34
+Belize,Toledo,34
+Oman,Ad Dakhiliyah,34
+Haiti,Sud,34
+Colombia,Meta,34
+Armenia,Ararat,34
+Kosovo,Vucitrn,34
+Egypt,Al Ismailiyah,34
+Slovak Republic,Zilinsky Kraj,34
+DR Congo (Zaire),Tshopo province,33
+Iran,Alborz province,33
+Mozambique,Inhambane province,33
+Tajikistan,Gorno-Badakhshan Autonomous region,33
+Sudan,Western Equatoria province,33
+Zambia,Eastern province,33
+Uganda,Soroti district,33
+Uganda,Moroto district,33
+Philippines,Surigao del Norte province,33
+Algeria,Annaba province,33
+Guinea,Nzerekore region,33
+Sudan,Warrap state,33
+DR Congo (Zaire),Kinshasa city province,33
+Central African Republic,Nana-Mambéré province,33
+Somalia,Sanaag,33
+Afghanistan,Lowgar,33
+United Kingdom,Magherafelt,33
+Burundi,Muyinga,33
+Cambodia,KâôB,33
+Uganda,Rakai,33
+Norway,Finnmark,33
+Japan,Aomori,33
+Finland,Northern Ostrobothnia,33
+Somalia,Shabeellaha Dhexe,33
+Mali,Séu,33
+United Kingdom,Banbridge,33
+Afghanistan,Takhar,33
+Papua New Guinea,Northern,33
+North Korea,P'yongan-namdo,33
+United Kingdom,Wakefield,33
+Colombia,Putumayo,33
+Burkina Faso,Tapoa region,32
+Nigeria,Federal Capital territory,32
+Brazil,São Paulo state,32
+DR Congo (Zaire),Haut-Uélé province,32
+Mozambique,Tete province,32
+Guatemala,Huehuetenango department,32
+DR Congo (Zaire),Haut-Zaïre region,32
+Ivory Coast,Moyen-Cavally region,32
+Malta,Birkirkara,32
+Greenland,Qaasuitsup Kommunia,32
+Tanzania,Mbeya,32
+Thailand,Trat,32
+United Kingdom,Blackburn with Darwen,32
+Chile,AraucaníCI,32
+Denmark,Midtjylland,32
+Tajikistan,Leninobod,32
+Armenia,Shirak,32
+Laos,Louangphabang,32
+Latvia,Balvu Novads,32
+Central African Republic,Vakaga,32
+Burkina Faso,Bankui region,31
+Chad,Wadi Fira region,31
+Russia (Soviet Union),Krasnodar krai,31
+Liberia,River Cess county,31
+Turkey,Adıyaman province,31
+Peru,Ayacucho region,31
+Congo,Brazzaville,31
+Azerbaijan,Fuzuli Rayonu,31
+Japan,Nagasaki,31
+Egypt,Al Minya,31
+Malawi,Salima,31
+Thailand,Rayong,31
+Philippines,Sagay City,31
+Netherlands,Friesland,31
+Uganda,Kisoro,31
+Democratic Republic Of The Congo,Kasaïccidental,31
+Uganda,Kampala district,30
+Colombia,Vichada department,30
+DR Congo (Zaire),Haut-Katanga province,30
+India,Telangana state,30
+Iran,Ilam province,30
+Philippines,Oriental Mindoro province,30
+Cambodia (Kampuchea),Siem Reap Oddar Meanchey province,30
+Croatia,Zadar-Knin county,30
+Sudan,Western Bahr-al-Ghazal state,30
+DR Congo (Zaire),Bas Congo province,30
+Central African Republic,Bamingui-Bangoran province,30
+Brazil,Mato Grosso do Sul,30
+Spain,Cantabria,30
+United Kingdom,Bolton,30
+Ghana,Upper West,30
+Cambodia,KâóThum,30
+Turkey,Sinop,30
+Malawi,Mangochi,30
+Uganda,Kabale,30
+Peru,Ayacucho,30
+Tunisia,Al Qasrayn,30
+Russia,Altayskiy Kray,30
+Luxembourg,Grevenmacher,30
+Mozambique,Sofala,30
+Colombia,Amazonas,30
+Taiwan,Jiayi Shi,30
+Argentina,Santiago del Estero,30
+Kyrgyzstan,Chü3,30
+Guatemala,Huehuetenango,30
+Rwanda,Kigali,30
+Moldova,Stefan-Voda,30
+Colombia,Sucre,30
+Algeria,BejaïAG,30
+Central African Republic,Haute-Kotto prefecture,29
+Mozambique,Niassa province,29
+Mozambique,Manica province,29
+Sri Lanka,Uva province,29
+Philippines,Eastern Samar province,29
+Philippines,Kalinga province,29
+Azerbaijan,Kelbajar rayon,29
+Moldova,Dubasari raion,29
+Chad,Logone Occidental region,29
+Central African Republic,Lobaye province,29
+Guatemala,Jutiapa,29
+Portugal,Distrito de Setubal,29
+United Kingdom,Cheshire West and Chester,29
+Mozambique,Inhambane,29
+Taiwan,Nantou Xian,29
+Ethiopia,Sumale,29
+North Korea,Hwanghae-namdo,29
+Brazil,Santa Catarina,29
+Russia,Kemerovskaya Oblast',29
+New Zealand,Southland,29
+Thailand,Phetchaburi,29
+Philippines,Muntinlupa City,29
+United Kingdom,Merton,29
+Tanzania,Morogoro,29
+Finland,Southwest Finland,29
+Uganda,Kiruhura,29
+Guyana,Upper Takutu-Upper Essequibo,29
+Burkina Faso,Region de la Boucle du Mouhoun,29
+Argentina,Catamarca,29
+Liberia,Maryland,29
+Bermuda,Hamilton,29
+Namibia,Caprivi,29
+Hungary,Szabolcs-SzatmáBereg,29
+Italy,Basilicata,29
+Haiti,Nord,29
+Papua New Guinea,Enga province,28
+Philippines,Camarines Norte province,28
+Ethiopia,Shewa province,28
+Ethiopia,Hararghe province,28
+Liberia,Grand Gedeh county,28
+Liberia,Grand Bassa county,28
+Myanmar (Burma),Yangon division,28
+Philippines,Pampanga province,28
+Philippines,Iloilo province,28
+Azerbaijan,Khojavend rayon,28
+Georgia,Samegrelo-Zemo Svaneti rerion,28
+Turkey,Iğdır province,28
+Uganda,Kotido district,28
+Azerbaijan,Ismayilli,28
+Madagascar,Antananarivo,28
+Mozambique,Manica,28
+United Kingdom,Carrickfergus,28
+Costa Rica,Guanacaste,28
+Sierra Leone,Northern,28
+Germany,Bremen,28
+Tanzania,Kilimanjaro,28
+Philippines,City of Pasig,28
+Taiwan,Hsin-pei Shih,28
+United Kingdom,Isle of Anglesey,28
+Nepal,Karnali,28
+Greenland,Kommuneqarfik Sermersooq,28
+Papua New Guinea,Enga,28
+Philippines,City of Tarlac,28
+Nicaragua,Carazo,28
+United Kingdom,Flintshire,28
+Russia,Penzenskaya Oblast',28
+Libya,Sha`biyat Darnah,28
+Maldives,North Central Province,28
+Dominica,Saint Mark,28
+Guatemala,Izabal,28
+Bolivia,Tarija,28
+Ghana,Northern region,27
+Yemen (North Yemen),Dhamār governorate,27
+Libya,Zawiyah district,27
+Spain,Community of Madrid,27
+Cambodia (Kampuchea),Kompong Thom province,27
+El Salvador,Chalatenango department,27
+Philippines,Sarangani province,27
+Guatemala,Sololá department,27
+Venezuela,Sucre state,27
+Libya,Mourzouq district,27
+Kenya,Elgeyo Marakwet county,27
+Burundi,Bururi,27
+Burundi,Rutana,27
+Japan,Ibaraki,27
+Colombia,Distrito Capital,27
+Thailand,Khon Kaen,27
+Tunisia,Susah,27
+Uganda,Soroti,27
+United Kingdom,Southampton,27
+Chile,IV Region,27
+Afghanistan,Samangan,27
+Tajikistan,Kuhistoni Badakhshon,27
+Philippines,Cagayan de Oro,27
+Turkey,Agri,27
+Malawi,Chikwawa,27
+Namibia,Oshikoto,27
+Romania,Prahova,27
+Sweden,Norbotten,27
+Philippines,Isabela City,27
+Azerbaijan,Z?ngilan,27
+United Kingdom,South Gloucestershire,27
+Turkey,Sirnak,27
+Brazil,GoiáBR,27
+Turkey,Çnakkale,27
+Angola,Cuando Cubango,27
+Romania,Buzau,27
+Uganda,Buikwe,27
+Nepal,Kosi,27
+Philippines,Albay,27
+Iran,Lorestan province,26
+Kenya,Wajir county,26
+Angola,Zaire province,26
+Ethiopia,Welega province,26
+Turkey,Adana province,26
+Tajikistan,Regions of Republican Subordination,26
+Brazil,Espírito Santo state,26
+Kazakhstan,Atyrau,26
+Uganda,Adjumani District,26
+Venezuela,Bolír,26
+Poland,Malopolskie,26
+Peru,Puno,26
+United Kingdom,Clackmannanshire,26
+Philippines,Mindoro Oriental,26
+Turkey,BingöU,26
+Uganda,Mayuge,26
+Myanmar,Kayah State,26
+Venezuela,Apure,26
+Honduras,Departamento de Islas de la Bahia,26
+Liberia,Grand Gedeh,26
+Malawi,Dedza,26
+Cyprus,Paphos,26
+Costa Rica,Alajuela,26
+Romania,Mehedinti,26
+Bulgaria,Gabrovo,26
+Papua New Guinea,West New Britain,26
+Djibouti,Obock,26
+Germany,Saarland,26
+Algeria,Jijel,26
+Eritrea,Gash-Barka region,25
+Philippines,Abra province,25
+Peru,Amazonas department,25
+Egypt,Alexandria governorate,25
+Sudan,Lakes state,25
+Jamaica,Kingston parish,25
+Tanzania,Singida,25
+Liberia,Grand Bassa,25
+Thailand,Phra Nakhon Si Ayutthaya,25
+Czech Republic,Karlovarský,25
+Jamaica,Hanover,25
+Japan,Gumma,25
+Turkey,Kocaeli,25
+Somalia,Bakool,25
+Philippines,Cavite,25
+Turkey,Trabzon,25
+United Kingdom,Tameside,25
+United Kingdom,North East Lincolnshire,25
+Norway,Troms,25
+Philippines,Ozamis,25
+Costa Rica,San JoséT,25
+Chile,Region de Tarapaca,25
+Azerbaijan,L?nk?ran*,25
+Spain,Navarra,25
+Malaysia,Labuan,25
+Malawi,Ntchisi,25
+Russia,Khanty-Mansiyskiy Avtonomnyy Okrug,25
+Myanmar (Burma),Ayeyarwady region,24
+Nigeria,Cross River state,24
+Turkey,Ankara province,24
+Ukraine,Lviv oblast,24
+Algeria,Laghouat province,24
+Philippines,Nueva Ecija province,24
+Algeria,Oum El Bouaghi province,24
+Algeria,Khenchela province,24
+Venezuela,Vargas state,24
+Russia (Soviet Union),Karachay-Cherkessia republic,24
+Thailand,Surin,24
+Dominican Republic,Santo Domingo,24
+Belarus,Brestskaya Voblasts',24
+Turkey,Mus,24
+United Kingdom,Cardiff,24
+Uganda,Buyende,24
+Azerbaijan,C?brayil,24
+United Kingdom,Aberdeen City,24
+Morocco,Region de Chaouia-Ouardigha,24
+Portugal,Vila Real,24
+Burkina Faso,Region de l' Est,24
+United Kingdom,Warrington,24
+Malawi,Karonga,24
+Sweden,Gotland,24
+Japan,Gifu,24
+Hungary,Debrecen,24
+Turkey,Bitlis,24
+United Kingdom,Bradford,24
+Uganda,Nebbi,24
+Somalia,Sool,24
+Albania,Qarku i Lezhes,24
+Ecuador,Imbabura,24
+Slovak Republic,Trnavský,24
+Malta,Marsaskala,24
+Guyana,Cuyuni-Mazaruni,24
+Albania,Fier,24
+Barbados,Christ Church,24
+Chad,Batha,24
+Uganda,Kyankwanzi,24
+Qatar,Madinat ash Shamal,24
+Kosovo,Opstina Pec,24
+Central African Republic,Mbomou prefecture,23
+Somalia,Sanaag region,23
+Somalia,Togdheer region,23
+Philippines,Bohol province,23
+Philippines,Bulacan province,23
+Moldova,Bender municipality,23
+Georgia,South Ossetia,23
+Indonesia,Kalimantan Tengah province,23
+Nigeria,Jigawa state,23
+Mozambique,Maputo city province,23
+Taiwan,Miaoli Xian,23
+Slovak Republic,Nitriansky,23
+Angola,Huí,23
+United Kingdom,Antrim,23
+Russia,Yamalo-Nenetskiy Avtonomnyy Okrug,23
+Saudi Arabia,Al Jawf,23
+Nepal,Mahakali,23
+Philippines,Rizal,23
+Turkey,Bolu,23
+India,Sikkim,23
+Japan,Oita,23
+Japan,Shimane,23
+Azerbaijan,Astara,23
+Algeria,Séf,23
+Ukraine,Cherkasy oblast,22
+Ethiopia,Tigray province,22
+Liberia,Sinoe county,22
+El Salvador,La Libertad department,22
+Peru,Ancash department,22
+Algeria,Bordj Bou Arreridj province,22
+Uganda,Katakwi district,22
+Kenya,Baringo county,22
+Libya,Al Jufrah district,22
+United Kingdom,Castlereagh,22
+Cameroon,Ouest,22
+Malta,Qormi,22
+Belarus,Horad,22
+United Kingdom,Swansea,22
+Poland,Zachodniopomorskie,22
+Kazakhstan,Mangghystau,22
+Philippines,La Union,22
+Haiti,Nippes,22
+Norway,Sogn og Fjordane,22
+Egypt,Ash Sharqiyah,22
+Cuba,HolguíCU,22
+Cambodia,KâóCham,22
+Georgia,Ajaria**,22
+Thailand,Phayao,22
+Uganda,Yumbe,22
+Panama,Bocas del Toro,22
+Turkey,Samsun,22
+Cuba,Provincia de Ciego de Avila,22
+Brazil,Parahyba,22
+Tunisia,Kef,22
+Moldova,Calarasi,22
+Uganda,Ntungamo,22
+Panama,Veraguas,22
+Morocco,Gharb-Chrarda-Beni Hssen,22
+Indonesia,Sulawesi Tengah,22
+Central African Republic,Ouham-Fafa prefecture,21
+Ukraine,Rivne oblast,21
+Mexico,Nayarit state,21
+Russia (Soviet Union),Rostov oblast,21
+Sudan,Kordofan state,21
+Peru,Huancavelica department,21
+Guatemala,Escuintla department,21
+Thailand,Surin province,21
+Egypt,Central Sinai governorate,21
+Germany,Thün,21
+Cameroon,Est,21
+Eritrea,Semenawi K'eyih Bahri,21
+Swaziland,Hhohho,21
+Thailand,Ratchaburi,21
+Liberia,Bomi,21
+Uganda,Rukungiri,21
+United Kingdom,Torfaen,21
+Tanzania,Zanzibar Urban/West,21
+Japan,Akita,21
+Jamaica,Kingston-Saint John,21
+Thailand,Maha Sarakham,21
+Albania,Qarku i Durresit,21
+Albania,Qarku Shkoder,21
+Egypt,Bur Said,21
+Argentina,San Juan,21
+Honduras,Choluteca,21
+Uganda,Buvuma,21
+Ethiopia,South Ethiopia regional state,20
+Venezuela,Apure state,20
+Sudan,Gedarif state,20
+Ukraine,Sevastopol City State Administration,20
+Djibouti,Tadjoura region,20
+Cambodia (Kampuchea),Kampot province,20
+Philippines,Mountain province,20
+Guatemala,El Petén department,20
+Egypt,Qena governorate,20
+Congo,Bouenza region,20
+Armenia,Geghark’unik’ province,20
+Bangladesh,Sylhet division,20
+Indonesia,Kalimantan Barat province,20
+Philippines,Tawi-Tawi province,20
+Guinea,Conakry region,20
+Togo,Plateaux region,20
+Burundi,Rumonge province,20
+Philippines,Bataan,20
+El Salvador,Departamento de Morazan,20
+Algeria,Tindouf,20
+Russia,Mariy-El,20
+Philippines,Mandaluyong,20
+Myanmar,Tanintharyi,20
+Malawi,Mchinji,20
+Turkey,Konya,20
+Indonesia,Kalimantan Timur,20
+Venezuela,Lara,20
+Mexico,Tlaxcala,20
+Philippines,Baguio,20
+Egypt,Al Wadi al Jadid,20
+United Kingdom,North Down,20
+Peru,JuníPE,20
+United Kingdom,South Tyneside,20
+Uganda,Kiryandongo District,20
+Peru,Loreto,20
+Argentina,Santa Fe,20
+Bulgaria,Vratsa,20
+Philippines,Sultan Kudarat,20
+Bhutan,Punakha,20
+United Arab Emirates,Umm al Qaywayn,20
+United Kingdom,Dundee City,20
+United Kingdom,Isle of Wight,20
+Guyana,Potaro-Siparuni,20
+Ecuador,Pichincha province,19
+Ukraine,Kirovohrad oblast,19
+Mali,Bamako region,19
+Pakistan,Islamabad Capital territory,19
+Ethiopia,Begemder province,19
+Kenya,Nyanza province,19
+Myanmar (Burma),Karen state,19
+Philippines,Kalinga-Apayao province,19
+Philippines,Rizal province,19
+Azerbaijan,Geranboy rayon,19
+Peru,La Libertad department,19
+Peru,Puno department,19
+Russia (Soviet Union),Georgian SSR,19
+Thailand,Sisaket province,19
+Philippines,Batangas province,19
+DR Congo (Zaire),Équateur region,19
+DR Congo (Zaire),Kasaï Occidental province,19
+Russia (Soviet Union),North Ossetia - Alania,19
+Armenia,Tavush province,19
+Libya,Marqab district,19
+Japan,Mie,19
+Tunisia,Al Qayrawan,19
+Guatemala,SololáT,19
+Malaysia,Perlis,19
+Estonia,Ida-Virumaa,19
+Latvia,Ludzas Novads,19
+Iraq,Al MuthannáZ,19
+Norway,Vest-Agder,19
+Qatar,Ar Rayyan,19
+Greenland,Kommune Kujalleq,19
+United Kingdom,Newcastle upon Tyne,19
+Philippines,Province of Zamboanga Sibugay,19
+Thailand,Yala,19
+Chile,Region de Los Rios,19
+Turkey,Nevsehir,19
+Thailand,Phitsanulok,19
+Czech Republic,Pardubický,19
+Turkey,Zonguldak,19
+Egypt,Bani Suwayf,19
+Morocco,Region de Tadla-Azilal,19
+Peru,Lambayeque,19
+Ethiopia,YeDebub Biheroch Bihereseboch na Hizboch,19
+Barbados,Saint James,19
+Burkina Faso,Region du Centre-Nord,19
+Uganda,Namayingo,19
+Bahrain,Al Muhafazah ash Shamaliyah,19
+Paraguay,Alto ParanáA,19
+Latvia,Daugavpils Novads,19
+Congo,Cuvette,19
+Japan,Tottori,19
+Burundi,Bujumbura province,18
+Ukraine,Khmelnytskyi oblast,18
+Bangladesh,Rangpur division,18
+Chad,Chari-Baguirmi region,18
+Haiti,Centre department,18
+Iran,Hamadan province,18
+Kuwait,Kuwait governorate,18
+Spain,Cataluña autonomous community,18
+Uganda,Adjumani district,18
+Uganda,Arua district,18
+Cambodia (Kampuchea),Kompong Chhnang province,18
+Philippines,Laguna province,18
+Indonesia,Irian Jaya province,18
+Guatemala,Petén department,18
+Egypt,Sohag governorate,18
+Zimbabwe (Rhodesia),Harare province,18
+Algeria,Adrar province,18
+Congo,Kouilou region,18
+Ethiopia,Dire Dawa Chartered City state,18
+Philippines,Compostela valley province,18
+Philippines,Zamboanga Sibugay province,18
+Libya,Kufra district,18
+Tunisia,Sidi Bou Zid governorate,18
+Burundi,Cibitoke,18
+Sweden,Vasternorrland,18
+Philippines,Mountain,18
+Belarus,Minskaya Voblasts',18
+Philippines,Angeles,18
+Tanzania,Mara,18
+United Kingdom,Wokingham,18
+Philippines,Palawan,18
+Algeria,Tizi Ouzou,18
+United Kingdom,Torbay,18
+United Kingdom,Coventry,18
+Philippines,Misamis Occidental,18
+Laos,BokèLA,18
+United Kingdom,Calderdale,18
+Norway,Møg Romsdal,18
+Venezuela,Portuguesa,18
+Philippines,Mandaue,18
+Malta,Sliema,18
+Uzbekistan,Qoraqalpog iston,18
+Ireland,Galway City,18
+Bahrain,Al Asimah,18
+United Arab Emirates,Ajman,18
+Guinea,Prefecture de Siguiri,18
+Papua New Guinea,Western Highlands,18
+Bangladesh,Barisāl division,17
+Guatemala,Santa Rosa department,17
+Mali,Bandiagara region,17
+Saudi Arabia,Eastern region,17
+Central African Republic,Ombella-M'Poko prefecture,17
+Colombia,Vaupés department,17
+Iran,Markazi province,17
+Myanmar (Burma),Naypyidaw Union territory,17
+Peru,Junín region,17
+Philippines,Occidental Mindoro province,17
+China,Xinjiang province,17
+Iraq,Al Qādisīyah province,17
+Guatemala,Alta Verapaz department,17
+Sudan,Northern Bahr-al-Ghazal state,17
+Burundi,Mwaro province,17
+Chad,Tibesti department,17
+Indonesia,Maluku Utara province,17
+Colombia,Guainía department,17
+Algeria,Tamanrasset province,17
+Kyrgyzstan,Osh shaary,17
+Luxembourg,Diekirch,17
+United Kingdom,Sutton,17
+Taiwan,Yunlin Xian,17
+Malawi,Ntcheu,17
+Philippines,Samar,17
+Azerbaijan,Xank?ndi*,17
+Turkey,Kastamonu,17
+Uganda,Nakasongola,17
+Malawi,Zomba,17
+Norway,Akershus,17
+Thailand,Phichit,17
+Zambia,Northern,17
+Philippines,Mindoro Occidental,17
+Taiwan,Lianjiang Xian,17
+Tanzania,Kigoma,17
+Lesotho,Mafeteng,17
+Gabon,Estuaire,17
+Indonesia,(ID20),17
+Colombia,Departamento de Cordoba,17
+Dominican Republic,San Juan,17
+Belarus,Hrodzyenskaya Voblasts',17
+Turkey,Hakkâ,17
+Philippines,San Pedro Makati,17
+Thailand,Suphan Buri,17
+Thailand,Chumphon,17
+Uganda,Kamwenge,17
+Saint Vincent And The Grenadines,Saint Andrew,17
+Peru,Cajamarca,17
+Uganda,Apac,17
+Philippines,Escalante City,17
+Ghana,Brong-Ahafo,17
+Romania,Covasna,17
+Albania,DibëAL,17
+Ukraine,Volyn oblast,16
+DR Congo (Zaire),Kwilu province,16
+Iran,Zanjan province,16
+Libya,An Nuqat al Khams district,16
+Russia (Soviet Union),Moscow oblast,16
+Sudan,Bahr al Ghazal state,16
+Cambodia (Kampuchea),Phnom Penh autonomous municipality,16
+Philippines,Misamis Occidental province,16
+Algeria,Biskra province,16
+Ivory Coast,Haut-Sassandra region,16
+Kenya,Kwale county,16
+Burkina Faso,Sud-Ouest region,16
+Russia,Tyva,16
+Chile,Libertador General Bernardo O'Higgins,16
+Kazakhstan,Batys Qazaqstan,16
+Azerbaijan,Xocav?nd,16
+Japan,Ehime,16
+Turkey,Burdur,16
+Cambodia,Khet Mondul Kiri,16
+Portugal,Leiria,16
+Turkey,Eskisehir,16
+Philippines,City of Talisay,16
+Barbados,Saint Lucy,16
+Paracel Islands,disputed,16
+Liberia,River Gee,16
+Turkey,Yozgat,16
+Philippines,Malabon,16
+Romania,Cluj,16
+Uganda,Kalungu,16
+Angola,Cuanza Sul,16
+Chad,Wadi Fira,16
+Algeria,Bordj Bou Arrédj,16
+Philippines,Himamaylan City,16
+United Kingdom,Limavady,16
+Austria,Tirol,16
+Ecuador,Tungurahua,16
+Argentina,Chaco,16
+Norway,Nord-Trøag,16
+Argentina,La Rioja,16
+Uganda,Mubende District,16
+Senegal,Matam,16
+Belize,Corozal,16
+Philippines,Quirino,16
+Italy,Molise,16
+Central African Republic,Mbomou,16
+Albania,Qarku Elbasan,16
+Cuba,Isla de la Juventud,16
+Colombia,Chocó,16
+Iran,Mazandaran province,15
+Brazil,Pará state,15
+Central African Republic,Mambéré prefecture,15
+DR Congo (Zaire),Bas-Uélé province,15
+Pakistan,Gilgit-Baltistan,15
+Philippines,Maguindanao del Sur province,15
+Algeria,Mostaganem province,15
+Sudan,Upper Nile province,15
+DR Congo (Zaire),Shaba region,15
+Somalia,Nugaal region,15
+India,Rajasthan state,15
+India,Haryana state,15
+Azerbaijan,Khojaly rayon,15
+Guatemala,Quetzaltenango department,15
+Venezuela,Monagas state,15
+Namibia,Kavango region,15
+Azerbaijan,Tovuz rayon,15
+Azerbaijan,Gazakh rayon,15
+Congo,Niari region,15
+Philippines,Catanduanes province,15
+Kenya,Kisumu county,15
+Central African Republic,Bamingui-Bangoran prefecture,15
+Croatia,Primorsko-Goranska,15
+Croatia,Dubrovacko-Neretvanska,15
+Austria,Käten,15
+Malawi,Machinga,15
+Malawi,Dowa,15
+Thailand,Prachin Buri,15
+Philippines,Marikina,15
+Papua New Guinea,Madang,15
+Armenia,Kotayk',15
+Venezuela,Táira,15
+Madagascar,Toamasina,15
+Philippines,Batanes,15
+Thailand,Surat Thani,15
+Senegal,Fatick,15
+Azerbaijan,Sumqayit*,15
+Italy,Marche,15
+Japan,Shiga,15
+Philippines,Misamis Oriental,15
+Philippines,Romblon,15
+Switzerland,Fribourg,15
+Dominican Republic,Puerto Plata,15
+Uganda,Bugiri,15
+Finland,Kymenlaakso Region,15
+Antigua And Barbuda,Saint Paul,15
+Azerbaijan,Quba,15
+Algeria,Mascara,15
+Japan,Tochigi,15
+Uzbekistan,Namangan,15
+Estonia,Võaa,15
+Bahrain,Al ‘Āşimah governorate,14
+Chad,Moyen-Chari region,14
+Algeria,El Oued province,14
+Turkey,Malatya province,14
+Serbia (Yugoslavia),Republic of Slovenia,14
+Sudan,Red Sea state,14
+Turkey,Osmaniye province,14
+North Macedonia,Tetovo municipality,14
+North Macedonia,Lipkovo municipality,14
+Malaysia,Sabah state,14
+Kenya,Mombasa county,14
+Burkina Faso,Centre Ouest region,14
+Burundi,Bubanza,14
+Thailand,Prachuap Khiri Khan,14
+Zambia,Luapula,14
+Congo,Pool,14
+Albania,Berat,14
+Sweden,Sodermanland,14
+Malta,Imsida,14
+Sweden,Blekinge LäSW,14
+Estonia,Tartumaa,14
+Brazil,Alagoas,14
+Guatemala,PetéGT,14
+Philippines,Capiz,14
+Panama,Provincia de Colon,14
+Netherlands,Flevoland,14
+Cyprus,Kyrenia,14
+Poland,Opolskie,14
+Taiwan,Jiayi Xian,14
+Philippines,Puerto Princesa,14
+Thailand,Tak,14
+Russia,Taymyrskiy (Dolgano-Nenetskiy) Avtonomnyy Okrug,14
+Bermuda,Saint George's,14
+Guinea,Faranah,14
+Chile,Maule,14
+Philippines,Cadiz,14
+Tanzania,Zanzibar Central/South,14
+Tanzania,Iringa,14
+Croatia,Splitsko-Dalmatinska,14
+Czech Republic,Jihoceský,14
+Hungary,Borsod-AbaúmpléHU,14
+Peru,Arequipa,14
+Uganda,Nakaseke,14
+Lesotho,Mokhotlong,14
+Philippines,City of Valenzuela,14
+Angola,Distrito de Cabinda,14
+Azerbaijan,Dask?s?n,14
+Qatar,Baladiyat az Za`ayin,14
+Bolivia,Cochabamba,14
+Mali,Sikasso,14
+Iran,Kerman province,13
+Saudi Arabia,‘Asīr region,13
+Cameroon,West region,13
+Iran,Gilan province,13
+Iran,Qazvin province,13
+Iran,Bushehr province,13
+Niger,Niamey region,13
+Saudi Arabia,Mecca region,13
+Sudan,River Nile state,13
+Liberia,Maryland county,13
+Philippines,Aurora province,13
+Philippines,Bataan province,13
+Venezuela,Trujillo state,13
+Croatia,Lika-Senj county,13
+DR Congo (Zaire),Maniema region,13
+Ivory Coast,Vallée du Bandama region,13
+Philippines,Zambales province,13
+Ethiopia,Harari state,13
+South Sudan,North Bahr-al-Ghazal state,13
+Burundi,Gitega,13
+New Zealand,Wellington,13
+Tanzania,Dodoma,13
+United Kingdom,Leeds,13
+Brazil,Roraima,13
+Philippines,Naga,13
+Malawi,Chiradzulu,13
+Portugal,Madeira,13
+Chile,X Region,13
+Kazakhstan,OngtüQazaqstan,13
+Cambodia,Palin,13
+Czech Republic,Olomoucký,13
+Vanuatu,Shefa,13
+Malawi,Nsanje,13
+Bolivia,Oruro,13
+Azerbaijan,Tovuz,13
+Democratic Republic Of The Congo,Bas-Congo,13
+Finland,Sydkarelens Forbund,13
+Tanzania,Shinyanga,13
+Bermuda,Sandys,13
+Botswana,North East,13
+United Kingdom,Telford and Wrekin,13
+Norway,Telemark,13
+Malawi,Rumphi,13
+Burundi,Ruyigi,13
+Philippines,Tawi-Tawi,13
+Egypt,Muhafazat al Uqsur,13
+Uganda,Kanungu,13
+Saint Vincent And The Grenadines,Charlotte,13
+Kosovo,Komuna e Zubin Potokut,13
+Philippines,Compostela Valley Province,13
+Botswana,Kweneng,13
+Egypt,Aswan,13
+Malawi,Mwanza,13
+Uganda,Gomba,13
+Algeria,Blida,13
+Switzerland,Nidwalden,13
+Uganda,Rubirizi,13
+Latvia,Kraslavas Novads,13
+Kosovo,Srbica,13
+United Kingdom,Middlesbrough,13
+Croatia,ibensko-Kniniska,13
+Azerbaijan,Salyan,13
+Thailand,Kalasin,13
+Macedonia,Kocani,13
+Bhutan,Wangdi Phodrang,13
+Thailand,Nakhon Nayok,13
+Latvia,Rugaju Novads,13
+Lithuania,Paneveio Apskritis,13
+Burkina Faso,Guiriko region,12
+Sudan,Northern state,12
+Chad,Borkou-Ennedi-Tibesti region,12
+Myanmar (Burma),Ayeyarwady division,12
+India,Delhi union territory,12
+El Salvador,Morazán department,12
+El Salvador,San Miguel department,12
+El Salvador,Usulután department,12
+Philippines,Pangasinan province,12
+Philippines,Capiz province,12
+Georgia,Guria region,12
+Egypt,Giza governorate,12
+Guinea-Bissau,Sector Autonomo de Bissau region,12
+Indonesia,Sulawesi Tengah province,12
+Serbia (Yugoslavia),Nišava district,12
+Chad,Sila region,12
+Tanzania,Mara region,12
+Tanzania,Mtwara region,12
+Central African Republic,Mambéré-Kadéi prefecture,12
+Sierra Leone,Eastern,12
+Hungary,Somogy,12
+Papua New Guinea,Morobe,12
+Switzerland,Solothurn,12
+Philippines,Iligan,12
+Malta,Attard,12
+Kazakhstan,Zhambyl,12
+Gambia,North Bank,12
+Taiwan,Xinzhu Xian,12
+Uganda,Kamuli,12
+Thailand,Samut Sakhon,12
+North Korea,Kaesong-si,12
+Lithuania,Klaipedos Apskritis,12
+Tanzania,Tanga,12
+Angola,Cunene,12
+Zambia,North-Western,12
+Thailand,Nakhon Pathom,12
+Vanuatu,Penama,12
+Bulgaria,Yambol,12
+United Kingdom,Enfield,12
+Russia,Checheno-Ingushskaya Avtonomnaya Sovetskaya Sotsialistichesk,12
+Philippines,Northern Samar,12
+Philippines,Sorsogon,12
+Philippines,Bohol,12
+El Salvador,La UnióS,12
+Turkey,Amasya,12
+Uganda,Kaabong,12
+Uganda,Buhweju,12
+Sweden,Kopparberg,12
+Papua New Guinea,Milne Bay,12
+Philippines,Antipolo,12
+Algeria,Tiaret,12
+Uganda,Nwoya,12
+Panama,Cocle,12
+Uganda,Amuru District,12
+Tonga,Vavau,12
+Cambodia,Prey Vê,12
+Antigua And Barbuda,Saint John,12
+El Salvador,Santa Ana,12
+Chad,Mintaqah Innidi,12
+Bulgaria,Razgrad,12
+Central African Republic,Nana-Grébizi prefecture,11
+Ethiopia,Central Ethiopia regional state,11
+Ukraine,Ivano-Frankivsk oblast,11
+Colombia,Amazonas department,11
+Haiti,Nord department,11
+Indonesia,Papua Barat province,11
+Kenya,Tana River county,11
+Russia (Soviet Union),Volgograd oblast,11
+Venezuela,Falcón state,11
+Sudan,Bahr al Ghazal province,11
+Sudan,Kordofan province,11
+Djibouti,Obock region,11
+Zimbabwe (Rhodesia),Mashonaland Central province,11
+Liberia,Margibi county,11
+India,Union Territory of Chandigarh,11
+Cambodia (Kampuchea),Kompong Cham province,11
+Iraq,Al Muthanná province,11
+Azerbaijan,Shusha rayon,11
+Venezuela,Mérida state,11
+Georgia,Shida Kartli region,11
+Algeria,Ghardaia province,11
+Egypt,Aswan governorate,11
+Tajikistan,Leninobod region,11
+Uzbekistan,Surxondaryo viloyati,11
+Uzbekistan,Toshkent shahari,11
+Serbia (Yugoslavia),Belgrade city,11
+Madagascar (Malagasy),Fianarantsoa province,11
+Honduras,Atlántida department,11
+Sudan,Northern Kordofan state,11
+Chad,N'Djamena region,11
+Peru,Huánuco region,11
+Kenya,Isiolo county,11
+Chad,Tibesti region,11
+United Kingdom,Larne,11
+Norway,Øtfold,11
+Philippines,Sub-Province of Apayao,11
+Hungary,Pest,11
+Malawi,Nkhotakota,11
+Cameroon,Adamaoua,11
+Philippines,Aklan,11
+Papua New Guinea,East New Britain,11
+Myanmar,Mon State,11
+Tanzania,Pwani,11
+Philippines,Calamba City,11
+Thailand,Nakhon Phanom,11
+Philippines,Cabanatuan,11
+Estonia,Hiiumaa,11
+Venezuela,Yaracuy,11
+Croatia,Karlovacka,11
+Panama,Herrera,11
+Bulgaria,Lovech,11
+Brazil,Espíto Santo,11
+Cambodia,St?ng Trê,11
+Saint Lucia,Vieux-Fort,11
+Norway,Hordaland,11
+Venezuela,Méda,11
+Morocco,FèBoulemane,11
+Poland,Lubuskie,11
+Uganda,Kapchorwa District,11
+Malta,Tarxien,11
+Macedonia,Bitola,11
+Central African Republic,Obo-Zemio,11
+Uzbekistan,Navoiy,11
+Uganda,Tororo,11
+Argentina,Provincia de Rio Negro,11
+Burundi,Bujumbura City,11
+Morocco,Taza-Al Hoceima-Taounate,11
+Bolivia,PotosíL,11
+Burkina Faso,Region du Plateau-Central,11
+Egypt,Ad Daqahliyah,11
+El Salvador,Departamento de La Libertad,11
+Thailand,Nakhon Sawan,11
+Finland,Kanta-Hame Region,11
+Peru,Huancavelica,11
+Nicaragua,Atláico Norte,11
+Egypt,Al Gharbiyah,11
+Hungary,Já-Nagykun-Szolnok,11
+Indonesia,Kepulauan Bangka Belitung,11
+Equatorial Guinea,Wele-Nzas,11
+Croatia,Istarska,11
+Uganda,Gulu,11
+Vanuatu,Malampa,11
+Bulgaria,Pazardzhit,11
+Congo,Plateaux,11
+Honduras,Yoro,11
+Colombia,Guaviare,11
+Portugal,Guarda,11
+Malta,Gudja,11
+Burkina Faso,Djôrô region,10
+Iran,Qom province,10
+Papua New Guinea,Southern Highlands province,10
+Ukraine,Vinnytsya oblast,10
+United States of America,New York state,10
+Algeria,El Bayadh province,10
+Djibouti,Djibouti region,10
+Uganda,Kumi district,10
+United Kingdom,England,10
+Cambodia (Kampuchea),Pursat province,10
+Philippines,Cebu province,10
+Turkey,İzmir province,10
+Turkey,Gümüşhane province,10
+France,Île-de-France region,10
+Peru,Apurímac department,10
+Croatia,Osijek-Baranja county,10
+Algeria,Illizi province,10
+Algeria,Mila province,10
+Egypt,Beni Suef governorate,10
+Cambodia (Kampuchea),Siem Reap province,10
+Turkey,Ordu province,10
+Bahrain,Al Wusţá governorate,10
+Guinea,Kindia region,10
+Zimbabwe (Rhodesia),Manicaland province,10
+Uganda,Hoima district,10
+Serbia (Yugoslavia),Pcinja district,10
+Albania,Kukës county,10
+Egypt,South Sinai governorate,10
+Nigeria,Ekiti state,10
+Uganda,Nakapiripirit district,10
+Philippines,Ilocos Sur province,10
+Saudi Arabia,Al-Qassim region,10
+Egypt,Qalyubia governorate,10
+El Salvador,Ahuachapán department,10
+Burkina Faso,Centre region,10
+Turkey,Kilis province,10
+United States of America,Tennessee state,10
+Central African Republic,Basse-Kotto prefecture,10
+Kazakhstan,Qaraghandy,10
+United Kingdom,Moyle,10
+Sweden,Gavleborg,10
+Papua New Guinea,Gulf,10
+Austria,Burgenland,10
+Tanzania,Mwanza,10
+Croatia,Licko-Senjska,10
+Egypt,Al Fayyum,10
+Azerbaijan,S?ki*,10
+Thailand,Chachoengsao,10
+Argentina,Salta,10
+Egypt,Qina,10
+Kazakhstan,AqtöKZ,10
+Uganda,Lamwo,10
+Czech Republic,Plzenský,10
+Philippines,Davao Oriental,10
+Philippines,Cagayan,10
+Dominican Republic,Duarte,10
+Papua New Guinea,Southern Highlands,10
+Czech Republic,Krávéadecký,10
+Mauritania,Brakna,10
+Ethiopia,Afar,10
+Sweden,Jonkopings Lan,10
+Japan,Yamanashi,10
+Philippines,City of Malaybalay,10
+Kazakhstan,Shyghys Qazaqstan,10
+Latvia,Adazu Novads,10
+Philippines,Province of Kalinga,10
+Brazil,Rondô,10
+Philippines,Camiguin,10
+United Kingdom,Sunderland,10
+Thailand,Lop Buri,10
+Japan,Nagano,10
+Senegal,Ziguinchor,10
+Laos,Borikhan,10
+Azerbaijan,Ming?cevir*,10
+Philippines,Province of Surigao del Norte,10
+Chad,Mintaqah Salamat,10
+Chad,Lac,10
+Indonesia,Maluku Utara,10
+Argentina,Misiones,10
+Kazakhstan,Almaty,10
+Croatia,Osjecko-Baranjska,10
+Hungary,VeszpréHU,10
+Honduras,Departamento de Comayagua,10
+Uganda,Koboko,10
+Burkina Faso,Region du Centre-Ouest,10
+Malawi,Thyolo,10
+Moldova,Causeni,10
+Thailand,Ranong,10
+Guatemala,Departamento de Retalhuleu,10
+Estonia,Põmaa,10
+Latvia,Salaspils Novads,10
+DR Congo (Zaire),Haut-Lomami province,9
+Indonesia,Papua Barat Daya province,9
+Venezuela,Distrito Capital state,9
+Ecuador,Azuay province,9
+Mexico,Querétaro state,9
+Spain,Andalucía autonomous community,9
+Sri Lanka,Sabaragamuwa province,9
+Cameroon,Far North province,9
+Mauritania,Gorgol region,9
+Kenya,Central province,9
+Philippines,Ifugao province,9
+Philippines,Tarlac province,9
+Peru,Cusco department,9
+Guatemala,Chimaltenango departmant,9
+Georgia,Tbilisi region,9
+Colombia,Bogotá department,9
+Algeria,El Tarf province,9
+Egypt,Suez governorate,9
+Egypt,Fayoum governorate,9
+Sudan,Gedaref state,9
+Cameroon,South-West province,9
+Liberia,Grand Kru county,9
+Croatia,Sisak-Moslavina county,9
+Kyrgyzstan,Jalal-Abad oblast,9
+Philippines,Palawan province,9
+Indonesia,Nusa Tenggara Timur province,9
+Madagascar (Malagasy),Antsiranana province,9
+Tunisia,Medenine governorate,9
+Chad,Ville de N'Djamena,9
+Lebanon,Aakkar province,9
+Kenya,Samburu county,9
+Tunisia,Le Kef governorate,9
+Morocco,Laâyoune-Sakia al Hamra region,9
+Papua New Guinea,Milne Bay province,9
+Saint Lucia,Micoud,9
+Czech Republic,Liberecký,9
+Albania,GjirokastëAL,9
+Papua New Guinea,Sandaun,9
+Hungary,Komám-Esztergom,9
+Thailand,Nan,9
+Latvia,Plavinu Novads,9
+Philippines,Davao del Norte,9
+Uganda,Kalangala,9
+Tunisia,Banzart,9
+Central African Republic,Ouaka,9
+Mozambique,Tete,9
+Turkey,Denizli,9
+Romania,Sibiu,9
+Uganda,Kayunga,9
+Russia,Khakasiya,9
+Philippines,Lipa,9
+Chad,Mandoul,9
+Tunisia,Tatawin,9
+United Kingdom,York,9
+Qatar,Al Wakrah,9
+Guatemala,QuichéT,9
+Saint Lucia,Gros-Islet,9
+Malta,Naxxar,9
+Gambia,Central River,9
+Benin,Borgou,9
+Turkey,Igdir,9
+Chad,Hadjer-Lamis,9
+Indonesia,Lampung,9
+Uganda,Napak,9
+Dominican Republic,El Seí,9
+Uganda,Sembabule,9
+Bulgaria,Silistra,9
+Thailand,Samut Songkhram,9
+Philippines,City of San Juan,9
+Turkmenistan,Lebap,9
+Kosovo,Komuna e Lipjanit,9
+Laos,Champasak,9
+Estonia,Jõamaa,9
+Czech Republic,Vysocina,9
+Congo,Niari,9
+Romania,Giurgiu,9
+Philippines,City of Tagum,9
+Nicaragua,Masaya,9
+Azerbaijan,Agsu,9
+Papua New Guinea,Eastern Highlands,9
+Trinidad And Tobago,Nariva,9
+Peru,Huanuco,9
+Nepal,Rapti,9
+Indonesia,(ID25),9
+Eritrea,Debub region,8
+Burkina Faso,Tannounyan region,8
+Burundi,Butanyerera province,8
+Cameroon,Littoral region,8
+Djibouti,Dikhil region,8
+Dominican Republic,Distrito Nacional,8
+Indonesia,Jakarta Raya province,8
+Iran,Razavi Khorasan province,8
+Venezuela,Guárico state,8
+South Africa,Transkei homeland,8
+Angola,Namibe province,8
+Ethiopia,Kaffa province,8
+Myanmar (Burma),Mandalay division,8
+Spain,Navarra autonomous community,8
+India,Kerala state,8
+Cambodia (Kampuchea),Kratie province,8
+Philippines,Antique province,8
+Azerbaijan,Lachin rayon,8
+Peru,Ica department,8
+Peru,Pasco department,8
+Guatemala,Totonicapán department,8
+Croatia,Vukovar-Syrmia county,8
+Croatia,Karlovac county,8
+Venezuela,Barinas state,8
+Algeria,Guelma province,8
+Algeria,Ain Témouchent province,8
+Egypt,Red Sea governorate,8
+Egypt,Ismailia governorate,8
+Indonesia,Sumatera Utara province,8
+Croatia,Sibenik county,8
+Venezuela,Portuguesa state,8
+Guinea,Faranah region,8
+Uganda,Kibale district,8
+Venezuela,Nueva Esparta state,8
+Myanmar (Burma),Sagaing division,8
+Ivory Coast,Bas-Sassandra district,8
+Kenya,West Pokot county,8
+Egypt,Assiut governorate,8
+Libya,Wādī al Ḩayāt district,8
+Libya,Al Jafārah district,8
+Central African Republic,Sangha-Mbaéré province,8
+El Salvador,Sonsonate department,8
+Central African Republic,Bangui prefecture,8
+Ukraine,Ternopil oblast,8
+Tanzania,Mwanza region,8
+Papua New Guinea,East Sepik,8
+Kazakhstan,Pavlodar,8
+Uzbekistan,Surxondaryo,8
+Argentina,Santa Cruz,8
+Thailand,Kamphaeng Phet,8
+Malawi,Chitipa,8
+Malawi,Balaka,8
+Guinea,Beyla,8
+Croatia,Poeko-Slavonska,8
+Malta,Santa Venera,8
+Liberia,Grand Kru,8
+Bulgaria,Vidin,8
+Portugal,Beja,8
+Nicaragua,Departamento de Granada,8
+Uganda,Ibanda,8
+Azerbaijan,Bil?suvar,8
+Tonga,Tongatapu,8
+Peru,Apuríc,8
+Switzerland,Basel-Stadt,8
+United Kingdom,Slough,8
+Thailand,Nong Khai,8
+Bulgaria,Stara Zagora,8
+Cameroon,Sud,8
+Honduras,Valle,8
+Turkey,Tekirdag,8
+Sweden,Kalmar Lan,8
+Libya,Sabha,8
+Angola,Lunda Norte,8
+Macedonia,Opstina Strumica,8
+Malta,Mellie¿a,8
+Chad,Kanem,8
+Hungary,Szeged,8
+Austria,Vorarlberg,8
+Uganda,Moroto,8
+Turkey,Karaman,8
+Kyrgyzstan,Ysyk-KöG,8
+United Kingdom,Bournemouth,8
+Angola,Moxico,8
+Czech Republic,Moravskoslezský,8
+Saudi Arabia,Al Ba?ah,8
+Uganda,Bukedea,8
+Chad,Mintaqah Burku,8
+Philippines,City of Cauayan,8
+Barbados,Saint Peter,8
+Moldova,Orhei,8
+Indonesia,Irian Jaya Barat,8
+Tanzania,Ruvuma,8
+Portugal,Azores,8
+Costa Rica,Heredia,8
+Bulgaria,Kurdzhali,8
+Burundi,Buhumuza province,7
+DR Congo (Zaire),Lualaba province,7
+Philippines,Maguindanao del Norte province,7
+South Africa,Mpumalanga province,7
+Venezuela,Yaracuy state,7
+Bangladesh,Mymensingh division,7
+Benin,Borgou department,7
+DR Congo (Zaire),Lomami province,7
+Guatemala,Sacatepéquez department,7
+Iran,Kohgiluyeh and Buyer Ahmad province,7
+Iran,Ardebil province,7
+Peru,Cusco region,7
+Russia (Soviet Union),Nizhny Novgorod oblast,7
+Chad,Biltine region,7
+Ethiopia,Sidamo province,7
+Uganda,Masindi district,7
+El Salvador,Cabañas department,7
+El Salvador,Santa Ana department,7
+El Salvador,Cuscatlán department,7
+Philippines,Aklan province,7
+Azerbaijan,Shusha city municipality,7
+Turkey,Artvin province,7
+Peru,Ucayali department,7
+Croatia,Dubrovnik-Neretva county,7
+Uganda,Nebbi district,7
+Georgia,Imereti region,7
+Algeria,Ouargla province,7
+Papua New Guinea,Eastern Highlands province,7
+Tanzania,Pemba North region,7
+Uganda,Kaabong district,7
+China,Sichuan province,7
+Armenia,Syunik province,7
+Kingdom of eSwatini (Swaziland),Manzini region,7
+Thailand,Ubon Ratchathani province,7
+Senegal,Tambacounda,7
+Angola,Benguela,7
+Uganda,Bushenyi,7
+United Kingdom,Poole,7
+Portugal,Coimbra,7
+Romania,Vaslui,7
+Philippines,Legaspi,7
+North Korea,Yanggang-do,7
+Liechtenstein,Vaduz,7
+Finland,Satakunta Region,7
+Ecuador,Orellana,7
+Venezuela,Cojedes,7
+United Kingdom,Derby,7
+Uganda,Kaliro,7
+Malta,Marsaxlokk,7
+United Kingdom,Wolverhampton,7
+Turkey,Kirsehir,7
+Saudi Arabia,?a'il,7
+Romania,Maramures,7
+Philippines,City of Malolos,7
+Azerbaijan,Xaçz,7
+Philippines,Dumaguete,7
+Mexico,Queréro de Arteaga,7
+New Zealand,Chatham Islands,7
+Philippines,Agusan del Sur,7
+Papua New Guinea,Western,7
+Macedonia,Tetovo,7
+Honduras,Atláida,7
+Philippines,Bukidnon,7
+Papua New Guinea,Central,7
+Turkey,Güne,7
+Peru,Amazonas,7
+Croatia,Sisacko-Moslavacka,7
+Norway,Søøag,7
+Kosovo,Komuna e Decanit,7
+Dominican Republic,La Romana,7
+Italy,Valle d'Aosta,7
+Armenia,Tavush,7
+Kyrgyzstan,Oshskaya Oblast',7
+Cote D'ivoire,Zanzan,7
+Philippines,Catanduanes,7
+Mauritania,Adrar,7
+Tanzania,Manyara,7
+Guatemala,Chiquimula,7
+Hungary,Bá-Kiskun,7
+Brazil,Sergipe,7
+Malta,San ¿iljan,7
+Russia,Yevreyskaya Avtonomnaya Oblast',7
+Indonesia,Bengkulu,7
+Portugal,Éora,7
+Zambia,Southern,7
+Kosovo,Podujevo,7
+Nicaragua,Atláico Sur,7
+Nicaragua,Matagalpa,7
+Norway,Oppland,7
+Angola,Bengo,7
+Kazakhstan,Aqmola,7
+Ecuador,El Oro,7
+Bermuda,Devonshire,7
+Kosovo,Zvecan,7
+Azerbaijan,Qazax,7
+Tanzania,Tabora,7
+Morocco,Guelmim-Es Smara,7
+Indonesia,Sulawesi Barat,7
+Finland,Kainuu Region,7
+Romania,Braila,7
+Lithuania,iauliu Apskritis,7
+Latvia,Madonas Novads,7
+Burundi,Kayanza,7
+Panama,Los Santos,7
+Uganda,Maracha District,7
+Malta,San Lawrenz,7
+Algeria,Boumerdes,7
+Malta,Kalkara,7
+Liberia,Gbarpolu,7
+Uzbekistan,Samarqand,7
+Central African Republic,Ké,7
+Malta,¿abbar,7
+Peru,San MartíPE,7
+Algeria,Relizane,7
+Moldova,Stîa Nistrului,7
+Mauritius,Port Louis,7
+Laos,Oudôi,7
+Congo,Bouenza,7
+Honduras,Ocotepeque,7
+Guinea,Kouroussa,7
+Mali,San region,6
+Mali,Douentza region,6
+South Africa,Eastern Cape province,6
+Central African Republic,Kémo prefecture,6
+Dominican Republic,Santo Domingo province,6
+Ecuador,Santo Domingo de los Tsáchilas province,6
+Honduras,Yoro department,6
+Kenya,Kitui county,6
+Russia (Soviet Union),Samara oblast,6
+Uganda,Wakiso district,6
+United Arab Emirates,Abu Dhabi emirate,6
+Yemen (North Yemen),al-Maḩwīt governorate,6
+Chad,Guéra region,6
+Chad,Salamat region,6
+Cameroon,North-West province,6
+Ethiopia,Gamu-Gofa province,6
+Senegal,Dakar region,6
+Laos,Bolikhamxai province,6
+India,Himachal Pradesh state,6
+India,Tamil Nadu state,6
+El Salvador,San Vicente department,6
+Philippines,Ilocos Norte province,6
+Azerbaijan,Barda rayon,6
+Azerbaijan,Gadabey rayon,6
+Turkey,Antalya province,6
+Romania,Bucharest municipality,6
+Myanmar (Burma),Sagaing district,6
+Guatemala,Retalhuleu department,6
+Guatemala,Baja Verapaz department,6
+Egypt,Dakahlia governorate,6
+Turkey,Muğla province,6
+Turkey,Giresun province,6
+DR Congo (Zaire),Bandundu province,6
+Kyrgyzstan,Osh oblast,6
+Serbia (Yugoslavia),Montenegro district,6
+Serbia (Yugoslavia),Vojvodina province,6
+Madagascar (Malagasy),Antananarivo province,6
+Ivory Coast,Savanes region,6
+Ivory Coast,Fromager region,6
+North Macedonia,Čučer-Sandevo municipality,6
+Uganda,Amuru district,6
+Bahrain,Ash Shamālīyah governorate,6
+Ukraine,Kiev Special Republican city,6
+Tunisia,Tunis governorate,6
+DR Congo (Zaire),Tshuapa province,6
+Ecuador,Sucumbios,6
+Maldives,North Province,6
+Switzerland,Vaud,6
+Costa Rica,Cartago,6
+Philippines,Eastern Samar,6
+Slovak Republic,Kosicky,6
+Turkey,Ordu,6
+Suriname,Commewijne,6
+Mauritius,Moka,6
+Philippines,City of Tabaco,6
+Iceland,Suðand,6
+Uganda,Sironko,6
+Fiji,Eastern,6
+Democratic Republic Of The Congo,Maniema,6
+Venezuela,Nueva Esparta,6
+Philippines,Kidapawan City,6
+Argentina,NeuquéAR,6
+Kyrgyzstan,Jalal-Abad,6
+Morocco,Doukkala-Abda,6
+Turkey,Kü,6
+Chad,Moyen-Chari,6
+Papua New Guinea,Manus,6
+Dominican Republic,SamanáR,6
+Turkey,Erzincan,6
+Guatemala,Santa Rosa,6
+Guatemala,El Progreso,6
+Central African Republic,Bamingui-Bangoran,6
+Indonesia,Maluku,6
+Ethiopia,Dire Dawa,6
+Botswana,Southern,6
+Uganda,Butaleja,6
+Algeria,Béar,6
+Jordan,Al Balqa',6
+Kazakhstan,Qostanay,6
+Romania,Dolj,6
+Guyana,Pomeroon-Supenaam,6
+Democratic Republic Of The Congo,Bandundu,6
+Latvia,Daugavpils,6
+Libya,Sha`biyat Misratah,6
+Algeria,Wilaya de Skikda,6
+Uzbekistan,Toshkent,6
+Portugal,Aveiro,6
+Burundi,Ngozi,6
+Cambodia,KâóSpoe,6
+Malta,Swieqi,6
+Congo,Cuvette-Ouest,6
+Dominican Republic,Santiago Rodríez,6
+Bosnia-Herzegovina,Brcko Distrikt,6
+Kosovo,Shtime,6
+North Korea,Hwanghae-bukto,6
+Azerbaijan,Qusar,6
+Nepal,Gandaki,6
+Thailand,Phangnga,6
+Uganda,Oyam,6
+Gambia,Lower River,6
+Azerbaijan,Yevlax*,6
+El Salvador,Departamento de San Miguel,6
+Latvia,Salacgrivas Novads,6
+Hungary,Tolna,6
+Vanuatu,Tafea,6
+Antigua And Barbuda,Saint George,6
+Uganda,Lira,6
+Philippines,Canlaon,6
+Portugal,Braga,6
+Angola,Zaire,6
+Antigua And Barbuda,Saint Mary,6
+Iceland,Vesturland,6
+Argentina,Jujuy,6
+Laos,Xiangkhoang,6
+Belarus,Mahilyowskaya Voblasts',6
+Latvia,Liepaja,6
+Mongolia,HööG,6
+Thailand,Sakon Nakhon,6
+Azerbaijan,C?lilabad,6
+Czech Republic,Jihomoravský,6
+United Kingdom,Bath and North East Somerset,6
+Mauritania,Dakhlet Nouadhibou,6
+Malawi,Nkhata Bay,6
+Uganda,Agago,6
+Paraguay,Villa Hayes,6
+Argentina,Corrientes,6
+Thailand,Phatthalung,6
+Algeria,Tipaza,6
+Uganda,Pallisa,6
+Senegal,Louga,6
+Spratly Islands,disputed,6
+Chad,Logone Occidental,6
+Honduras,Lempira,6
+Azerbaijan,Qubadli,6
+Guinea,Prefecture de Kindia,6
+Azerbaijan,Beyl?qan,6
+Azerbaijan,Agcab?di,6
+Dominican Republic,Monte Cristi,6
+Philippines,City of Tacurong,6
+Ecuador,Cotopaxi province,5
+Belize,Belize district,5
+Ghana,North East region,5
+Indonesia,Papua Selatan province,5
+Iran,Yazd province,5
+Papua New Guinea,National Capital district,5
+Russia (Soviet Union),Voronezh oblast,5
+Russia (Soviet Union),Saratov oblast,5
+Tanzania,Arusha region,5
+Uganda,Moyo district,5
+South Africa,Bophuthatswana homeland,5
+Ethiopia,Gojjam province,5
+Mauritania,Brakna region,5
+Mauritania,Nouakchott region,5
+Laos,Xiangkhoang province,5
+Philippines,Benguet province,5
+Philippines,Southern Leyte province,5
+Nicaragua,Matagalpa department,5
+Azerbaijan,Beilagan rayon,5
+Peru,Loreto department,5
+Russia (Soviet Union),Armenian SSR,5
+Guatemala,Suchitepéquez department,5
+Guatemala,Izabal department,5
+Serbia (Yugoslavia),Sisak-Moslavina district,5
+Thailand,Sa Kaeo province,5
+Eritrea,Anseba region,5
+Ivory Coast,Ouest region,5
+Liberia,River Gee county,5
+Thailand,Tak province,5
+Philippines,Cavite province,5
+Indonesia,Sulawesi Selatan province,5
+Turkey,Ardahan province,5
+Comoros,Anjouan province,5
+Cameroon,Littoral province,5
+Uganda,Kamwenge district,5
+Uganda,Bushenyi district,5
+Uzbekistan,Toshkent viloyati,5
+Bolivia,Oruro department,5
+Serbia (Yugoslavia),Jablanica district,5
+North Macedonia,Aračinovo municipality,5
+Brazil,Goiás state,5
+Chad,Ennedi department,5
+Uganda,Kaberamaido district,5
+Uganda,Kapchorwa district,5
+Saudi Arabia,Medina region,5
+Zimbabwe (Rhodesia),Mashonaland East province,5
+Zimbabwe (Rhodesia),Midlands province,5
+Ecuador,Sucumbíos province,5
+Peru,Huancavelica region,5
+Russia (Soviet Union),Adygeya republic,5
+Egypt,Port Said governorate,5
+Senegal,Sédhiou region,5
+Libya,Nalut district,5
+Egypt,Damietta governorate,5
+Libya,Tarhūnah district,5
+Kenya,Kilifi county,5
+Mexico,Tlaxcala state,5
+Kingdom of eSwatini (Swaziland),Hhohho region,5
+Armenia,Ararat province,5
+Chad,Hadjer-Lamis region,5
+Jamaica,Westmoreland  parish,5
+Guatemala,Departamento de Quetzaltenango,5
+Tonga,Haapai,5
+Cambodia,KâóChhnang,5
+Maldives,Maale,5
+Uganda,Bulambuli,5
+Mauritania,Hodh Ech Chargui,5
+Switzerland,GraubüSZ,5
+Uganda,Amuria,5
+Malta,Isla,5
+Honduras,Paraiso,5
+Vanuatu,Sanma,5
+Philippines,City of Santa Rosa,5
+Bulgaria,Sliven,5
+Colombia,Departamento de Risaralda,5
+Uganda,Nakapiripirit,5
+Croatia,Virovitick-Podravska,5
+Argentina,Entre Rí,5
+Honduras,IntibucáO,5
+Philippines,Tuguegarao City,5
+Tanzania,Rukwa,5
+Bermuda,Warwick,5
+Japan,Kochi,5
+Chad,Mintaqah Bahr al Ghazal,5
+Romania,Bihor,5
+Finland,Keski-Suomi,5
+Turkey,Bilecik,5
+Thailand,Sara Buri,5
+Moldova,Rîani,5
+Switzerland,Valais,5
+Peru,Pasco,5
+Thailand,Nong Bua Lamphu,5
+Peru,Moquegua,5
+United Kingdom,Hammersmith and Fulham,5
+Japan,Okayama,5
+Micronesia,Chuuk,5
+Saint Vincent And The Grenadines,Saint Patrick,5
+Bolivia,Chuquisaca,5
+Liberia,River Cess,5
+Philippines,Toledo,5
+Thailand,Ang Thong,5
+Ecuador,Esmeraldas,5
+Burkina Faso,Region du Centre-Est,5
+Romania,Suceava,5
+Moldova,Ocnita,5
+Philippines,Tagbilaran,5
+Uganda,Isingiro,5
+Laos,Khammouan,5
+Uzbekistan,Jizzax,5
+Honduras,CopáHO,5
+Uganda,Kotido District,5
+Hungary,Miskolc,5
+Turkey,DüV,5
+Japan,Miyazaki,5
+Guinea,Kankan,5
+Algeria,Batna,5
+East Timor,Okusi Ambeno,5
+Benin,Mono,5
+Turkey,Tokat,5
+Japan,Kagawa,5
+Philippines,City of Paranaque,5
+Romania,Alba,5
+Uruguay,Canelones,5
+Indonesia,Gorontalo,5
+Burundi,Kirundo,5
+Philippines,Aurora,5
+Peru,Tumbes,5
+Colombia,Casanare,5
+Peru,Madre de Dios,5
+Chile,Aisédel General Carlos Ibáz del Campo,5
+Thailand,Sukhothai,5
+Tanzania,Zanzibar North,5
+Latvia,Aluksnes Novads,5
+Lithuania,Utenos Apskritis,5
+India,Daman and Diu,5
+Algeria,Tlemcen,5
+Antigua And Barbuda,Saint Philip,5
+Uganda,Katakwi District,5
+Grenada,Saint Mark,5
+Thailand,Yasothon,5
+Mauritania,Guidimaka,5
+Ecuador,Cotopaxi,5
+Suriname,Brokopondo,5
+Togo,Savanes,5
+Burundi,Burunga province,4
+Mali,Dioïla region,4
+Sweden,Stockholms län,4
+Chad,Batha region,4
+DR Congo (Zaire),Kwango province,4
+Ghana,Savannah region,4
+India,Chandigarh Union territory,4
+Mali,Taoudéni region,4
+Mexico,Campeche state,4
+Papua New Guinea,Hela province,4
+Papua New Guinea,Western Highlands province,4
+Russia (Soviet Union),Tverskaya oblast,4
+Somalia,Awdal region,4
+Zimbabwe (Rhodesia),Manica province,4
+South Africa,Ciskei homeland,4
+DR Congo (Zaire),Bas Zaïre region,4
+Uganda,Tororo district,4
+Ethiopia,Bale province,4
+Mauritania,Dakhlet Nouadhibou region,4
+Senegal,Tambacounda region,4
+Ivory Coast,Sud-Ouest region,4
+Laos,Vientiane province,4
+Spain,Valenciana autonomous community,4
+Cambodia (Kampuchea),Kompong Saom province,4
+El Salvador,La Unión department,4
+Nicaragua,Jinotega department,4
+Azerbaijan,Gubadly rayon,4
+Armenia,Shamshadin rayon,4
+Azerbaijan,Zangilan rayon,4
+Peru,Lambayeque department,4
+Romania,Timis county,4
+Croatia,Split-Dalmatia county,4
+Croatia,Zadarska county,4
+Algeria,Souk Ahras province,4
+Thailand,Mae Hong Son province,4
+Cambodia (Kampuchea),Kandal province,4
+Ecuador,Morona-Santiago  province,4
+Azerbaijan,Ganja city municipality,4
+Azerbaijan,Baku city municipality,4
+Croatia,Grad Zagreb,4
+Tanzania,Kigoma region,4
+Lesotho,Maseru district,4
+Eritrea,Maekel region,4
+Namibia,Caprivi region,4
+Ivory Coast,Bas-Sassandra region,4
+North Macedonia,Tearce municipality,4
+Uganda,Kyenjojo district,4
+Turkey,Mersin province,4
+Egypt,Al Buḩayrah governorate,4
+Mauritania,Hodh ech Chargui region,4
+Madagascar (Malagasy),Anosy region,4
+Tanzania,Mbeya region,4
+Egypt,Ash Sharqīyah governorate,4
+Tunisia,Sousse governorate,4
+Kenya,Siaya county,4
+United States of America,Florida state,4
+Russia (Soviet Union),Astrakhan oblast,4
+Rwanda,Southern province,4
+Burkina Faso,Centre Sud region,4
+Chad,Kanem region,4
+Philippines,Davao de Oro province,4
+Chad,Mandoul region,4
+Lebanon,Keserwan-Jbeil province,4
+Uzbekistan,Farg ona,4
+Uzbekistan,Buxoro,4
+Uganda,Ntoroko,4
+Turkey,Giresun,4
+Botswana,Ghanzi,4
+Philippines,Masbate City,4
+Philippines,Dagupan,4
+Kosovo,Opstina Urosevac,4
+Bhutan,Tongsa,4
+Malta,Si¿¿iewi,4
+Kosovo,Komuna e Kacanikut,4
+Turkey,Artvin,4
+Mauritius,Riviè du Rempart,4
+Kosovo,Komuna e Gjakoves,4
+Sweden,Vasterbotten,4
+Madagascar,Antsiranana,4
+Barbados,Saint George,4
+Kosovo,Opstina Orahovac,4
+Angola,Distrito de Luanda,4
+Saudi Arabia,Al ?udud ash Shamaliyah,4
+Ethiopia,Hareri Hizb,4
+Honduras,Olancho,4
+Malta,G¿arb,4
+Ecuador,Napo,4
+Turkey,Sakarya,4
+Portugal,Distrito de Castelo Branco,4
+Philippines,Tangub,4
+Philippines,Dipolog,4
+Uzbekistan,Xorazm,4
+Saudi Arabia,Al Qasim,4
+Philippines,Silay,4
+United Kingdom,Rutland,4
+Malta,San ¿wann,4
+Mongolia,Dornogovi,4
+Philippines,Surigao del Sur,4
+Bulgaria,Kyustendil,4
+Sierra Leone,Southern,4
+Saint Lucia,Anse-la-Raye,4
+Malta,Dingli,4
+Kyrgyzstan,Naryn,4
+Ecuador,Pastaza,4
+Finland,Landskapet Sodra Savolax,4
+Laos,SavannahkhéLA,4
+Kosovo,Komuna e Klines,4
+Malta,Qala,4
+Slovenia,Ptuj,4
+Ecuador,Loja,4
+Nicaragua,Chontales,4
+Uganda,Kyegegwa,4
+Philippines,Southern Leyte,4
+Philippines,Surigao,4
+Philippines,Navotas City,4
+Benin,Atlantique,4
+Hungary,Zala,4
+Uganda,Amudat,4
+Philippines,Bago,4
+Azerbaijan,S?mkir,4
+Azerbaijan,Saatli,4
+Burkina Faso,Region du Centre,4
+Philippines,Butuan,4
+El Salvador,AhuachapáES,4
+Estonia,Valgamaa,4
+Cambodia,Rôah Kiri,4
+Cote D'ivoire,Lacs,4
+Algeria,Laghouat,4
+Peru,Region de Tacna,4
+Turkey,Osmaniye,4
+Cambodia,Preah Seihâ,4
+Guatemala,Jalapa,4
+Hungary,Vas,4
+Sweden,Kronoberg,4
+Seychelles,Beau Vallon,4
+Philippines,Tarlac,4
+Finland,Ostrobothnia,4
+Malawi,Phalombe,4
+Algeria,El Oued,4
+Algeria,El Tarf,4
+Malta,Luqa,4
+Philippines,City of Victorias,4
+Laos,Loungnamtha,4
+Thailand,Trang,4
+Thailand,Phetchabun,4
+Hungary,Gyor-Sopron Megye,4
+Libya,Sha`biyat az Zawiyah,4
+Bulgaria,Smolyan,4
+Kosovo,Gnjilane,4
+Macedonia,Delcevo,4
+Switzerland,Schaffhausen,4
+Slovak Republic,Preovský,4
+Sweden,Jamtland,4
+Turkmenistan,Balkan,4
+Turkey,Kilis,4
+Moldova,Cahul,4
+Sweden,Halland,4
+Azerbaijan,Kedabekskiy Rayon,4
+Azerbaijan,Zaqatala,4
+Bhutan,Geylegphug,4
+Uganda,Kibuku,4
+Cote D'ivoire,Agné,4
+Dominican Republic,MaríTrinidad Sáhez,4
+Trinidad And Tobago,Mayaro,4
+Chad,Mintaqah Tibasti,4
+Uganda,Sheema,4
+Latvia,Aglonas Novads,4
+Latvia,Stopinu Novads,4
+Congo,Kouilou,4
+Jordan,Karak province,3
+Belize,Toledo district,3
+Colombia,San Andrés y Providencia department,3
+Dominican Republic,Santiago province,3
+Ecuador,Cañar province,3
+Ecuador,Tungurahua province,3
+Ghana,Oti region,3
+Guatemala,Chiquimula department,3
+Kenya,Kiambu county,3
+Kenya,Laikipia county,3
+Mexico,Yucatán state,3
+Niger,Maradi region,3
+Peru,Lima province,3
+Russia (Soviet Union),Oryol oblast,3
+Sudan,Northern Darfur province,3
+Sudan,Eastern Equatoria province,3
+DR Congo (Zaire),Kasaï Oriental region,3
+Morocco,Es Smara region,3
+Senegal,Diourbel region,3
+Senegal,Saint-Louis region,3
+Germany,Nordrhein-Westfalen state,3
+Trinidad and Tobago,Port of Spain city,3
+China,Tibet province,3
+Cambodia (Kampuchea),Kompong Speu province,3
+Russia (Soviet Union),Kyrgyz SSR,3
+Iran,Bakhtaran province,3
+El Salvador,La Paz department,3
+Philippines,Davao province,3
+Panama,Panamá province,3
+Nicaragua,Chontales department,3
+Azerbaijan,Jebrail rayon,3
+Armenia,Kapan rayon,3
+Armenia,Krasnosel'skiy rayon,3
+Turkey,Bursa province,3
+Peru,Cajamarca department,3
+Peru,Callao department,3
+Peru,Arequipa department,3
+Russia (Soviet Union),Uzbek SSR,3
+Russia (Soviet Union),Latvian SSR,3
+Russia (Soviet Union),Lithuanian SSR,3
+Croatia,Sibenik-Knin county,3
+Venezuela,Amazonas state,3
+Serbia (Yugoslavia),Republic of Serbia,3
+Peru,Piura department,3
+South Africa,Pretoria-Witwatersrand-Vereeniging province,3
+Zimbabwe (Rhodesia),Mashonaland West province,3
+DR Congo (Zaire),Kasaï Occidental region,3
+Uganda,Mubende district,3
+India,Mizoram state,3
+Bahrain,Al Mintaqah ash Shamaliyah region,3
+Algeria,Bechar province,3
+Algeria,Naama province,3
+Egypt,Gharbia governorate,3
+Chad,Logone Oriental department,3
+Guinea,Mamou region,3
+Guinea-Bissau,Oio region,3
+Zimbabwe (Rhodesia),Bulawayo province,3
+Uganda,Kisoro district,3
+Congo,Lekoumou region,3
+Laos,Xaignabouli province,3
+Uzbekistan,Andijon viloyati,3
+China,Guangdong province,3
+Serbia (Yugoslavia),Kolubara district,3
+Serbia (Yugoslavia),Moravica district,3
+Madagascar (Malagasy),Mahajanga province,3
+Madagascar (Malagasy),Toamasina province,3
+Liberia,Gbarpolu county,3
+Jamaica,Saint Catherine parish,3
+North Macedonia,Skopje municipality,3
+Brazil,Mato Grosso do Sul state,3
+Guinea,Kankan region,3
+Zimbabwe (Rhodesia),Masvingo province,3
+Turkey,Aydın province,3
+Peru,Apurímac region,3
+Yemen (North Yemen),aḑ-Ḑāli‘ governorate,3
+Yemen (North Yemen),al-Ḩudaydah governorate,3
+Congo,Pointe-Noire region,3
+Ivory Coast,Montagnes district,3
+Bahrain,Al Janūbīyah governorate,3
+Ivory Coast,Haut-Sassandra district,3
+Ivory Coast,Sud-Bandama district,3
+China,Yunnan province,3
+Russia (Soviet Union),Tatarstan republic,3
+Turkey,Kayseri province,3
+Russia (Soviet Union),North Ossetia republic,3
+Tunisia,Jendouba governorate,3
+Yemen (North Yemen),Raymah governorate,3
+Tunisia,Gafsa governorate,3
+United States of America,California state,3
+Jordan,Mafraq province,3
+Belgium,Brussels-Capital region,3
+Belgium,Wallonia region,3
+Paraguay,Amambay department,3
+Cameroon,Adamaoua region,3
+Kenya,Homa Bay county,3
+Kenya,Bungoma county,3
+France,Occitanie region,3
+Azerbaijan,Ganja city municpality,3
+Iraq,Halabja province,3
+Tanzania,Zanzibar Urban West region,3
+Central African Republic,Lobaye prefecture,3
+Cameroon,Centre region,3
+Bolivia,Pando department,3
+Uganda,Ntoroko district,3
+Papua New Guinea,East Sepik province,3
+Tanzania,Songwe region,3
+Tanzania,Mtwara,3
+Tunisia,Qabis,3
+Dominican Republic,Pedernales,3
+Bolivia,El Beni,3
+Brazil,AmapáR,3
+Malta,Birgu,3
+Malta,Bormla,3
+Uzbekistan,Andijon,3
+Libya,Sha`biyat Murzuq,3
+Panama,Circunscripcion de San Blas,3
+Estonia,Viljandimaa,3
+Malta,Floriana,3
+Egypt,Al Qalyubiyah,3
+Iceland,Suðes,3
+Venezuela,Delta Amacuro,3
+United Kingdom,Isles of Scilly,3
+Mauritius,Pamplemousses,3
+Philippines,San Pablo,3
+Chad,Gué,3
+Madagascar,Fianarantsoa,3
+Angola,Namibe,3
+Angola,Uí,3
+Peru,Ica,3
+Barbados,Saint John,3
+Iceland,Austurland,3
+Uganda,Bukwa,3
+Uganda,Bulisa,3
+Moldova,Drochia,3
+Tanzania,Pemba North,3
+Tajikistan,Districts Under Republic Administation,3
+Mauritius,Black River,3
+Greenland,Qeqqata Kommunia,3
+Azerbaijan,Susa,3
+Azerbaijan,Ucar,3
+Uganda,Moyo,3
+Dominican Republic,San Pedro de MacoríDR,3
+Malta,G¿axaq,3
+Guinea,Mamou,3
+Chile,Region de Arica y Parinacota,3
+Algeria,Téssa,3
+Uruguay,Rocha,3
+Estonia,Läe-Virumaa,3
+Grenada,Saint John,3
+Malta,G¿ira,3
+Uganda,Kole,3
+Guinea,Coyah,3
+Guinea,Mandiana,3
+Cote D'ivoire,Haut-Sassandra,3
+Nicaragua,RíSan Juan,3
+United Kingdom,Reading,3
+Mongolia,Dornod,3
+Lesotho,Quthing,3
+Malta,¿ebbu¿,3
+Hungary,Gyor,3
+Barbados,Saint Thomas,3
+Uganda,Pader,3
+Moldova,Gagauzia,3
+Bulgaria,Veliko Turnovo,3
+Chad,Mayo-Kéi Ouest,3
+Lithuania,Kauno Apskritis,3
+Russia,Ingushetiya,3
+Croatia,Zagrebacka,3
+El Salvador,La Paz,3
+Dominican Republic,Santiago,3
+Bulgaria,Shumen,3
+Dominica,Saint Patrick,3
+Portugal,BragançPO,3
+Algeria,Bouira,3
+Nepal,Mechi,3
+Bhutan,Tashigang,3
+Thailand,Chaiyaphum,3
+Mongolia,Dzavhan,3
+Switzerland,Neuchâl,3
+Uganda,Kyenjojo,3
+Uganda,Serere,3
+Brazil,Tocantins,3
+Algeria,Sidi Bel AbbèAG,3
+Macedonia,Kavadarci,3
+Colombia,Comisaria del Vichada,3
+Latvia,Talsu Novads,3
+Paraguay,Sexto Departamento,3
+Bulgaria,Pleven,3
+Ecuador,Provincia de Carchi,3
+Uganda,Budaka,3
+Cote D'ivoire,Region des Savanes,3
+Philippines,Bais,3
+Bhutan,Chhukha,3
+Laos,Attapu,3
+Congo,Sangha,3
+Seychelles,Pointe Larue,3
+United Kingdom,Blackpool,3
+Russia,Altay,3
+Liberia,Sinoe,3
+Tunisia,Zaghwan,3
+Bermuda,Smith's,3
+Uruguay,Lavalleja,3
+Lithuania,Alytaus Apskritis,3
+Libya,Al Marqab,3
+Dominican Republic,MonseñNouel,3
+Philippines,City of Panabo,3
+Senegal,Region de Kaffrine,3
+Bolivia,Pando,3
+Nicaragua,Rivas,3
+Switzerland,Appenzell Inner-Rhodes,3
+Romania,Bistrita-Nasaud,3
+Chad,Mintaqah Shari Baqirmi,3
+Tunisia,Tunis,3
+Guatemala,San Marcos,3
+Spain,La Rioja,3
+Chad,Tibesti province,2
+Iran,Chahar Mahall and Bakhtiari province,2
+Mali,Koutiala region,2
+Papua New Guinea,Oro (Northern) province,2
+South Africa,Free State province,2
+Brazil,Minas Gerais state,2
+Burkina Faso,Nando region,2
+Chad,Lac province,2
+Chad,Mayo-Kebbi Est region,2
+Chile,Santiago Metropolitan region,2
+Ecuador,Imbabura province,2
+Ghana,Bono region,2
+Guatemala,Zacapa department,2
+Haiti,Sud-Est department,2
+India,Andaman and Nicobar Islands Union territory,2
+Iran,Golestan province,2
+Mali,Bougouni region,2
+Papua New Guinea,Morobe province,2
+Russia (Soviet Union),Bashkortostan republic,2
+Russia (Soviet Union),Ryazan oblast,2
+Russia (Soviet Union),Tula oblast,2
+Russia (Soviet Union),Saint Petersburg gorod,2
+South Africa,Northern Cape province,2
+Sweden,Skåne län,2
+Uganda,Amuria district,2
+United Arab Emirates,Dubay emirate,2
+United States of America,Alabama state,2
+Yemen (North Yemen),al-Mahrah governorate,2
+Zambia,Lusaka province,2
+Sudan,Darfur state,2
+Sudan,Southern Darfur province,2
+Comoros,Grande Comore province,2
+Kingdom of eSwatini (Swaziland),Manzini district,2
+South Africa,Gazankulu homeland,2
+South Africa,Venda homeland,2
+South Africa,Lebowa homeland,2
+Togo,Kara region,2
+Uganda,Mbale district,2
+Guinea-Bissau,Cacheu region,2
+Ivory Coast,Sud region,2
+Niger,Zinder region,2
+Laos,Xaisomboun province,2
+Spain,Cantabria autonomous community,2
+Spain,Castilla y León autonomous community,2
+India,Uttarakhand state,2
+Cambodia (Kampuchea),Prey Veng province,2
+Cambodia (Kampuchea),Stung Treng province,2
+Thailand,Sa Keao province,2
+Paraguay,Asunción department,2
+Germany,Berlin state,2
+Philippines,Nueva Viscaya province,2
+Papua New Guinea,Sandaun province,2
+Nicaragua,Estelí department,2
+Jordan,Amman province,2
+Armenia,Gorisskiy rayon,2
+Azerbaijan,Sedarak rayon,2
+Armenia,Idzhevan rayon,2
+Azerbaijan,Aghstafa rayon,2
+Argentina,Buenos Aires province,2
+Moldova,Causeni raion,2
+Moldova,Tiraspol municipality,2
+Romania,Cluj county,2
+Serbia (Yugoslavia),Pozega-Slavonia district,2
+Serbia (Yugoslavia),Split-Dalmatia district,2
+Djibouti,Ali Sabieh region,2
+South Africa,Northern Province province,2
+Zambia,Northwestern province,2
+Cambodia (Kampuchea),Svay Rieng province,2
+Turkey,Çorum province,2
+Armenia,Noyemberyan rayon,2
+Azerbaijan,Shahbuz rayon,2
+Azerbaijan,Dashkesan rayon,2
+Turkey,İçel province,2
+Tanzania,Kagera region,2
+Croatia,Pozega-Slavonia county,2
+Venezuela,Cojedes state,2
+Chad,Batha Ouest department,2
+Chad,Bet department,2
+Chad,N'Djamena department,2
+Chad,Biltine department,2
+DR Congo (Zaire),Bandundu region,2
+Eritrea,Northern Red Sea region,2
+Uganda,Kiboga district,2
+Uganda,Rukungiri district,2
+Congo,Cuvette region,2
+Congo,Plateaux region,2
+Thailand,Chiang Rai province,2
+Spain,Aragón autonomous community,2
+Cambodia (Kampuchea),Ratanakiri province,2
+Cambodia (Kampuchea),Preah Sihanouk municipality,2
+Cambodia (Kampuchea),Kompong Chhang province,2
+Indonesia,Yogyakarta province,2
+Serbia (Yugoslavia),Toplica district,2
+Serbia (Yugoslavia),Rasina district,2
+Turkey,Amasya province,2
+Turkey,Konya province,2
+Tanzania,Zanzibar Urban/West region,2
+Tanzania,Pemba South region,2
+Zambia,Western province,2
+Morocco,Grand Casablanca region,2
+Laos,Oudomxai province,2
+Indonesia,Jawa Timur province,2
+Indonesia,Bali province,2
+United States of America,Virginia state,2
+North Macedonia,Kumanovo municipality,2
+Egypt,El Minya governorate,2
+Egypt,Luxor governorate,2
+Guinea,Labé region,2
+Togo,Centrale region,2
+Uganda,Bukwa district,2
+Mauritania,Tiris Zemmour region,2
+Peru,San Martín region,2
+Georgia,Kvemo Kartli region,2
+Chad,Ennedi region,2
+Madagascar (Malagasy),Analamanga region,2
+Rwanda,Kigali city,2
+Tunisia,Kebili governorate,2
+Ivory Coast,Dix-Huit Montagnes district,2
+Libya,Jabal al-Akhdra district,2
+Ivory Coast,Lacs district,2
+Ivory Coast,Fromager district,2
+Rwanda,Northern province,2
+Peru,Loreto region,2
+Russia (Soviet Union),Leningrad oblast,2
+Russia (Soviet Union),Novgorod oblast,2
+Honduras,El Paraíso department,2
+Gambia,West Coast division,2
+United States of America,Texas state,2
+Egypt,Al Wādī al Jadīd governorate,2
+Philippines,Apayao province,2
+Indonesia,Jawa Barat province,2
+Libya,Wādī ash Shāţi’ district,2
+Kenya,Migori county,2
+Uganda,Mityana district,2
+Australia,Victoria state,2
+France,Alsace-Champagne-Ardenne-Lorraine region,2
+Kenya,Kakamega county,2
+Russia (Soviet Union),Sverdlovsk oblast,2
+Kenya,Nandi county,2
+Peru,Amazonas region,2
+Kingdom of eSwatini (Swaziland),Lubombo region,2
+Tanzania,Zanzibar North region,2
+Haiti,Nord-Ouest department,2
+Morocco,Souss-Massa region,2
+Morocco,Guelmim-Oued Noun region,2
+Kingdom of eSwatini (Swaziland),Shiselweni region,2
+Azerbaijan,Goygol rayon,2
+Armenia,Vayots’ Dzor province,2
+Ukraine,Zakarpattia oblast,2
+Russia (Soviet Union),Primorskiy krai,2
+Ghana,Ashanti region,2
+Chad,Mayo-Kebbi Ouest region,2
+Suriname,Sipaliwini,2
+United Kingdom,Bracknell Forest,2
+Moldova,Anenii Noi,2
+Turkey,Çnkiri,2
+Algeria,Chlef,2
+United Kingdom,Barnsley,2
+Bhutan,Shemgang,2
+Latvia,Bauskas Novads,2
+Philippines,Province of Biliran,2
+Mauritania,Hodh El Gharbi,2
+Philippines,Alaminos City,2
+Papua New Guinea,Chimbu,2
+Gabon,Woleu-Ntem,2
+Tunisia,Silyanah,2
+Tunisia,Sidi Bu Zayd,2
+Iceland,VestfirðIC,2
+Bhutan,Chirang,2
+Romania,Botosani,2
+Thailand,Lamphun,2
+Greece,Aftonomi Monastiki Politeia Agiou Orous,2
+Hungary,Heves,2
+Barbados,Saint Philip,2
+Philippines,Digos City,2
+Egypt,Asyut,2
+Malta,Rabat,2
+Japan,Nara,2
+Hungary,FejéHU,2
+Philippines,City of San Fernando,2
+Azerbaijan,Balak?n,2
+Philippines,La Carlota,2
+Azerbaijan,Yevlax,2
+Thailand,Chai Nat,2
+Senegal,ThièSG,2
+Laos,Phôali,2
+Kazakhstan,SoltüQazaqstan,2
+Guinea,Boffa,2
+Chad,TandjiléD,2
+Vanuatu,Torba,2
+Kosovo,Prishtine,2
+Angola,Malanje,2
+El Salvador,Departamento de Cabanas,2
+Kuwait,Al Asimah,2
+Thailand,Krabi,2
+Turkey,Kirikkale,2
+El Salvador,UsulutáET,2
+Philippines,Sarangani Province,2
+Russia,Ul'yanovskaya Oblast',2
+Gabon,Ogoouéolo,2
+United Kingdom,Darlington,2
+United Kingdom,Bury,2
+Azerbaijan,Haciqabul,2
+Uganda,Lyantonde,2
+Mongolia,Hentiy,2
+Benin,Zou,2
+Romania,Satu Mare,2
+Benin,Qué,2
+Uganda,Kween,2
+Kosovo,Komuna e Drenasit,2
+Angola,Lunda Sul,2
+Estonia,Saaremaa,2
+Kosovo,Komuna e Leposaviqit,2
+Malta,Bir¿ebbu¿a,2
+Uganda,Luuka,2
+Benin,Atakora,2
+Senegal,Region de Kedougou,2
+Gambia,Upper River,2
+Croatia,Zadarska,2
+Mauritius,Plaines Wilhems,2
+Micronesia,Yap,2
+Latvia,Zilupes Novads,2
+Cote D'ivoire,N'zi-Comoe,2
+Croatia,Krapinsko-Zagorska,2
+Portugal,Distrito de Viana do Castelo,2
+Philippines,Agusan del Norte,2
+Philippines,San Jose,2
+Slovenia,Nova Gorica,2
+Philippines,City of Sipalay,2
+Azerbaijan,S?ki,2
+Philippines,Province of Dinagat Islands,2
+Saint Kitts And Nevis,Saint Thomas Lowland,2
+Romania,Mures,2
+Jordan,Az Zarqa,2
+Slovak Republic,Banskobystrický,2
+Cambodia,TakêCB,2
+Ecuador,Los Rí,2
+Switzerland,Glarus,2
+Central African Republic,Ombella-Mpoko,2
+Algeria,Guelma,2
+Dominican Republic,Hato Mayor,2
+Thailand,Pathum Thani,2
+Slovenia,Metlika,2
+Turkey,Nigde,2
+New Zealand,Canterbury,2
+Albania,Qarku Korce,2
+Switzerland,Sankt Gallen,2
+Japan,Toyama,2
+Maldives,Upper North Province,2
+Guinea,Macenta,2
+Portugal,Portalegre,2
+Azerbaijan,B?rd?,2
+Antigua And Barbuda,Saint Peter,2
+Latvia,Priekules Novads,2
+Philippines,Maasin City,2
+Japan,Fukui,2
+Malta,Ta' Xbiex,2
+Croatia,Koprivnicko-Krievacka,2
+Thailand,Amnat Charoen,2
+Malta,Balzan,2
+Turkey,Aydin,2
+Latvia,Preilu Novads,2
+Peru,Callao,2
+Togo,Maritime,2
+Uganda,Amolatar,2
+Macedonia,Zelenikovo,2
+Bhutan,Paro,2
+Moldova,Ungheni,2
+Azerbaijan,Xanlar,2
+Uruguay,Rio Negro,2
+Azerbaijan,Qobustan,2
+Gabon,Haut-OgoouéB,2
+Thailand,Udon Thani,2
+Turkey,Batman,2
+Maldives,Upper South Province,2
+Dominican Republic,La Vega,2
+Slovenia,Bohinj,2
+Slovenia,Crnomelj,2
+Macedonia,Opstina Prilep,2
+Switzerland,Obwalden,2
+Bulgaria,Ruse,2
+Nicaragua,Nueva Segovia,2
+Uruguay,Maldonado,2
+Croatia,Medimurska,2
+Latvia,Gulbenes Novads,2
+Latvia,Lielvardes Novads,2
+Azerbaijan,Abseron,2
+Suriname,Nickerie,2
+Moldova,Donduseni,2
+Romania,Gorj,2
+Cote D'ivoire,Fromager,2
+Uganda,Lwengo,2
+Finland,Mellersta Osterbotten,2
+Mongolia,Darhan-Uul,2
+Macedonia,Bogdanci,2
+Colombia,Archipiégo de San André Providencia y Santa Catalina,2
+Guatemala,Sacatepéez,2
+Tunisia,Nabul,2
+Malta,Paola,2
+Moldova,Straseni,2
+Philippines,Koronadal City,2
+Algeria,Tamanghasset,2
+Central African Republic,Ouham,2
+Malta,¿ejtun,2
+Central African Republic,Nana-Mambé,2
+Libya,Baladiyat al Jabal al Akhdar,2
+Angola,Cuanza Norte,2
+Guatemala,Chimaltenango,2
+Qatar,Umm Salal,2
+Canada,British Columbia province,1
+Chad,Guéra province,1
+Chad,Salamat province,1
+Chad,Hadjer-Lamis province,1
+Chad,Wadi Fira province,1
+Mali,Nioro du Sahel region,1
+Belize,Stann Creek district,1
+Belize,Cayo district,1
+Belize,Corozal district,1
+Burkina Faso,Nazinon region,1
+Canada,Ontario province,1
+Chad,Tandjilé region,1
+Costa Rica,Cartago province,1
+Djibouti,Tadjourah region,1
+Dominican Republic,La Romana province,1
+Dominican Republic,Duarte province,1
+DR Congo (Zaire),Nord Ubangi province,1
+Ghana,Bono East region,1
+Guatemala,El Progreso department,1
+Honduras,Colón department,1
+Iran,South Khorasan province,1
+Iran,North Khorasan province,1
+Iran,Semnan province,1
+Italy,Lombardy region,1
+Jamaica,Manchester  parish,1
+Jamaica,Saint Andrew parish,1
+Kenya,Nakuru county,1
+Kuwait,Al Aḩmadī governorate,1
+Mali,Nara region,1
+Moldova,Cahul district,1
+Nepal,Koshi province,1
+Oman,Al Batinah North,1
+Peru,Ica region,1
+Peru,Ancash region,1
+Russia (Soviet Union),Lipetsk oblast,1
+Russia (Soviet Union),Smolensk oblast,1
+Russia (Soviet Union),Kirov oblast,1
+Uganda,Mukono district,1
+Uganda,Koboko district,1
+United Arab Emirates,Fujayrah emirate,1
+United States of America,Commonwealth of Puerto Rico,1
+United States of America,Minnesota state,1
+Venezuela,La Guaira state,1
+Sudan,River Nile province,1
+Sudan,White Nile province,1
+Ethiopia,Illubabor province,1
+Sudan,Blue Nile province,1
+Sudan,Southern Kordofan province,1
+Sudan,Jonglei province,1
+South Africa,KaNgwane homeland,1
+Botswana,Kgatleng district,1
+Nigeria,Gongola state,1
+Cameroon,Amadaoua province,1
+Morocco,Boujdour region,1
+Mauritania,Guidimaka region,1
+Laos,Salavan province,1
+Solomon Islands,Western province,1
+Spain,Region of Murcia,1
+Germany,Niedersachsen state,1
+Netherlands,Limburg province,1
+China,Beijing province,1
+Thailand,Chanthaburi province,1
+Nicaragua,Río San Juan department,1
+Nicaragua,Managua department,1
+Nicaragua,Atlántico Sur department (Zelaya),1
+Azerbaijan,Shamkir rayon,1
+Azerbaijan,Nakhchivan city municipality,1
+Moldova,Grigoriopol municipality,1
+Romania,Arad county,1
+Romania,Giurgiu county,1
+South Africa,North-West province,1
+South Africa,KwaNdebele homeland,1
+Cameroon,Centre province,1
+Eritrea,Gash-Setit province,1
+Brazil,Distrito Federal state,1
+Cyprus,Nicosia district,1
+Italy,Lazio region,1
+Armenia,Vardenis rayon,1
+Azerbaijan,Hacuqabul rayon,1
+Azerbaijan,Sherur rayon,1
+Malta,Central region,1
+Georgia,Racha-Lochkhumi-Kvemo Svaneti region,1
+Serbia (Yugoslavia),Mačva district,1
+Bahrain,Sitrah region,1
+Chad,Mayo-Kebbi region,1
+Lesotho,Thaba-Tseka district,1
+Tanzania,Tabora region,1
+DR Congo (Zaire),Haut Congo region,1
+DR Congo (Zaire),Bas Congo region,1
+DR Congo (Zaire),Katanga region,1
+Guinea-Bissau,Bafata region,1
+Guinea-Bissau,Biombo region,1
+Guinea-Bissau,Gabu region,1
+Ethiopia,Dire Dawa Chartered city,1
+Uganda,Mbarara district,1
+Uganda,Kanungu district,1
+Laos,Champasak province,1
+Uzbekistan,Buxoro viloyati,1
+Uzbekistan,Sirdaryo viloyati,1
+Bhutan,Samdrup Jongkhar district,1
+Cambodia (Kampuchea),Mondulkiri province,1
+Thailand,Trat province,1
+Cambodia (Kampuchea),Takeo province,1
+Bolivia,Potosí department,1
+Indonesia,Nusa Tenggara Barat province,1
+Indonesia,Lampung province,1
+Turkey,Çankırı province,1
+Turkey,Bayburt province,1
+Turkey,Denizli province,1
+Turkey,Kırıkkale province,1
+Serbia (Yugoslavia),Bor district,1
+Serbia (Yugoslavia),Pomoravlje district,1
+Serbia (Yugoslavia),Raška district,1
+Serbia (Yugoslavia),Zlatibor district,1
+Brazil,Tocantins state,1
+Brazil,Paraná state,1
+Chad,Ouaddai department,1
+Chad,Borkou department,1
+Uganda,Jinja district,1
+Ivory Coast,N'zi-Comoé region,1
+Ivory Coast,Marahoue region,1
+Rwanda,Gisenyi province,1
+Bhutan,Geylegphug (Sarpang) district,1
+Ecuador,Pastaza province,1
+Philippines,Dinagat islands province,1
+Azerbaijan,Babek rayon,1
+Peru,Ucayali region,1
+United States of America,Pennsylvania state,1
+Qatar,Ad Dawhah (Doha),1
+North Macedonia,Gostivar municipality,1
+North Macedonia,Vrapčište municipality,1
+Georgia,Kakheti region,1
+Gambia,Banjul region,1
+Egypt,Kafr ash Shaykh governorate,1
+Chad,Guera region,1
+Eritrea,Southern Red Sea region,1
+France,Aquitaine region,1
+Myanmar (Burma),Magwe division,1
+China,Chongqing province,1
+China,Qinghai province,1
+China,Hubei province,1
+Guyana,Demerara-Mahaica region,1
+Guyana,Cuyuni-Mazaruni region,1
+Azerbaijan,Aghjabedi rayon,1
+Gambia,Western division,1
+Turkey,Trabzon province,1
+Algeria,Tindouf province,1
+Mali,Timetrine region,1
+Madagascar (Malagasy),Atsinanana region,1
+Madagascar (Malagasy),Atsimo-Andrefana region,1
+Guinea,Bok region,1
+Tunisia,Sfax governorate,1
+Tunisia,Siliana governorate,1
+Mauritania,Inchiri region,1
+Mauritania,Trarza region,1
+Morocco,Marrakesh-Tensift-El Haouz region,1
+Thailand,Kanchanaburi province,1
+Spain,Islas Baleares autonomous community,1
+France,Midi-Pyrénées region,1
+Cambodia (Kampuchea),Koh Kong province,1
+Philippines,Biliran province,1
+Honduras,Copán department,1
+Panama,Darién province,1
+Bahrain,Al Muḩarraq governorate,1
+Peru,Madre de Dios region,1
+Armenia,Shirak province,1
+Jordan,Irbid province,1
+Ivory Coast,Comoé district,1
+France,Normandie region,1
+Ivory Coast,Zanzan district,1
+Libya,Al Buţnān district,1
+Netherlands,Flevoland province,1
+Turkey,Bolu province,1
+United States of America,Maryland state,1
+Honduras,Choluteca department,1
+DR Congo (Zaire),Sankuru province,1
+Libya,Al Marj district,1
+Russia (Soviet Union),Khanty-Mansiysk autonomous okrug,1
+Uganda,Yumbe district,1
+Philippines,Nueva Vizcaya province,1
+Kenya,Meru county,1
+Madagascar (Malagasy),Sofia region,1
+Kenya,Kericho county,1
+Uganda,Kayunga district,1
+Peru,Puno region,1
+Kenya,Kisii county,1
+Kenya,Uasin Gishu county,1
+Russia (Soviet Union),Tyumenskaya oblast,1
+Madagascar (Malagasy),Haute Matsiatra region,1
+Kenya,Narok county,1
+Madagascar (Malagasy),Vakinankaratra region,1
+Russia (Soviet Union),Murmansk oblast,1
+Yemen (North Yemen),Socotra governorate,1
+Austria,Vienna bundesland,1
+Zimbabwe (Rhodesia),Matabeleland North province,1
+Madagascar (Malagasy),Atsimo-Atsinanana region,1
+Peru,La Libertad region,1
+Tanzania,Lindi region,1
+Venezuela,Delta Amacuro state,1
+Turkey,Manisa province,1
+Uganda,Mpigi district,1
+Morocco,Dakhla-Oued Ed-Dahab region,1
+Turkey,Rize province,1
+Nepal,Five province,1
+Kenya,Kajiado county,1
+Papua New Guinea,Jiwaka province,1
+Poland,Lubelskie voivodeship,1
+Mauritania,Adrar region,1
+Honduras,Santa Bárbara department,1
+Egypt,Maţrūḩ governorate,1
+Papua New Guinea,Madang province,1
+Cameroon,North region,1
+Russia (Soviet Union),Kaluga oblast,1
+Philippines,Calabarzon province,1
+Indonesia,Bangka-Belitung province,1
+Indonesia,Jawa Tengah province,1
+Haiti,Sud department,1
+Honduras,Lempira department,1
+Honduras,Islas de la Bahía department,1
+Uganda,Buikwe district,1
+Benin,Plateau department,1
+Ukraine,Chernivtsi oblast,1
+Russia (Soviet Union),Khabarovsk krai,1
+Qatar,Ad Dawhah (Doha) municipality,1
+Tanzania,Morogoro region,1
+Turkey,Yalova province,1
+Tanzania,Dodoma region,1
+Turkey,Çanakkale province,1
+Tanzania,Shinyanga region,1
+Nepal,Three province,1
+Romania,Hunedoara,1
+Croatia,Brodsko-Posavska,1
+Turkey,Kars,1
+Turkey,Elazig,1
+Malta,G¿arg¿ur,1
+New Zealand,Hawke's Bay,1
+Saint Lucia,Choiseul,1
+Guatemala,TotonicapáGT,1
+Malta,Sannat,1
+Trinidad And Tobago,Saint David,1
+Venezuela,Dependencias Federales,1
+Seychelles,Grand Anse Praslin,1
+Congo,Léumou,1
+Macedonia,Ohrid,1
+Slovenia,Sevnica,1
+Jordan,At Tafilah,1
+Philippines,City of Tanjay,1
+Czech Republic,Útecký,1
+Romania,Dâovita,1
+Algeria,Tissemsilt,1
+Algeria,Naama,1
+Burkina Faso,Region des Cascades,1
+Mongolia,Hovd,1
+Gabon,Province de la Ngounie,1
+Papua New Guinea,New Ireland,1
+Nicaragua,Departamento de Madriz,1
+Romania,Vâea,1
+Lesotho,Berea,1
+Romania,Timis,1
+Cape Verde,Brava,1
+Kosovo,Komuna e Malisheves,1
+Cape Verde,SãVicente,1
+Comoros,Anjouan,1
+Bermuda,Pembroke,1
+Philippines,Calapan City,1
+Saint Lucia,Dauphin,1
+Honduras,Santa Báara,1
+Senegal,Kaolack,1
+Philippines,City of Candon,1
+Dominican Republic,Valverde,1
+Laos,Xéng,1
+Philippines,Palayan,1
+Norway,Vestfold,1
+Botswana,Kgalagadi,1
+Uganda,Namutumba,1
+Tunisia,Al Munastir,1
+Kosovo,Komuna e Obiliqit,1
+Malta,Nadur,1
+Moldova,Nisporeni,1
+Tanzania,Pemba South,1
+Guinea-Bissau,BafatáU,1
+Uganda,Zombo,1
+Mauritius,Grand Port,1
+Philippines,Marinduque,1
+Paraguay,BoqueróC,1
+Ecuador,Bolír,1
+Philippines,City of Urdaneta,1
+Paraguay,Caaguazú5,1
+North Korea,Chagang-do,1
+Togo,Kara,1
+Hungary,Bés,1
+Kosovo,Komuna e Kamenices,1
+Macedonia,Kisela Voda,1
+Philippines,Ifugao,1
+Philippines,Tanauan City,1
+Kosovo,Artane,1
+Kosovo,Istog,1
+Micronesia,Pohnpei,1
+Malta,San Pawl il-Ba¿ar,1
+Kosovo,Prizren,1
+Bulgaria,Montana,1
+Latvia,Skrundas Novads,1
+Sweden,Varmland,1
+Hungary,CsongráHU,1
+Latvia,Dagdas Novads,1
+Latvia,Jekabpils Novads,1
+Malta,¿urrieq,1
+Mongolia,Ööngay,1
+Cote D'ivoire,(IV58),1
+Romania,Iasi,1
+Venezuela,Trujillo,1
+Somalia,Togdheer,1
+Tunisia,Qibili,1
+Philippines,Siquijor,1
+Turkmenistan,Mary,1
+Algeria,Adrar,1
+Philippines,Danao,1
+Malta,Fgura,1
+Seychelles,Roche Caiman,1
+Saint Lucia,Soufriè,1
+Algeria,Wilaya de Biskra,1
+Algeria,Ouargla,1
+Algeria,Saï,1
+Bermuda,Southampton,1
+Dominican Republic,Monte Plata,1
+Philippines,Lucena,1
+Latvia,Erglu Novads,1
+Bhutan,Samdrup,1
+Guinea,BokéV,1
+Macedonia,Novo Selo,1
+Macedonia,Kriva Palanka,1
+Bhutan,Samchi,1
+Ecuador,Provincia de Morona Santiago,1
+Indonesia,Kepulauan Riau,1
+Finland,Southern Ostrobothnia,1
+Algeria,Wilaya d' Illizi,1
+Macedonia,Ilinden,1
+Bermuda,Saint George,1
+Uganda,Kaberamaido,1
+Switzerland,Canton du Jura,1
+Argentina,La Pampa,1
+Tanzania,Lindi,1
+Cape Verde,Concelho de Santa Catarina do Fogo,1
+Kazakhstan,Qyzylorda,1
+Romania,Olt,1
+Azerbaijan,Imisli,1
+Saint Kitts And Nevis,Saint Peter Basseterre,1
+Slovenia,Kobarid,1
+Uzbekistan,Qashqadaryo,1
+Moldova,Hîesti,1
+Thailand,Uthai Thani,1
+Angola,BiéO,1
+Lesotho,Thaba-Tseka,1
+Slovenia,Piran-Pirano,1
+Moldova,Falesti,1
+Thailand,Changwat Bueng Kan,1
+Cote D'ivoire,Cavaly,1
+Moldova,Briceni,1
+Romania,Ilfov,1
+Latvia,Dobeles Novads,1
+Azerbaijan,Naftalan*,1
+Finland,Ahvenanmaa,1
+North Korea,Najin Sonbong-si,1
+Azerbaijan,D?v?çAJ,1
+Azerbaijan,L?nk?ran,1
+Slovenia,Kranjska Gora,1
+Tunisia,Al Mahdiyah,1
+Kuwait,Al A?madi,1
+United Kingdom,Harrow,1
+Mongolia,Bayanhongor,1
+Cambodia,KrâéCB,1
+Azerbaijan,Siy?z?n,1
+Djibouti,Tadjourah,1
+Bulgaria,Pernik,1
+Gabon,Region de Nyanga,1
+Paraguay,Misiones,1
+Romania,Neamt,1
+Nepal,Sagarmatha,1
+Paraguay,Ñembucú15,1
+Finland,Norra Savolax,1
+San Marino,Serravalle,1
+Botswana,Kgatleng,1
+El Salvador,Sonsonate,1
+Paraguay,La Cordillera,1
+Turkey,Kirklareli,1
+Malta,Iklin,1
+Saint Kitts And Nevis,Saint John Capesterre,1
+Saint Kitts And Nevis,Saint Paul Capesterre,1
+Czech Republic,Zlíký,1
+Angola,Huambo,1
+Uruguay,Colonia,1

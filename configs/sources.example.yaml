@@ -1,0 +1,53 @@
+# Examples only. Confirm current endpoint, authentication, terms and access policy.
+sources:
+  ucdp:
+    enabled: false
+    homepage: "https://ucdp.uu.se/"
+    downloads: "https://ucdp.uu.se/downloads/"
+    api_docs: "https://ucdp.uu.se/apidocs/"
+    acquisition: "manual_download_or_authenticated_api"
+    rights_status: "review_required"
+  gdelt:
+    enabled: false
+    homepage: "https://www.gdeltproject.org/"
+    data: "https://data.gdeltproject.org/"
+    acquisition: "bulk_download"
+    rights_status: "review_required"
+    note: "GDELT metadata is distinct from third-party linked article text."
+  hdx:
+    enabled: false
+    homepage: "https://data.humdata.org/"
+    acquisition: "ckan_api"
+    rights_status: "per_resource"
+  unhcr:
+    enabled: false
+    homepage: "https://www.unhcr.org/refugee-statistics/"
+    acquisition: "official_api_or_download"
+    rights_status: "per_dataset_and_exception_review"
+  govinfo:
+    enabled: false
+    homepage: "https://www.govinfo.gov/"
+    acquisition: "official_api_or_bulk"
+    rights_status: "record_level_public_domain_and_third_party_review"
+  cia_reading_room:
+    enabled: false
+    homepage: "https://www.cia.gov/readingroom/"
+    acquisition: "manual_reviewed_download"
+    rights_status: "document_level_review"
+
+restricted_or_permission_required:
+  acled:
+    enabled: false
+    rights_status: "written_permission_required_for_ml_training"
+  sipri:
+    enabled: false
+    rights_status: "licence_review_required"
+  icrc:
+    enabled: false
+    rights_status: "publication_level_copyright_review"
+  reliefweb_fulltext:
+    enabled: false
+    rights_status: "publisher_permission_or_licence_required"
+  un_digital_library_bulk:
+    enabled: false
+    rights_status: "automation_and_document_terms_review"

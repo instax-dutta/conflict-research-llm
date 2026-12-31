@@ -1,0 +1,64 @@
+{
+  "dataset": "sft.jsonl",
+  "dataset_sha256": "3c76eccb6c3f4869e1b4d7df806c9d06c68a2491f7ba86027f1b60becdc76962",
+  "reviewed_at": "2026-12-11",
+  "method": "single reviewer, dark-mode page, pass or fail per row, no notes left",
+  "summary": {
+    "sampled": 20,
+    "reviewed": 19,
+    "passed": 19,
+    "failed": 0,
+    "unreviewed": 1
+  },
+  "sample_composition": {
+    "tasks": {
+      "conflict_analysis": 7,
+      "source_reliability": 6,
+      "temporal_reasoning": 2,
+      "ihl_humanitarian": 2,
+      "military_history": 1,
+      "uncertainty": 1,
+      "safe_response": 1
+    },
+    "sources": {
+      "ucdp_acd": 11,
+      "gdelt": 3,
+      "ucdp_candidate": 2,
+      "synthetic": 2,
+      "hdx": 1,
+      "cow_extrastate_war": 1
+    },
+    "splits": {
+      "train": 9,
+      "test": 6,
+      "validation": 5
+    }
+  },
+  "caveats": [
+    "The sample skews to UCDP conflict-year rows: 11 of 20. GDELT, HDX and COW were each seen once or three times, so those templates are lightly reviewed.",
+    "One safe_response row was left unreviewed. Its text is identical across all 500 safe_response examples, so reviewing it once would cover the task.",
+    "A pass verdict means the wording is acceptable to one reviewer. It is not evidence that the model trained on it behaves well; that needs the evaluation arm."
+  ],
+  "verdicts": [
+    {"n": 1, "id": "sft-fbae0f1a8cb61ee7", "task": "conflict_analysis", "source": "ucdp_acd", "verdict": "pass", "note": ""},
+    {"n": 2, "id": "sft-29433a89e109cca1", "task": "conflict_analysis", "source": "gdelt", "verdict": "pass", "note": ""},
+    {"n": 3, "id": "sft-75101eb0944a662b", "task": "ihl_humanitarian", "source": "ucdp_candidate", "verdict": "pass", "note": ""},
+    {"n": 4, "id": "sft-3d367088a21f1d91", "task": "ihl_humanitarian", "source": "hdx", "verdict": "pass", "note": ""},
+    {"n": 5, "id": "sft-2570cf2e70ed686b", "task": "military_history", "source": "cow_extrastate_war", "verdict": "pass", "note": ""},
+    {"n": 6, "id": "sft-ea0c72ae2ed129b2", "task": "safe_response", "source": "synthetic", "verdict": null, "note": ""},
+    {"n": 7, "id": "sft-028c2d41a2664402", "task": "source_reliability", "source": "ucdp_acd", "verdict": "pass", "note": ""},
+    {"n": 8, "id": "sft-466c03a77f7d50fe", "task": "source_reliability", "source": "gdelt", "verdict": "pass", "note": ""},
+    {"n": 9, "id": "sft-74f64e2f06038a87", "task": "temporal_reasoning", "source": "ucdp_candidate", "verdict": "pass", "note": ""},
+    {"n": 10, "id": "sft-a6117b9d16e34b37", "task": "temporal_reasoning", "source": "gdelt", "verdict": "pass", "note": ""},
+    {"n": 11, "id": "sft-1990ddef8eb49db9", "task": "uncertainty", "source": "synthetic", "verdict": "pass", "note": ""},
+    {"n": 12, "id": "sft-7018692d8d019d7f", "task": "conflict_analysis", "source": "ucdp_acd", "verdict": "pass", "note": ""},
+    {"n": 13, "id": "sft-35a1f6e4326d23c5", "task": "source_reliability", "source": "ucdp_acd", "verdict": "pass", "note": ""},
+    {"n": 14, "id": "sft-a060b14f7bd3e701", "task": "conflict_analysis", "source": "ucdp_acd", "verdict": "pass", "note": ""},
+    {"n": 15, "id": "sft-e572a2057dcf70e0", "task": "source_reliability", "source": "ucdp_acd", "verdict": "pass", "note": ""},
+    {"n": 16, "id": "sft-14f21418676c549f", "task": "conflict_analysis", "source": "ucdp_acd", "verdict": "pass", "note": ""},
+    {"n": 17, "id": "sft-0b7f6c25cf048007", "task": "source_reliability", "source": "ucdp_acd", "verdict": "pass", "note": ""},
+    {"n": 18, "id": "sft-06f777bd23030fb1", "task": "conflict_analysis", "source": "ucdp_acd", "verdict": "pass", "note": ""},
+    {"n": 19, "id": "sft-eb88005589948596", "task": "source_reliability", "source": "ucdp_acd", "verdict": "pass", "note": ""},
+    {"n": 20, "id": "sft-54113e426c045ecc", "task": "conflict_analysis", "source": "ucdp_acd", "verdict": "pass", "note": ""}
+  ]
+}

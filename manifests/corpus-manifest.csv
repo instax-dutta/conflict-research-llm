@@ -1,0 +1,18 @@
+source,version,records_in_corpus,records_collected,rows_scanned,sha256,bytes,path
+ucdp_acd,26.1,2816,2816,,f1ff3b7b309b25091ad1b6b8d960cc07e3f7554341bf4fc4c0c9081d7905e72b,3127038,ucdp/processed/acd-26.1.jsonl
+ucdp_brd,26.1,0,2081,,89b176491779ac6f6b5caeea6009b09b41d36ebce66483e9ac8d44c41da8fda9,2363868,ucdp/processed/brd-26.1.jsonl
+ucdp_candidate,26.0.10,2418,2418,,af26cfde8b78334e71370c23440e95b0febce9bdfc7e97948a9de7e48d3ed311,2953181,ucdp/processed/candidate-26.0.10.jsonl
+ucdp_candidate_ytd,26.01.26.09,16633,16633,,25c500e8144df58d315b49e62586ff34edca37edd14caeb259adf7dc9147db22,20471182,ucdp/processed/candidate_ytd-26.01.26.09.jsonl
+ucdp_dyadic,26.1,3518,3518,,322c997c6ad93b06340bbe90fec7271734ecd07f36af0c93da0bd14079d2fb58,3949144,ucdp/processed/dyadic-26.1.jsonl
+ucdp_ged,26.1,417968,417968,,c081128088421001d22934a71a273e8c127f6a804e469232e85e37d4a6554b75,503208983,ucdp/processed/ged-26.1.jsonl
+ucdp_nonstate,26.1,1821,1821,,6751643f4acef06673349f7c8ec1a3fe2ef3f28c1127b11998d49df95efdd239,2019451,ucdp/processed/nonstate-26.1.jsonl
+ucdp_onesided,26.1,1408,1408,,f49099a40687032768dc09a0bceb59417849da2c55936de822595a2d2a899612,1571134,ucdp/processed/onesided-26.1.jsonl
+gdelt,20251210-20261210 (366 shards),4785370,4944012,,c25a724712fc1db2299032228bd44b47fa8c4680c2f8d0b01f02b581eef3a33e,5610971934,processed/gdelt
+hdx,v1,33118,33118,,aaf23274fd0fc465d9991cdf9e486ef65415a733493e0a8e42fd10d89b8d6eb0,46335082,processed/hdx/hdx.jsonl
+cow_extrastate_war,4.0,194,198,,e19b29ca5a7f1551ba2e47bb308724cf92050f886ba1956714032b9c25c65bb8,240472,processed/cow/cow_extrastate_war.jsonl
+cow_interstate_war,4.0,337,337,,8e18426f91469ad36b6f1a250e89f1f76a28280ef066858aca2785ee5882e964,411091,processed/cow/cow_interstate_war.jsonl
+cow_intrastate_war,5.1,383,442,,dd689868b6e15d8b04564b8e27d922c9d67f34c4728489384c65c481dff06846,534588,processed/cow/cow_intrastate_war.jsonl
+cow_mid,5.0,5854,5883,,386b330fa1b3c4578fc6d6ee3a7d9df3371cd7a46ddf405026466f9fcc1040bf,6914870,processed/cow/cow_mid.jsonl
+cow_nmc,5.0,15171,15171,,a6425122d53ef92ead14453c5fe755ca17c04f3e118c871b6deaff7ca8a48102,19315019,processed/cow/cow_nmc.jsonl
+cow_nonstate_war,4.0,0,62,,544dddff00f7098a3e0a45b23415618ce925206e5d9601c491e0138dbee3e0fd,73228,processed/cow/cow_nonstate_war.jsonl
+TOTAL,v1,5287009,5447886,,f954aab5ed35a4ffc783ea33ff61b58daaab09aa4996cfa45302f20b26e51954,6340084793,corpus/corpus.jsonl
